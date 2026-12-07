@@ -1,0 +1,388 @@
+{
+  "seed": 42,
+  "split": {
+    "train": [
+      4519,
+      14004,
+      31532,
+      51473,
+      60925,
+      69265,
+      86578,
+      99096,
+      104899,
+      156141,
+      176703,
+      177796,
+      192841,
+      200058,
+      214032,
+      223836,
+      244559,
+      249592,
+      255860,
+      267322,
+      271028,
+      271234,
+      287774,
+      291918,
+      301002,
+      301927,
+      311534,
+      412494,
+      420210,
+      453910,
+      483155,
+      491550,
+      496219,
+      524259,
+      538739,
+      629033,
+      652893,
+      679456,
+      695368,
+      697188,
+      714482,
+      724728,
+      732240,
+      744717,
+      758451,
+      768258,
+      775099,
+      821896,
+      827843,
+      855385,
+      864372,
+      892379,
+      893391,
+      922826,
+      927711,
+      945813,
+      952270,
+      955450,
+      963940,
+      964741
+    ],
+    "validation": [
+      192500,
+      308293,
+      334309,
+      436960,
+      543149,
+      607235,
+      809737,
+      818904,
+      997388,
+      998530
+    ],
+    "test": [
+      273,
+      41615,
+      62974,
+      78322,
+      87269,
+      99700,
+      105756,
+      135829,
+      142010,
+      165362,
+      300760,
+      355280,
+      378216,
+      448143,
+      459453,
+      463457,
+      474960,
+      490864,
+      539274,
+      592344,
+      599436,
+      790224,
+      809576,
+      827216,
+      864608,
+      903585,
+      938957,
+      940715,
+      957886,
+      971022
+    ]
+  },
+  "init": "random",
+  "device": "cuda:0",
+  "torch_version": "2.7.1+cu128",
+  "validation_frames": 490,
+  "training_levels": 5,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "schedule": "cosine",
+  "eta_min": 1e-06,
+  "gradient_clip": 0.3,
+  "loss": "smooth Rice",
+  "trials": [
+    {
+      "name": "width16-lr3e-4",
+      "settings": {
+        "width": 16,
+        "lr": 0.0003,
+        "steps": 800,
+        "schedule_sha256": "0d7024e110fa5dc0954170f9ce1c76f2e0728ee056ed65a4f14963068f3fbfed"
+      },
+      "best": {
+        "step": 800,
+        "updates": 799,
+        "validation_rice_bytes": 484220
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "validation_rice_bytes": 496887
+        },
+        {
+          "step": 200,
+          "updates": 200,
+          "validation_rice_bytes": 494809
+        },
+        {
+          "step": 400,
+          "updates": 399,
+          "validation_rice_bytes": 485338
+        },
+        {
+          "step": 600,
+          "updates": 599,
+          "validation_rice_bytes": 484623
+        },
+        {
+          "step": 800,
+          "updates": 799,
+          "validation_rice_bytes": 484220
+        }
+      ],
+      "checkpoint": "width16-lr3e-4.pt",
+      "sha256": "ab5c3e3af5df1dfb5624ab494e8bd1f57b0d69b9fbfc7dce1ad784ac40924a23",
+      "seconds": 21.8362102000101
+    },
+    {
+      "name": "width32-lr3e-4",
+      "settings": {
+        "width": 32,
+        "lr": 0.0003,
+        "steps": 800,
+        "schedule_sha256": "0d7024e110fa5dc0954170f9ce1c76f2e0728ee056ed65a4f14963068f3fbfed"
+      },
+      "best": {
+        "step": 800,
+        "updates": 799,
+        "validation_rice_bytes": 481752
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "validation_rice_bytes": 496887
+        },
+        {
+          "step": 200,
+          "updates": 200,
+          "validation_rice_bytes": 486118
+        },
+        {
+          "step": 400,
+          "updates": 399,
+          "validation_rice_bytes": 484344
+        },
+        {
+          "step": 600,
+          "updates": 599,
+          "validation_rice_bytes": 482357
+        },
+        {
+          "step": 800,
+          "updates": 799,
+          "validation_rice_bytes": 481752
+        }
+      ],
+      "checkpoint": "width32-lr3e-4.pt",
+      "sha256": "a8010f84ac2527f472e79f3d7fd38a2a65a93faa5c1c16ece52e45cddc5752cd",
+      "seconds": 26.12189949999447
+    },
+    {
+      "name": "width32-lr1e-04",
+      "settings": {
+        "width": 32,
+        "lr": 0.0001,
+        "steps": 800,
+        "schedule_sha256": "0d7024e110fa5dc0954170f9ce1c76f2e0728ee056ed65a4f14963068f3fbfed"
+      },
+      "best": {
+        "step": 800,
+        "updates": 799,
+        "validation_rice_bytes": 485672
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "validation_rice_bytes": 496887
+        },
+        {
+          "step": 200,
+          "updates": 200,
+          "validation_rice_bytes": 496544
+        },
+        {
+          "step": 400,
+          "updates": 399,
+          "validation_rice_bytes": 487684
+        },
+        {
+          "step": 600,
+          "updates": 599,
+          "validation_rice_bytes": 485888
+        },
+        {
+          "step": 800,
+          "updates": 799,
+          "validation_rice_bytes": 485672
+        }
+      ],
+      "checkpoint": "width32-lr1e-04.pt",
+      "sha256": "13125be5f3dc5aea8f86fd6274d04673ffce71971849ab848bd63f73d127c45c",
+      "seconds": 28.172378899995238
+    },
+    {
+      "name": "width32-lr1e-03",
+      "settings": {
+        "width": 32,
+        "lr": 0.001,
+        "steps": 800,
+        "schedule_sha256": "0d7024e110fa5dc0954170f9ce1c76f2e0728ee056ed65a4f14963068f3fbfed"
+      },
+      "best": {
+        "step": 800,
+        "updates": 799,
+        "validation_rice_bytes": 454391
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "validation_rice_bytes": 496887
+        },
+        {
+          "step": 200,
+          "updates": 200,
+          "validation_rice_bytes": 483010
+        },
+        {
+          "step": 400,
+          "updates": 399,
+          "validation_rice_bytes": 456728
+        },
+        {
+          "step": 600,
+          "updates": 599,
+          "validation_rice_bytes": 454806
+        },
+        {
+          "step": 800,
+          "updates": 799,
+          "validation_rice_bytes": 454391
+        }
+      ],
+      "checkpoint": "width32-lr1e-03.pt",
+      "sha256": "51175ce2bb0c531ae091c3ac63b0cba76178c0e13c0760312d668a3a6bd730e0",
+      "seconds": 31.072861299995566
+    },
+    {
+      "name": "extended",
+      "settings": {
+        "width": 32,
+        "lr": 0.001,
+        "steps": 3200,
+        "schedule_sha256": "4bdd5c765630d4d7e256f67c69f5b7c5b2e3588ff3c995a983a16fb955e78c85"
+      },
+      "best": {
+        "step": 3200,
+        "updates": 3197,
+        "validation_rice_bytes": 453784
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "validation_rice_bytes": 496887
+        },
+        {
+          "step": 800,
+          "updates": 799,
+          "validation_rice_bytes": 481526
+        },
+        {
+          "step": 1600,
+          "updates": 1599,
+          "validation_rice_bytes": 454150
+        },
+        {
+          "step": 2400,
+          "updates": 2397,
+          "validation_rice_bytes": 454096
+        },
+        {
+          "step": 3200,
+          "updates": 3197,
+          "validation_rice_bytes": 453784
+        }
+      ],
+      "checkpoint": "extended.pt",
+      "sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+      "seconds": 72.49225489998935
+    }
+  ],
+  "selected": {
+    "name": "extended",
+    "settings": {
+      "width": 32,
+      "lr": 0.001,
+      "steps": 3200,
+      "schedule_sha256": "4bdd5c765630d4d7e256f67c69f5b7c5b2e3588ff3c995a983a16fb955e78c85"
+    },
+    "best": {
+      "step": 3200,
+      "updates": 3197,
+      "validation_rice_bytes": 453784
+    },
+    "measurements": [
+      {
+        "step": 0,
+        "updates": 0,
+        "validation_rice_bytes": 496887
+      },
+      {
+        "step": 800,
+        "updates": 799,
+        "validation_rice_bytes": 481526
+      },
+      {
+        "step": 1600,
+        "updates": 1599,
+        "validation_rice_bytes": 454150
+      },
+      {
+        "step": 2400,
+        "updates": 2397,
+        "validation_rice_bytes": 454096
+      },
+      {
+        "step": 3200,
+        "updates": 3197,
+        "validation_rice_bytes": 453784
+      }
+    ],
+    "checkpoint": "extended.pt",
+    "sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+    "seconds": 72.49225489998935
+  }
+}

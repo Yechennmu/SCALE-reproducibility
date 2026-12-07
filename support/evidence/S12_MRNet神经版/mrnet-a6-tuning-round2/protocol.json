@@ -1,0 +1,41 @@
+{
+  "search": [
+    "0017",
+    "0685",
+    "0279",
+    "1083"
+  ],
+  "confirm": [
+    "1015",
+    "1017",
+    "0951",
+    "1010",
+    "0282",
+    "0453"
+  ],
+  "target_bpv": 3.78,
+  "configs": {
+    "offset": [
+      false,
+      1,
+      1.0
+    ],
+    "offset-iter": [
+      false,
+      2,
+      0.5
+    ],
+    "dense-offset": [
+      true,
+      2,
+      0.5
+    ]
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-02\\yo\\outputs\\masklink-a6-diagnostics\\checkpoints\\M0\\mrnet-calibrator.pt",
+    "sha256": "f3950223c7b827cd37a6f2b45ac138264521d628328d3b1827129de74a5e6b51",
+    "bytes": 434947
+  },
+  "split": "b31b5adc52a7a3f27b8c57e6dc33b9593fd8f46e08946ce8f335f2564a689ae9",
+  "choice": "Lowest sum of complete stream bytes on four training cases. Check on six other training cases, then freeze. Each detail packet retains smallest trial including control."
+}

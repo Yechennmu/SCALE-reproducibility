@@ -1,0 +1,19 @@
+{
+  "volumes": 30,
+  "voxels": 193290240,
+  "bytes": 44683980,
+  "bpv": 1.8494045017482517,
+  "archive_bytes": 45253131,
+  "archive_bpv": 1.8729608282342658,
+  "mask_bytes": 514260,
+  "jpegxl": {
+    "savings": 12.251724002838404,
+    "savings_bytes": 6238935,
+    "wins": 30
+  },
+  "bcm": {
+    "savings": 3.153318439461239,
+    "savings_bytes": 1454906,
+    "wins": 30
+  }
+}

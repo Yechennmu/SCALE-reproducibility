@@ -1,0 +1,482 @@
+{
+  "273": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00000273.nii",
+    "min": 0,
+    "max": 2692,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "c9c0cd9db1fd6430eab14689997f6092da6412f9b971df0b887665b7b178eeac",
+    "voxels_zyx_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0"
+  },
+  "41615": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00041615.nii",
+    "min": 0,
+    "max": 3147,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "69d9a7d5ff2f704ca58e7db46aa9cf175fa0c6fee97efc795cb4a76adfc8afa2",
+    "voxels_zyx_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0"
+  },
+  "62974": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00062974.nii",
+    "min": 0,
+    "max": 3592,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "5fc48e81f1c244488bceaf13a270211eb80b0820176c83c4921a4cb0e6f3ca41",
+    "voxels_zyx_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36"
+  },
+  "78322": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00078322.nii",
+    "min": 0,
+    "max": 2995,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "f46c5cdbe9baa8e57c7d546d256d338b00d88b20cea283a2b4b9a026be580333",
+    "voxels_zyx_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b"
+  },
+  "87269": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00087269.nii",
+    "min": 0,
+    "max": 2846,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "836cdbcafd5b38dacca77bd2ee7996be41670aac7bdc76b59593684d27e45b80",
+    "voxels_zyx_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249"
+  },
+  "99700": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00099700.nii",
+    "min": 0,
+    "max": 2947,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "258a14cf295427b1461086621a2bf0ff2468f47bfe62bb1d650d869efb3119bb",
+    "voxels_zyx_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29"
+  },
+  "105756": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00105756.nii",
+    "min": 0,
+    "max": 3326,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "64982c065b3b9f88fdabb3b653d9a2a320de24929d92cecfaacb7fd3d57171ae",
+    "voxels_zyx_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d"
+  },
+  "135829": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00135829.nii",
+    "min": 0,
+    "max": 3684,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "08d26b3179b8d9c2e09f6e88644defa71ecdf5c4777a817d8979c5f3ffe6d8b6",
+    "voxels_zyx_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb"
+  },
+  "142010": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00142010.nii",
+    "min": 0,
+    "max": 3467,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "7abc7f8683bccb182568cf19cbfdd84b2c826f74d5ba4c52dfe881c133d076dc",
+    "voxels_zyx_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab"
+  },
+  "165362": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00165362.nii",
+    "min": 0,
+    "max": 3352,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "77d1905e8d88d138efbeed12243c1a7f39a20cb68a292b96d0f82918edd7d609",
+    "voxels_zyx_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2"
+  },
+  "300760": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00300760.nii",
+    "min": 0,
+    "max": 3457,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "c8362adee7aed75c53665f274ca7f2fa4e004b79206c095f504494ef7fbaed0a",
+    "voxels_zyx_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452"
+  },
+  "355280": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00355280.nii",
+    "min": 0,
+    "max": 3716,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "1b15bd52b81c372eef7f1e7cdbb8954be439de50a15d6f14c54e88d41b5d0a30",
+    "voxels_zyx_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1"
+  },
+  "378216": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00378216.nii",
+    "min": 0,
+    "max": 3976,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "3a8624968d5d0869b36ab02897265e8ed9a682a41a4de1a7e5576cb3db4521ed",
+    "voxels_zyx_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911"
+  },
+  "448143": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00448143.nii",
+    "min": 0,
+    "max": 2900,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "bf61666c1a8588349aa22003ce2aebdccb9970271783903025060110d1f85d65",
+    "voxels_zyx_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6"
+  },
+  "459453": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00459453.nii",
+    "min": 0,
+    "max": 2894,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "b4baadf3218b913726e31244de6bda04fca4a89de7935709ec11b6b1b2657c59",
+    "voxels_zyx_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306"
+  },
+  "463457": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00463457.nii",
+    "min": 0,
+    "max": 3318,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "3b7909fcba129c0f137ea9d2d4375db302939e44e6318408d2cc124749d9d623",
+    "voxels_zyx_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140"
+  },
+  "474960": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00474960.nii",
+    "min": 0,
+    "max": 2401,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "99b2e60294b95b735ab70d739e67d175d74ca0335c5b19e8e098832cee22ce2f",
+    "voxels_zyx_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e"
+  },
+  "490864": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00490864.nii",
+    "min": 0,
+    "max": 3433,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "2bf0ad7f7450729e8683e0ed949b9bded2028235f88e941519df5c4ec36ac746",
+    "voxels_zyx_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe"
+  },
+  "539274": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00539274.nii",
+    "min": 0,
+    "max": 3108,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "d677fe1426a3ddd7c7b42ff79fd42eb4ac95e6819f504f3a8b7641312c759b19",
+    "voxels_zyx_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89"
+  },
+  "592344": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00592344.nii",
+    "min": 0,
+    "max": 3835,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "fffe5be4cd132135ae3ada663afa9e07f062aeb3615f61ce3003af8121587822",
+    "voxels_zyx_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737"
+  },
+  "599436": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00599436.nii",
+    "min": 0,
+    "max": 3143,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "a8cbb996ccedd21267a1ca1903716a8ad242a00ba33b0c553379f514050fbd49",
+    "voxels_zyx_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2"
+  },
+  "790224": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00790224.nii",
+    "min": 0,
+    "max": 2797,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "fd3a1585add5854cc4d0790401accddca3101f27973c09ffba80ec261c5942fa",
+    "voxels_zyx_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243"
+  },
+  "809576": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00809576.nii",
+    "min": 0,
+    "max": 3446,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "7688378d97fc0bd7b6687079f7f6e6ce38d54da0138a9e08f1296832a71c4bd2",
+    "voxels_zyx_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec"
+  },
+  "827216": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00827216.nii",
+    "min": 0,
+    "max": 2892,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "e5617a4a00ebd4c39c457dc90644ebddffb175834f6320780d3556c1b8b74a20",
+    "voxels_zyx_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6"
+  },
+  "864608": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00864608.nii",
+    "min": 0,
+    "max": 3936,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "3248269753714c3dedc321f707e50b2aedfeb18be97aee84216c466ca2f203ce",
+    "voxels_zyx_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915"
+  },
+  "903585": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00903585.nii",
+    "min": 0,
+    "max": 3075,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "8db0a2dc7a7e4c391f17ac93c491c527ce747c46cce2bfe64013248897cee608",
+    "voxels_zyx_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad"
+  },
+  "938957": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00938957.nii",
+    "min": 0,
+    "max": 3399,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "0682b74bf58828a11f7f1048c1089ffe1183b120046c5cc150f778e029de32c5",
+    "voxels_zyx_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd"
+  },
+  "940715": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00940715.nii",
+    "min": 0,
+    "max": 3420,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "e3328d3760eee9a22e21569c1e8b431da5dc2225d0b40ef63fe218541ae33a28",
+    "voxels_zyx_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542"
+  },
+  "957886": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00957886.nii",
+    "min": 0,
+    "max": 2858,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "cefe0ce45f4697050ecb98711789ecd1ee7937266a7601fa2b5d81e2a6fbb16d",
+    "voxels_zyx_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a"
+  },
+  "971022": {
+    "shape_xyz": [
+      176,
+      208,
+      176
+    ],
+    "source_name": "mri_00971022.nii",
+    "min": 0,
+    "max": 2870,
+    "nonzero": 1667264,
+    "dtype": "<i2",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "nifti_sha256": "e671a00719725b7b25da7e4308c98af69eb15cfbac53ba765830d011062c5a9f",
+    "voxels_zyx_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "aliases": {
+    "B00": "A3",
+    "B11": "A4",
+    "E0": "A5",
+    "E1": "A3",
+    "E2": "A4",
+    "J0": "D0",
+    "J1": "D3",
+    "G3": "C11"
+  },
+  "case_config_counts": {
+    "trab-basics": 80,
+    "trab-calibrator-only": 10,
+    "ixi-basic": 108,
+    "ixi-static-match": 12,
+    "brats": 60,
+    "schedule": 40,
+    "probability": 72,
+    "capacity": 10
+  },
+  "nested_additional": 72
+}

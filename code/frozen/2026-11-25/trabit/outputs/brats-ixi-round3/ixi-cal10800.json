@@ -1,0 +1,119 @@
+{
+  "initial_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+  "seed": 42,
+  "step": 10800,
+  "train_volumes_seen": 808,
+  "sha256": "852315e72722c510ccb0b5f8e803ae6a3846ac5ccbc458008ad22de471571356",
+  "log": [
+    {
+      "step": 600,
+      "loss": -0.4744541049003601,
+      "train_volumes_seen": 808,
+      "seconds": 8.411733899993123
+    },
+    {
+      "step": 1200,
+      "loss": -0.7624565958976746,
+      "train_volumes_seen": 808,
+      "seconds": 15.705534300010186
+    },
+    {
+      "step": 1800,
+      "loss": -0.8538521528244019,
+      "train_volumes_seen": 808,
+      "seconds": 22.533772800001316
+    },
+    {
+      "step": 2400,
+      "loss": -0.8659723401069641,
+      "train_volumes_seen": 808,
+      "seconds": 29.451760199997807
+    },
+    {
+      "step": 3000,
+      "loss": -0.8694829344749451,
+      "train_volumes_seen": 808,
+      "seconds": 36.23198310000589
+    },
+    {
+      "step": 3600,
+      "loss": -0.9094653725624084,
+      "train_volumes_seen": 808,
+      "seconds": 42.86618159999489
+    },
+    {
+      "step": 4200,
+      "loss": -0.9202284812927246,
+      "train_volumes_seen": 808,
+      "seconds": 49.48441100001219
+    },
+    {
+      "step": 4800,
+      "loss": -0.9480434656143188,
+      "train_volumes_seen": 808,
+      "seconds": 56.143422699999064
+    },
+    {
+      "step": 5400,
+      "loss": -0.9643723964691162,
+      "train_volumes_seen": 808,
+      "seconds": 62.897784000000684
+    },
+    {
+      "step": 6000,
+      "loss": -1.0115137100219727,
+      "train_volumes_seen": 808,
+      "seconds": 69.43422019999707
+    },
+    {
+      "step": 6600,
+      "loss": -0.998571515083313,
+      "train_volumes_seen": 808,
+      "seconds": 76.17208789999131
+    },
+    {
+      "step": 7200,
+      "loss": -0.9963598847389221,
+      "train_volumes_seen": 808,
+      "seconds": 82.81710240000393
+    },
+    {
+      "step": 7800,
+      "loss": -1.037485122680664,
+      "train_volumes_seen": 808,
+      "seconds": 89.48518580000382
+    },
+    {
+      "step": 8400,
+      "loss": -1.0640515089035034,
+      "train_volumes_seen": 808,
+      "seconds": 96.15624000001117
+    },
+    {
+      "step": 9000,
+      "loss": -1.0675331354141235,
+      "train_volumes_seen": 808,
+      "seconds": 102.83274340000935
+    },
+    {
+      "step": 9600,
+      "loss": -1.060295581817627,
+      "train_volumes_seen": 808,
+      "seconds": 109.48145419999491
+    },
+    {
+      "step": 10200,
+      "loss": -1.0562108755111694,
+      "train_volumes_seen": 808,
+      "seconds": 116.14445419999538
+    },
+    {
+      "step": 10800,
+      "loss": -1.0551947355270386,
+      "train_volumes_seen": 808,
+      "seconds": 122.80272380000679
+    }
+  ],
+  "compatible": true,
+  "features": "5 target intensity planes, 5 validity maps, local mean, pyramid level, phase; no cross-modality input slots"
+}

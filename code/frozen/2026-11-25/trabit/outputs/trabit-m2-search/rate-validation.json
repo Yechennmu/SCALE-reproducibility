@@ -1,0 +1,1977 @@
+{
+  "results": {
+    "original-neighborhood": {
+      "profile": {
+        "checkpoint": "trabit-m2-rate.pt",
+        "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.7799999999999999,
+                0.6749999999999999,
+                0,
+                7
+              ],
+              [
+                0.77,
+                0.525,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.77,
+                0.8250000000000001,
+                0,
+                8
+              ],
+              [
+                0.63,
+                0.6749999999999999,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.85,
+                0.9,
+                0,
+                10
+              ],
+              [
+                0.7799999999999999,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.45,
+                1.05,
+                0,
+                9
+              ],
+              [
+                0.45,
+                0.75,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.9,
+                0,
+                6
+              ],
+              [
+                0.0,
+                0.375,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.6749999999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.6749999999999999,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                1.125,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                1.125,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.9,
+                0,
+                8
+              ]
+            ]
+          ]
+        },
+        "coarse_mode": "minimum"
+      },
+      "rates": [
+        {
+          "interval": 1,
+          "bytes": 16943909,
+          "bpv": 2.1038507479736173,
+          "bpv_including_checkpoint": 2.2060128436904005
+        },
+        {
+          "interval": 2,
+          "bytes": 16923971,
+          "bpv": 2.1013751340988556,
+          "bpv_including_checkpoint": 2.203537229815639
+        },
+        {
+          "interval": 4,
+          "bytes": 16901829,
+          "bpv": 2.098625859226001,
+          "bpv_including_checkpoint": 2.2007879549427845
+        },
+        {
+          "interval": 8,
+          "bytes": 16889919,
+          "bpv": 2.0971470468452003,
+          "bpv_including_checkpoint": 2.1993091425619835
+        },
+        {
+          "interval": 16,
+          "bytes": 16885244,
+          "bpv": 2.0965665726319136,
+          "bpv_including_checkpoint": 2.198728668348697
+        },
+        {
+          "interval": 32,
+          "bytes": 16882237,
+          "bpv": 2.096193206651303,
+          "bpv_including_checkpoint": 2.1983553023680864
+        },
+        {
+          "interval": 64,
+          "bytes": 16881007,
+          "bpv": 2.0960404829545456,
+          "bpv_including_checkpoint": 2.198202578671329
+        },
+        {
+          "interval": 128,
+          "bytes": 16880236,
+          "bpv": 2.095944751271456,
+          "bpv_including_checkpoint": 2.198106846988239
+        },
+        {
+          "interval": 0,
+          "bytes": 16879910,
+          "bpv": 2.0959042732835345,
+          "bpv_including_checkpoint": 2.1980663690003177
+        }
+      ],
+      "cases": [
+        {
+          "scan_id": 192500,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1617847
+            },
+            "2": {
+              "bytes": 1617039
+            },
+            "4": {
+              "bytes": 1615289
+            },
+            "8": {
+              "bytes": 1614375
+            },
+            "16": {
+              "bytes": 1614040
+            },
+            "32": {
+              "bytes": 1613776
+            },
+            "64": {
+              "bytes": 1613703
+            },
+            "128": {
+              "bytes": 1613670
+            },
+            "0": {
+              "bytes": 1613638
+            }
+          },
+          "input_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 324.6514579000068
+        },
+        {
+          "scan_id": 308293,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1737995
+            },
+            "2": {
+              "bytes": 1735293
+            },
+            "4": {
+              "bytes": 1732724
+            },
+            "8": {
+              "bytes": 1731285
+            },
+            "16": {
+              "bytes": 1730733
+            },
+            "32": {
+              "bytes": 1730408
+            },
+            "64": {
+              "bytes": 1730259
+            },
+            "128": {
+              "bytes": 1730152
+            },
+            "0": {
+              "bytes": 1730098
+            }
+          },
+          "input_sha256": "62f53df53468606e283ae133b9ab0ab2cd570cb35e4bd0d176f412fe64df736b",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 326.7937307000102
+        },
+        {
+          "scan_id": 334309,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1734640
+            },
+            "2": {
+              "bytes": 1730915
+            },
+            "4": {
+              "bytes": 1727735
+            },
+            "8": {
+              "bytes": 1725955
+            },
+            "16": {
+              "bytes": 1725255
+            },
+            "32": {
+              "bytes": 1724830
+            },
+            "64": {
+              "bytes": 1724653
+            },
+            "128": {
+              "bytes": 1724541
+            },
+            "0": {
+              "bytes": 1724471
+            }
+          },
+          "input_sha256": "2b8306082dd2620833dc7d128d6578a5c5f89753105c68af488b4d847ede292c",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 328.59425280001597
+        },
+        {
+          "scan_id": 436960,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1736642
+            },
+            "2": {
+              "bytes": 1732736
+            },
+            "4": {
+              "bytes": 1729423
+            },
+            "8": {
+              "bytes": 1727744
+            },
+            "16": {
+              "bytes": 1727019
+            },
+            "32": {
+              "bytes": 1726600
+            },
+            "64": {
+              "bytes": 1726384
+            },
+            "128": {
+              "bytes": 1726251
+            },
+            "0": {
+              "bytes": 1726180
+            }
+          },
+          "input_sha256": "52eed67eb5174a1cd53c4b3fb7c7da906fd576a778bcb708c8755a7686eae604",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 328.5221466999792
+        },
+        {
+          "scan_id": 543149,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1655070
+            },
+            "2": {
+              "bytes": 1654913
+            },
+            "4": {
+              "bytes": 1653510
+            },
+            "8": {
+              "bytes": 1652802
+            },
+            "16": {
+              "bytes": 1652546
+            },
+            "32": {
+              "bytes": 1652354
+            },
+            "64": {
+              "bytes": 1652296
+            },
+            "128": {
+              "bytes": 1652265
+            },
+            "0": {
+              "bytes": 1652268
+            }
+          },
+          "input_sha256": "c6ded2687675fbbeda8745d4223ef41b768190d59a358e9bc40dfc2b4dcd5bf0",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 326.04487049998716
+        },
+        {
+          "scan_id": 607235,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1661193
+            },
+            "2": {
+              "bytes": 1659971
+            },
+            "4": {
+              "bytes": 1658196
+            },
+            "8": {
+              "bytes": 1657291
+            },
+            "16": {
+              "bytes": 1656927
+            },
+            "32": {
+              "bytes": 1656653
+            },
+            "64": {
+              "bytes": 1656560
+            },
+            "128": {
+              "bytes": 1656499
+            },
+            "0": {
+              "bytes": 1656477
+            }
+          },
+          "input_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 328.98639269999694
+        },
+        {
+          "scan_id": 809737,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1719500
+            },
+            "2": {
+              "bytes": 1717471
+            },
+            "4": {
+              "bytes": 1715475
+            },
+            "8": {
+              "bytes": 1714348
+            },
+            "16": {
+              "bytes": 1713923
+            },
+            "32": {
+              "bytes": 1713662
+            },
+            "64": {
+              "bytes": 1713521
+            },
+            "128": {
+              "bytes": 1713431
+            },
+            "0": {
+              "bytes": 1713406
+            }
+          },
+          "input_sha256": "af17aa85a7f051bd1211ac4507e3c056cc066cd1e977f89de0d1d040047e8243",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 326.9302891000116
+        },
+        {
+          "scan_id": 818904,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1715446
+            },
+            "2": {
+              "bytes": 1712980
+            },
+            "4": {
+              "bytes": 1710621
+            },
+            "8": {
+              "bytes": 1709310
+            },
+            "16": {
+              "bytes": 1708742
+            },
+            "32": {
+              "bytes": 1708442
+            },
+            "64": {
+              "bytes": 1708305
+            },
+            "128": {
+              "bytes": 1708217
+            },
+            "0": {
+              "bytes": 1708199
+            }
+          },
+          "input_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 192.94362050000927
+        },
+        {
+          "scan_id": 997388,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1665876
+            },
+            "2": {
+              "bytes": 1664494
+            },
+            "4": {
+              "bytes": 1662628
+            },
+            "8": {
+              "bytes": 1661639
+            },
+            "16": {
+              "bytes": 1661273
+            },
+            "32": {
+              "bytes": 1660989
+            },
+            "64": {
+              "bytes": 1660888
+            },
+            "128": {
+              "bytes": 1660842
+            },
+            "0": {
+              "bytes": 1660812
+            }
+          },
+          "input_sha256": "cf67e6867c670f317b76c9d7c53c7b768ca50e3ad4ba3700c7f14ca885d4a50b",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 191.8407855000114
+        },
+        {
+          "scan_id": 998530,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1699700
+            },
+            "2": {
+              "bytes": 1698159
+            },
+            "4": {
+              "bytes": 1696228
+            },
+            "8": {
+              "bytes": 1695170
+            },
+            "16": {
+              "bytes": 1694786
+            },
+            "32": {
+              "bytes": 1694523
+            },
+            "64": {
+              "bytes": 1694438
+            },
+            "128": {
+              "bytes": 1694368
+            },
+            "0": {
+              "bytes": 1694361
+            }
+          },
+          "input_sha256": "42d3bb99d26843b2d0fa93733c94ad5648f738753f895ab4c1f19481e94434d1",
+          "config_sha256": "ad092f236927b43f379a4c5ae69da52e8c4ddcb3f063101701afc2e7b5ba1bc6",
+          "shared_encoding_seconds": 191.70568369998364
+        }
+      ]
+    },
+    "expanded-neighborhood": {
+      "profile": {
+        "checkpoint": "trabit-m2-rate.pt",
+        "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.67,
+                0.8,
+                4,
+                7
+              ],
+              [
+                0.65,
+                0.525,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.65,
+                0.8250000000000001,
+                0,
+                8
+              ],
+              [
+                0.63,
+                0.6749999999999999,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.35,
+                0,
+                9
+              ],
+              [
+                0.7799999999999999,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.7,
+                0,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ]
+      },
+      "rates": [
+        {
+          "interval": 1,
+          "bytes": 16924976,
+          "bpv": 2.1014999205340112,
+          "bpv_including_checkpoint": 2.2036620162507945
+        },
+        {
+          "interval": 2,
+          "bytes": 16907114,
+          "bpv": 2.0992820744596314,
+          "bpv_including_checkpoint": 2.2014441701764147
+        },
+        {
+          "interval": 4,
+          "bytes": 16895367,
+          "bpv": 2.097823501072791,
+          "bpv_including_checkpoint": 2.199985596789574
+        },
+        {
+          "interval": 8,
+          "bytes": 16887928,
+          "bpv": 2.096899833121424,
+          "bpv_including_checkpoint": 2.199061928838207
+        },
+        {
+          "interval": 16,
+          "bytes": 16884983,
+          "bpv": 2.096534165408455,
+          "bpv_including_checkpoint": 2.1986962611252383
+        },
+        {
+          "interval": 32,
+          "bytes": 16883441,
+          "bpv": 2.096342702042276,
+          "bpv_including_checkpoint": 2.198504797759059
+        },
+        {
+          "interval": 64,
+          "bytes": 16882644,
+          "bpv": 2.0962437420534012,
+          "bpv_including_checkpoint": 2.1984058377701845
+        },
+        {
+          "interval": 128,
+          "bytes": 16882302,
+          "bpv": 2.096201277415766,
+          "bpv_including_checkpoint": 2.1983633731325494
+        },
+        {
+          "interval": 0,
+          "bytes": 16882110,
+          "bpv": 2.096177437619199,
+          "bpv_including_checkpoint": 2.1983395333359823
+        }
+      ],
+      "cases": [
+        {
+          "scan_id": 192500,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1619238
+            },
+            "2": {
+              "bytes": 1617294
+            },
+            "4": {
+              "bytes": 1615978
+            },
+            "8": {
+              "bytes": 1615219
+            },
+            "16": {
+              "bytes": 1614919
+            },
+            "32": {
+              "bytes": 1614757
+            },
+            "64": {
+              "bytes": 1614693
+            },
+            "128": {
+              "bytes": 1614673
+            },
+            "0": {
+              "bytes": 1614647
+            }
+          },
+          "input_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 99.21873150000465
+        },
+        {
+          "scan_id": 308293,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1735483
+            },
+            "2": {
+              "bytes": 1733003
+            },
+            "4": {
+              "bytes": 1731452
+            },
+            "8": {
+              "bytes": 1730516
+            },
+            "16": {
+              "bytes": 1730102
+            },
+            "32": {
+              "bytes": 1729889
+            },
+            "64": {
+              "bytes": 1729780
+            },
+            "128": {
+              "bytes": 1729738
+            },
+            "0": {
+              "bytes": 1729723
+            }
+          },
+          "input_sha256": "62f53df53468606e283ae133b9ab0ab2cd570cb35e4bd0d176f412fe64df736b",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 100.20380469999509
+        },
+        {
+          "scan_id": 334309,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1728310
+            },
+            "2": {
+              "bytes": 1726901
+            },
+            "4": {
+              "bytes": 1725925
+            },
+            "8": {
+              "bytes": 1725238
+            },
+            "16": {
+              "bytes": 1725002
+            },
+            "32": {
+              "bytes": 1724872
+            },
+            "64": {
+              "bytes": 1724815
+            },
+            "128": {
+              "bytes": 1724794
+            },
+            "0": {
+              "bytes": 1724773
+            }
+          },
+          "input_sha256": "2b8306082dd2620833dc7d128d6578a5c5f89753105c68af488b4d847ede292c",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 100.04170050000539
+        },
+        {
+          "scan_id": 436960,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1729856
+            },
+            "2": {
+              "bytes": 1728341
+            },
+            "4": {
+              "bytes": 1727377
+            },
+            "8": {
+              "bytes": 1726737
+            },
+            "16": {
+              "bytes": 1726494
+            },
+            "32": {
+              "bytes": 1726367
+            },
+            "64": {
+              "bytes": 1726289
+            },
+            "128": {
+              "bytes": 1726263
+            },
+            "0": {
+              "bytes": 1726244
+            }
+          },
+          "input_sha256": "52eed67eb5174a1cd53c4b3fb7c7da906fd576a778bcb708c8755a7686eae604",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 99.99707630000194
+        },
+        {
+          "scan_id": 543149,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1656913
+            },
+            "2": {
+              "bytes": 1655403
+            },
+            "4": {
+              "bytes": 1654291
+            },
+            "8": {
+              "bytes": 1653544
+            },
+            "16": {
+              "bytes": 1653269
+            },
+            "32": {
+              "bytes": 1653140
+            },
+            "64": {
+              "bytes": 1653070
+            },
+            "128": {
+              "bytes": 1653031
+            },
+            "0": {
+              "bytes": 1653012
+            }
+          },
+          "input_sha256": "c6ded2687675fbbeda8745d4223ef41b768190d59a358e9bc40dfc2b4dcd5bf0",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 100.61974709999049
+        },
+        {
+          "scan_id": 607235,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1661130
+            },
+            "2": {
+              "bytes": 1659340
+            },
+            "4": {
+              "bytes": 1658072
+            },
+            "8": {
+              "bytes": 1657352
+            },
+            "16": {
+              "bytes": 1657031
+            },
+            "32": {
+              "bytes": 1656854
+            },
+            "64": {
+              "bytes": 1656772
+            },
+            "128": {
+              "bytes": 1656726
+            },
+            "0": {
+              "bytes": 1656703
+            }
+          },
+          "input_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 100.19147449999582
+        },
+        {
+          "scan_id": 809737,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1716723
+            },
+            "2": {
+              "bytes": 1715557
+            },
+            "4": {
+              "bytes": 1714738
+            },
+            "8": {
+              "bytes": 1714150
+            },
+            "16": {
+              "bytes": 1713946
+            },
+            "32": {
+              "bytes": 1713844
+            },
+            "64": {
+              "bytes": 1713793
+            },
+            "128": {
+              "bytes": 1713757
+            },
+            "0": {
+              "bytes": 1713740
+            }
+          },
+          "input_sha256": "af17aa85a7f051bd1211ac4507e3c056cc066cd1e977f89de0d1d040047e8243",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 100.308769700001
+        },
+        {
+          "scan_id": 818904,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1713091
+            },
+            "2": {
+              "bytes": 1710817
+            },
+            "4": {
+              "bytes": 1709511
+            },
+            "8": {
+              "bytes": 1708642
+            },
+            "16": {
+              "bytes": 1708265
+            },
+            "32": {
+              "bytes": 1708098
+            },
+            "64": {
+              "bytes": 1707998
+            },
+            "128": {
+              "bytes": 1707960
+            },
+            "0": {
+              "bytes": 1707940
+            }
+          },
+          "input_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 49.91535669998848
+        },
+        {
+          "scan_id": 997388,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1665544
+            },
+            "2": {
+              "bytes": 1663709
+            },
+            "4": {
+              "bytes": 1662503
+            },
+            "8": {
+              "bytes": 1661822
+            },
+            "16": {
+              "bytes": 1661549
+            },
+            "32": {
+              "bytes": 1661386
+            },
+            "64": {
+              "bytes": 1661285
+            },
+            "128": {
+              "bytes": 1661248
+            },
+            "0": {
+              "bytes": 1661233
+            }
+          },
+          "input_sha256": "cf67e6867c670f317b76c9d7c53c7b768ca50e3ad4ba3700c7f14ca885d4a50b",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 49.07520950000617
+        },
+        {
+          "scan_id": 998530,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1698688
+            },
+            "2": {
+              "bytes": 1696749
+            },
+            "4": {
+              "bytes": 1695520
+            },
+            "8": {
+              "bytes": 1694708
+            },
+            "16": {
+              "bytes": 1694406
+            },
+            "32": {
+              "bytes": 1694234
+            },
+            "64": {
+              "bytes": 1694149
+            },
+            "128": {
+              "bytes": 1694112
+            },
+            "0": {
+              "bytes": 1694095
+            }
+          },
+          "input_sha256": "42d3bb99d26843b2d0fa93733c94ad5648f738753f895ab4c1f19481e94434d1",
+          "config_sha256": "ad74b67daaa5e08d5812f12cc5bc2da9549df9c333292be79c4516d8f92c9e71",
+          "shared_encoding_seconds": 48.768911999999546
+        }
+      ]
+    },
+    "expanded-rans": {
+      "profile": {
+        "checkpoint": "trabit-m2-rate.pt",
+        "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.67,
+                0.8,
+                4,
+                7
+              ],
+              [
+                0.65,
+                0.525,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.65,
+                0.8250000000000001,
+                0,
+                8
+              ],
+              [
+                0.63,
+                0.6749999999999999,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.35,
+                0,
+                9
+              ],
+              [
+                0.7799999999999999,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.7,
+                0,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ]
+      },
+      "rates": [
+        {
+          "interval": 1,
+          "bytes": 16903587,
+          "bpv": 2.0988441423633186,
+          "bpv_including_checkpoint": 2.201006238080102
+        },
+        {
+          "interval": 2,
+          "bytes": 16886346,
+          "bpv": 2.09670340313096,
+          "bpv_including_checkpoint": 2.198865498847743
+        },
+        {
+          "interval": 4,
+          "bytes": 16874932,
+          "bpv": 2.0952861768912907,
+          "bpv_including_checkpoint": 2.197448272608074
+        },
+        {
+          "interval": 8,
+          "bytes": 16867681,
+          "bpv": 2.0943858520740624,
+          "bpv_including_checkpoint": 2.1965479477908456
+        },
+        {
+          "interval": 16,
+          "bytes": 16864816,
+          "bpv": 2.094030117609663,
+          "bpv_including_checkpoint": 2.196192213326446
+        },
+        {
+          "interval": 32,
+          "bytes": 16863316,
+          "bpv": 2.0938438691989827,
+          "bpv_including_checkpoint": 2.196005964915766
+        },
+        {
+          "interval": 64,
+          "bytes": 16862548,
+          "bpv": 2.0937485100127144,
+          "bpv_including_checkpoint": 2.1959106057294977
+        },
+        {
+          "interval": 128,
+          "bytes": 16862213,
+          "bpv": 2.093706914534329,
+          "bpv_including_checkpoint": 2.1958690102511125
+        },
+        {
+          "interval": 0,
+          "bytes": 16862023,
+          "bpv": 2.0936833230689764,
+          "bpv_including_checkpoint": 2.1958454187857597
+        }
+      ],
+      "cases": [
+        {
+          "scan_id": 192500,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1622465
+            },
+            "2": {
+              "bytes": 1620551
+            },
+            "4": {
+              "bytes": 1619259
+            },
+            "8": {
+              "bytes": 1618503
+            },
+            "16": {
+              "bytes": 1618205
+            },
+            "32": {
+              "bytes": 1618043
+            },
+            "64": {
+              "bytes": 1617987
+            },
+            "128": {
+              "bytes": 1617966
+            },
+            "0": {
+              "bytes": 1617942
+            }
+          },
+          "input_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 96.32800300000235
+        },
+        {
+          "scan_id": 308293,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1728247
+            },
+            "2": {
+              "bytes": 1725927
+            },
+            "4": {
+              "bytes": 1724458
+            },
+            "8": {
+              "bytes": 1723574
+            },
+            "16": {
+              "bytes": 1723175
+            },
+            "32": {
+              "bytes": 1722978
+            },
+            "64": {
+              "bytes": 1722874
+            },
+            "128": {
+              "bytes": 1722835
+            },
+            "0": {
+              "bytes": 1722819
+            }
+          },
+          "input_sha256": "62f53df53468606e283ae133b9ab0ab2cd570cb35e4bd0d176f412fe64df736b",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 95.35541419999208
+        },
+        {
+          "scan_id": 334309,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1725209
+            },
+            "2": {
+              "bytes": 1723836
+            },
+            "4": {
+              "bytes": 1722877
+            },
+            "8": {
+              "bytes": 1722197
+            },
+            "16": {
+              "bytes": 1721961
+            },
+            "32": {
+              "bytes": 1721836
+            },
+            "64": {
+              "bytes": 1721776
+            },
+            "128": {
+              "bytes": 1721754
+            },
+            "0": {
+              "bytes": 1721734
+            }
+          },
+          "input_sha256": "2b8306082dd2620833dc7d128d6578a5c5f89753105c68af488b4d847ede292c",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 94.91524809997645
+        },
+        {
+          "scan_id": 436960,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1726321
+            },
+            "2": {
+              "bytes": 1724851
+            },
+            "4": {
+              "bytes": 1723908
+            },
+            "8": {
+              "bytes": 1723292
+            },
+            "16": {
+              "bytes": 1723054
+            },
+            "32": {
+              "bytes": 1722932
+            },
+            "64": {
+              "bytes": 1722857
+            },
+            "128": {
+              "bytes": 1722833
+            },
+            "0": {
+              "bytes": 1722815
+            }
+          },
+          "input_sha256": "52eed67eb5174a1cd53c4b3fb7c7da906fd576a778bcb708c8755a7686eae604",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 95.93724860000657
+        },
+        {
+          "scan_id": 543149,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1657539
+            },
+            "2": {
+              "bytes": 1656071
+            },
+            "4": {
+              "bytes": 1654986
+            },
+            "8": {
+              "bytes": 1654253
+            },
+            "16": {
+              "bytes": 1653989
+            },
+            "32": {
+              "bytes": 1653858
+            },
+            "64": {
+              "bytes": 1653793
+            },
+            "128": {
+              "bytes": 1653757
+            },
+            "0": {
+              "bytes": 1653737
+            }
+          },
+          "input_sha256": "c6ded2687675fbbeda8745d4223ef41b768190d59a358e9bc40dfc2b4dcd5bf0",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 97.16281139999046
+        },
+        {
+          "scan_id": 607235,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1660712
+            },
+            "2": {
+              "bytes": 1658965
+            },
+            "4": {
+              "bytes": 1657720
+            },
+            "8": {
+              "bytes": 1657013
+            },
+            "16": {
+              "bytes": 1656704
+            },
+            "32": {
+              "bytes": 1656524
+            },
+            "64": {
+              "bytes": 1656446
+            },
+            "128": {
+              "bytes": 1656398
+            },
+            "0": {
+              "bytes": 1656373
+            }
+          },
+          "input_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 95.92843680002261
+        },
+        {
+          "scan_id": 809737,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1714251
+            },
+            "2": {
+              "bytes": 1713107
+            },
+            "4": {
+              "bytes": 1712296
+            },
+            "8": {
+              "bytes": 1711722
+            },
+            "16": {
+              "bytes": 1711526
+            },
+            "32": {
+              "bytes": 1711426
+            },
+            "64": {
+              "bytes": 1711377
+            },
+            "128": {
+              "bytes": 1711338
+            },
+            "0": {
+              "bytes": 1711321
+            }
+          },
+          "input_sha256": "af17aa85a7f051bd1211ac4507e3c056cc066cd1e977f89de0d1d040047e8243",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 96.37236449998454
+        },
+        {
+          "scan_id": 818904,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1707928
+            },
+            "2": {
+              "bytes": 1705737
+            },
+            "4": {
+              "bytes": 1704497
+            },
+            "8": {
+              "bytes": 1703652
+            },
+            "16": {
+              "bytes": 1703293
+            },
+            "32": {
+              "bytes": 1703132
+            },
+            "64": {
+              "bytes": 1703034
+            },
+            "128": {
+              "bytes": 1703000
+            },
+            "0": {
+              "bytes": 1702981
+            }
+          },
+          "input_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 58.49565240001539
+        },
+        {
+          "scan_id": 997388,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1665467
+            },
+            "2": {
+              "bytes": 1663674
+            },
+            "4": {
+              "bytes": 1662482
+            },
+            "8": {
+              "bytes": 1661818
+            },
+            "16": {
+              "bytes": 1661547
+            },
+            "32": {
+              "bytes": 1661384
+            },
+            "64": {
+              "bytes": 1661285
+            },
+            "128": {
+              "bytes": 1661249
+            },
+            "0": {
+              "bytes": 1661234
+            }
+          },
+          "input_sha256": "cf67e6867c670f317b76c9d7c53c7b768ca50e3ad4ba3700c7f14ca885d4a50b",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 58.19737730000634
+        },
+        {
+          "scan_id": 998530,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "1": {
+              "bytes": 1695448
+            },
+            "2": {
+              "bytes": 1693627
+            },
+            "4": {
+              "bytes": 1692449
+            },
+            "8": {
+              "bytes": 1691657
+            },
+            "16": {
+              "bytes": 1691362
+            },
+            "32": {
+              "bytes": 1691203
+            },
+            "64": {
+              "bytes": 1691119
+            },
+            "128": {
+              "bytes": 1691083
+            },
+            "0": {
+              "bytes": 1691067
+            }
+          },
+          "input_sha256": "42d3bb99d26843b2d0fa93733c94ad5648f738753f895ab4c1f19481e94434d1",
+          "config_sha256": "c0056f403cc1cbd6b58f3713a39603d04f34db4b17a7a69beb0cdcfa08bbcd60",
+          "shared_encoding_seconds": 57.92481100000441
+        }
+      ]
+    }
+  },
+  "selected": {
+    "lowest_rate": {
+      "name": "expanded-rans",
+      "interval": 0,
+      "bytes": 16862023,
+      "bpv": 2.0936833230689764,
+      "bpv_including_checkpoint": 2.1958454187857597
+    },
+    "independent": {
+      "name": "expanded-rans",
+      "interval": 1,
+      "bytes": 16903587,
+      "bpv": 2.0988441423633186,
+      "bpv_including_checkpoint": 2.201006238080102
+    }
+  },
+  "criteria": "lowest full validation stream bytes, with an independent-slice comparator"
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "scan": 607235,
+    "label": "ar",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0
+    },
+    "bytes": 1515917,
+    "bpv": 1.8822475464876034
+  },
+  {
+    "scan": 192500,
+    "label": "ar",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0
+    },
+    "bytes": 1437798,
+    "bpv": 1.7852506158614112
+  },
+  {
+    "scan": 818904,
+    "label": "ar",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0
+    },
+    "bytes": 1554532,
+    "bpv": 1.9301940956770502
+  },
+  {
+    "scan": 607235,
+    "label": "ar-wide",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 2,
+      "local_scale": 0
+    },
+    "bytes": 1516714,
+    "bpv": 1.8832371463763509
+  },
+  {
+    "scan": 818904,
+    "label": "ar-wide",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 2,
+      "local_scale": 0
+    },
+    "bytes": 1555263,
+    "bpv": 1.9311017462650986
+  },
+  {
+    "scan": 192500,
+    "label": "ar-wide",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 2,
+      "local_scale": 0
+    },
+    "bytes": 1441240,
+    "bpv": 1.789524396058487
+  },
+  {
+    "scan": 607235,
+    "label": "ar-scale",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 2,
+      "local_scale": 2
+    },
+    "bytes": 1517235,
+    "bpv": 1.8838840491894469
+  },
+  {
+    "scan": 192500,
+    "label": "ar-scale",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 2,
+      "local_scale": 2
+    },
+    "bytes": 1441699,
+    "bpv": 1.7900943161951686
+  },
+  {
+    "scan": 818904,
+    "label": "ar-scale",
+    "cfg": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 2,
+      "local_scale": 2
+    },
+    "bytes": 1555093,
+    "bpv": 1.9308906647329942
+  }
+]

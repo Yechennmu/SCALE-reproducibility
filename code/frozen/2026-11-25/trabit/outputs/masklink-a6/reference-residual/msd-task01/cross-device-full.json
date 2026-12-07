@@ -1,0 +1,10 @@
+{
+  "dataset": "msd-task01",
+  "case": "BRATS_557",
+  "stream_sha256": "5b90f2e8fe791c1b0234074ac5becbdcd84f449f07f050059cc67298370c1bff",
+  "encode": "cuda",
+  "decode": "cpu",
+  "exact": true,
+  "volumes": 4,
+  "seconds": 209.70637950000037
+}

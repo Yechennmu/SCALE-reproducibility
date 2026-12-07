@@ -1,0 +1,139 @@
+{
+  "dataset": "brats",
+  "case": "BraTS2021_00016",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\separate-masks\\brats\\BraTS2021_00016.stream",
+  "bytes": 5655767,
+  "sha256": "64321db681ea36c5dd45c52e3e185c61bc559c04301eda8f4c07b068a369794e",
+  "encode_seconds": 88.8069207999979,
+  "source": [
+    {
+      "sha256": "d98c90529157416db56f5254debc2a90274dfd2d8ab998872fe1e8927c23ed2a",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1549851,
+      "independent_sha256": "3dd6ba0315ffffdd907e8e279436a1d960d0f52bb23317aba873f23b2388a48e",
+      "original_bytes": 1553338,
+      "jpegxl_bytes": 1689265
+    },
+    {
+      "sha256": "68a8313726c08c44eb712376dd3005bba00a85e40bca6d1a17e3384a7eeb96ad",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1638180,
+      "independent_sha256": "517fa5972402c93ce2c3548eed3e0ae32a22101cea38fbcdd937f0e5b7061ebe",
+      "original_bytes": 1641388,
+      "jpegxl_bytes": 1807309
+    },
+    {
+      "sha256": "82aa36dfb6e59a32f33a808d3b4f32e0dd79315376617af98eeea55beb4641cc",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1164537,
+      "independent_sha256": "25825b299c9e3d87968270cb274e55740a5bc75c5ab5fb932aaaad3b1db9a3a4",
+      "original_bytes": 1168297,
+      "jpegxl_bytes": 1348786
+    },
+    {
+      "sha256": "814d0af04e35f016146b1b9154d14bae8be06c1807235cf494e3d8363c062025",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1307446,
+      "independent_sha256": "3abc496758e2b1d2f3deb0d7235216c6fb53e3ae43ad6d449a33db763e6eb6f7",
+      "original_bytes": 1310411,
+      "jpegxl_bytes": 1453116
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "t1",
+      "bytes": 1549994,
+      "mask_bytes": 25743,
+      "active": false,
+      "sha256": "b0bbf14660c5c7e49ecbeeaec67fafe2c88379941e5065496b3f87511ab91a68",
+      "decoded": {
+        "sha256": "d98c90529157416db56f5254debc2a90274dfd2d8ab998872fe1e8927c23ed2a",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "t1ce",
+      "bytes": 1633711,
+      "mask_bytes": 25743,
+      "active": true,
+      "sha256": "c606ced9413010f6f8528e18ad5fb5fd27d1b45b4b57b56b995e1e4a5d437056",
+      "decoded": {
+        "sha256": "68a8313726c08c44eb712376dd3005bba00a85e40bca6d1a17e3384a7eeb96ad",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "t2",
+      "bytes": 1164573,
+      "mask_bytes": 25743,
+      "active": false,
+      "sha256": "fa2150c6ad4217edbc671bb8ace2ccd7d56ff5c989421db89f1fc97bba1b0eb0",
+      "decoded": {
+        "sha256": "82aa36dfb6e59a32f33a808d3b4f32e0dd79315376617af98eeea55beb4641cc",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "flair",
+      "bytes": 1307465,
+      "mask_bytes": 25743,
+      "active": false,
+      "sha256": "197caa63d240960b673eb557784d1938dd7fabe19958d6c37cc03bc554d21d8d",
+      "decoded": {
+        "sha256": "814d0af04e35f016146b1b9154d14bae8be06c1807235cf494e3d8363c062025",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    }
+  ],
+  "protocol_sha256": "68f2860c83ec98181c2d0b7072090bf9e3f7534948ae797223c3ec5b8ebf15bf",
+  "decode_seconds": 49.46882340000229
+}

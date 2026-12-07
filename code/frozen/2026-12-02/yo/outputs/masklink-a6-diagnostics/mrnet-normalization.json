@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "20d2193caa0eaab82767ea7e6ae80455c0f5477fdbb3bc8bca4199e7c54cd93c",
+  "fit_volumes": 3384,
+  "nonzero_voxels": 6760627366,
+  "p5": 5,
+  "median": 44,
+  "p95": 183,
+  "location": 44,
+  "scale": 89.0,
+  "bytes": 16,
+  "sha256": "0525b9b23a1da6ff1add726eafe83eb3f52af707f40a3ab6dc298aa58e7336fd"
+}

@@ -1,0 +1,29 @@
+{
+  "baseline": "A6 MosMedData C2",
+  "fit": {
+    "edges": [
+      -1050,
+      -960,
+      -850,
+      -550,
+      -230,
+      -50,
+      125
+    ],
+    "fit_stride": 4,
+    "floor": 9,
+    "huber": 0.88,
+    "iterations": 4,
+    "ridge": 32,
+    "spread": 0.11
+  },
+  "entropy": {
+    "brotli": 11,
+    "kind": "arith",
+    "options": {
+      "history": 1023,
+      "mag_step": 8,
+      "strength": 64
+    }
+  }
+}

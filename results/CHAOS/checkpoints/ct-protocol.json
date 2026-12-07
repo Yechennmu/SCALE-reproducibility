@@ -1,0 +1,21 @@
+{
+  "split_sha256": "36c09a22a3c127d603e5ab3e8281a3e81d577d0e2ec4a0473f46fca1621a73ea",
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "initialization": "Calibrator() with fresh seeded parameters",
+  "pretrained_checkpoint": null,
+  "steps": 4200,
+  "seed": 42,
+  "batch_size": 20,
+  "expected_train_volumes": 20,
+  "patches_per_level_per_volume": 64,
+  "sampling_level_probabilities": [
+    0.73,
+    0.2,
+    0.055,
+    0.015
+  ],
+  "optimizer": "AdamW, 1e-3 to 8e-5 cosine decay, weight decay 1e-4",
+  "loss": "Quantized Laplace proxy with auxiliary L1, inherited from MaskLink A6 IXI refit",
+  "checkpoint_selection": "Fixed final training step, chosen before evaluation.",
+  "diagnostic_profile": "CHAOS-v1.03 CT official train, raw DICOM 16-bit words"
+}

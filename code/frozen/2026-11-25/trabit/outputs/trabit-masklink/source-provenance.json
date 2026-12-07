@@ -1,0 +1,20 @@
+{
+  "original_result": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-01\\ixi-full-cohort\\outputs\\ixi_opt_vol_secondary_results.json",
+  "original_result_sha256": "20d9948d35d2f10cc730214290286a36ff947d26ce958672650f53417107c188",
+  "original_sources": {
+    "ixi_entropy_opt.py": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-01\\ixi-full-cohort\\work\\ixi_entropy_opt.py",
+    "ixi_calibrated_predictor.py": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-01\\ixi-full-cohort\\work\\ixi_calibrated_predictor.py",
+    "ixi_entropy_opt.dll": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-01\\ixi-full-cohort\\work\\ixi_entropy_opt.dll",
+    "ixi_entropy_opt.c": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-01\\ixi-full-cohort\\work\\ixi_entropy_opt.c",
+    "ixi_entropy_opt_combined.py": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-01\\ixi-full-cohort\\work\\ixi_entropy_opt_combined.py"
+  },
+  "original_sha256": {
+    "ixi_entropy_opt.py": "efca93681707d5e0ec626136974dd805139a779adf2e255249ad20058ee54584",
+    "ixi_calibrated_predictor.py": "202cd8d25447baacd713fffbf3c2ce102d5f4b54f9ddfcc625d50e450b3af18a",
+    "ixi_entropy_opt.dll": "ff6b46d0ffe75825034e4af080d2c4008ff3d63bb00fc284c91aedb1e5c8efef",
+    "ixi_entropy_opt.c": "d88d924270247592d1f961ceeec83f0f294ba054b729344ece1634ba2c9179a4",
+    "ixi_entropy_opt_combined.py": "58f55e65101e4ee056b2e0125f11e1aa4213d0df3a4c02e10b1b0314794c021e"
+  },
+  "original_joint_bpv": 7.549072265625,
+  "original_delta_bytes": -1432105
+}

@@ -1,0 +1,3365 @@
+{
+  "release": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\release.json",
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "initialization": "Calibrator() with fresh seeded parameters",
+  "pretrained_checkpoint": null,
+  "calibrators": {
+    "mrnet": {
+      "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-02\\yo\\outputs\\masklink-a6-from-scratch\\checkpoints\\mrnet-calibrator.pt",
+      "sha256": "85b0fe02aab8479bf0294316086c8b0e3606812a5be8c908a5c65a9ca723cbbe",
+      "bytes": 434947
+    },
+    "ct": {
+      "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-02\\yo\\outputs\\masklink-a6-from-scratch\\checkpoints\\ct-calibrator.pt",
+      "sha256": "64acc70887971293108e9d1c1f807c2851e49b8c990396fabdb95e9d7d955009",
+      "bytes": 434857
+    }
+  },
+  "split_sha256": "b31b5adc52a7a3f27b8c57e6dc33b9593fd8f46e08946ce8f335f2564a689ae9",
+  "volume_counts": {
+    "mrnet": 360,
+    "mrnet/axial": 120,
+    "ct": 45,
+    "ct/CT-3": 45,
+    "mrnet/coronal": 120,
+    "mrnet/sagittal": 120
+  },
+  "model_settings": {
+    "mrnet": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "mrnet-calibrator.pt",
+      "calibrator_sha256": "85b0fe02aab8479bf0294316086c8b0e3606812a5be8c908a5c65a9ca723cbbe"
+    },
+    "ct": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "ct-calibrator.pt",
+      "calibrator_sha256": "64acc70887971293108e9d1c1f807c2851e49b8c990396fabdb95e9d7d955009"
+    }
+  },
+  "model_config": {
+    "mrnet": {
+      "dataset": "mrnet",
+      "m2": false,
+      "intensity": true,
+      "scale": true,
+      "adapt": "volume",
+      "entropy": "arithmetic",
+      "history": null,
+      "references": false,
+      "arm": "external-from-scratch",
+      "support": "independent",
+      "probability": "full"
+    },
+    "ct": {
+      "dataset": "ct",
+      "m2": false,
+      "intensity": true,
+      "scale": true,
+      "adapt": "volume",
+      "entropy": "arithmetic",
+      "history": null,
+      "references": false,
+      "arm": "external-from-scratch",
+      "support": "independent",
+      "probability": "full"
+    }
+  },
+  "input": "Stored voxel values, original MRNet slices and CT z/y/x ordering. CT scaling retained as metadata.",
+  "byte_scope": "Complete voxel streams. Source file headers and container metadata excluded.",
+  "jobs": [
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1130",
+      "member": "axial/1130.npy",
+      "crc32": "877117b8",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1064",
+      "member": "CT-3/study_1064.nii",
+      "crc32": "c1f8f4f7",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1130",
+      "member": "coronal/1130.npy",
+      "crc32": "79145fbe",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1130",
+      "member": "sagittal/1130.npy",
+      "crc32": "65fc0d5c",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1131",
+      "member": "axial/1131.npy",
+      "crc32": "170bd10d",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1131",
+      "member": "coronal/1131.npy",
+      "crc32": "c1469ed0",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1131",
+      "member": "sagittal/1131.npy",
+      "crc32": "d5d3c1e2",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1132",
+      "member": "axial/1132.npy",
+      "crc32": "e0ad1be0",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1132",
+      "member": "coronal/1132.npy",
+      "crc32": "963e7523",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1132",
+      "member": "sagittal/1132.npy",
+      "crc32": "24c43fb4",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1133",
+      "member": "axial/1133.npy",
+      "crc32": "2f60a52d",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1133",
+      "member": "coronal/1133.npy",
+      "crc32": "be8aad1b",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1133",
+      "member": "sagittal/1133.npy",
+      "crc32": "e755421e",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1134",
+      "member": "axial/1134.npy",
+      "crc32": "5912f3ae",
+      "file_bytes": 2031744
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1134",
+      "member": "coronal/1134.npy",
+      "crc32": "a5fc2d59",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1134",
+      "member": "sagittal/1134.npy",
+      "crc32": "6d92693e",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1135",
+      "member": "axial/1135.npy",
+      "crc32": "f170181c",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1065",
+      "member": "CT-3/study_1065.nii",
+      "crc32": "701ff10d",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1135",
+      "member": "coronal/1135.npy",
+      "crc32": "066df7e0",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1135",
+      "member": "sagittal/1135.npy",
+      "crc32": "f97c8618",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1136",
+      "member": "axial/1136.npy",
+      "crc32": "9b8b5a7a",
+      "file_bytes": 3408000
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1136",
+      "member": "coronal/1136.npy",
+      "crc32": "5e6b0093",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1136",
+      "member": "sagittal/1136.npy",
+      "crc32": "8bc22f16",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1137",
+      "member": "axial/1137.npy",
+      "crc32": "d5a160fe",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1137",
+      "member": "coronal/1137.npy",
+      "crc32": "ce832c3e",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1137",
+      "member": "sagittal/1137.npy",
+      "crc32": "5c6304e0",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1066",
+      "member": "CT-3/study_1066.nii",
+      "crc32": "80b8b2f1",
+      "file_bytes": 20971872
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1138",
+      "member": "axial/1138.npy",
+      "crc32": "c45b1f24",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1138",
+      "member": "coronal/1138.npy",
+      "crc32": "214031f6",
+      "file_bytes": 1114240
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1138",
+      "member": "sagittal/1138.npy",
+      "crc32": "8d0119df",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1139",
+      "member": "axial/1139.npy",
+      "crc32": "506aaf2b",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1139",
+      "member": "coronal/1139.npy",
+      "crc32": "8ec5da24",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1139",
+      "member": "sagittal/1139.npy",
+      "crc32": "87f628fb",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1140",
+      "member": "axial/1140.npy",
+      "crc32": "86f0e30d",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1140",
+      "member": "coronal/1140.npy",
+      "crc32": "4392554f",
+      "file_bytes": 2556032
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1067",
+      "member": "CT-3/study_1067.nii",
+      "crc32": "42d00e42",
+      "file_bytes": 18350432
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1140",
+      "member": "sagittal/1140.npy",
+      "crc32": "124de0c8",
+      "file_bytes": 2687104
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1141",
+      "member": "axial/1141.npy",
+      "crc32": "c3a492e2",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1141",
+      "member": "coronal/1141.npy",
+      "crc32": "40057996",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1141",
+      "member": "sagittal/1141.npy",
+      "crc32": "7ec1c9b7",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1142",
+      "member": "axial/1142.npy",
+      "crc32": "61d8d895",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1142",
+      "member": "coronal/1142.npy",
+      "crc32": "37812a9b",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1142",
+      "member": "sagittal/1142.npy",
+      "crc32": "f8bf29b7",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1143",
+      "member": "axial/1143.npy",
+      "crc32": "287e8d3e",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1068",
+      "member": "CT-3/study_1068.nii",
+      "crc32": "9ae715e1",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1143",
+      "member": "coronal/1143.npy",
+      "crc32": "27548d65",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1143",
+      "member": "sagittal/1143.npy",
+      "crc32": "e98b1e19",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1144",
+      "member": "axial/1144.npy",
+      "crc32": "600911cd",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1144",
+      "member": "coronal/1144.npy",
+      "crc32": "22184202",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1144",
+      "member": "sagittal/1144.npy",
+      "crc32": "d9f86e98",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1145",
+      "member": "axial/1145.npy",
+      "crc32": "604d55ec",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1145",
+      "member": "coronal/1145.npy",
+      "crc32": "24179cf8",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1145",
+      "member": "sagittal/1145.npy",
+      "crc32": "ceae8cdd",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1069",
+      "member": "CT-3/study_1069.nii",
+      "crc32": "5cc39428",
+      "file_bytes": 25166176
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1146",
+      "member": "axial/1146.npy",
+      "crc32": "a9a4848c",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1146",
+      "member": "coronal/1146.npy",
+      "crc32": "9f124e46",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1146",
+      "member": "sagittal/1146.npy",
+      "crc32": "dcc10839",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1147",
+      "member": "axial/1147.npy",
+      "crc32": "7471c621",
+      "file_bytes": 1900672
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1147",
+      "member": "coronal/1147.npy",
+      "crc32": "8913f14c",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1147",
+      "member": "sagittal/1147.npy",
+      "crc32": "ac83a74e",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1148",
+      "member": "axial/1148.npy",
+      "crc32": "3b9a57a0",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1148",
+      "member": "coronal/1148.npy",
+      "crc32": "210f9372",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1070",
+      "member": "CT-3/study_1070.nii",
+      "crc32": "577d56d5",
+      "file_bytes": 20971872
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1148",
+      "member": "sagittal/1148.npy",
+      "crc32": "32d5dfa8",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1149",
+      "member": "axial/1149.npy",
+      "crc32": "0986a183",
+      "file_bytes": 1900672
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1149",
+      "member": "coronal/1149.npy",
+      "crc32": "b7d3ab9b",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1149",
+      "member": "sagittal/1149.npy",
+      "crc32": "b557bd1c",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1150",
+      "member": "axial/1150.npy",
+      "crc32": "8c62a00c",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1150",
+      "member": "coronal/1150.npy",
+      "crc32": "8ef502bb",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1150",
+      "member": "sagittal/1150.npy",
+      "crc32": "2d9e70ad",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1151",
+      "member": "axial/1151.npy",
+      "crc32": "eaacab27",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1071",
+      "member": "CT-3/study_1071.nii",
+      "crc32": "9ab5744e",
+      "file_bytes": 19399008
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1151",
+      "member": "coronal/1151.npy",
+      "crc32": "c993f964",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1151",
+      "member": "sagittal/1151.npy",
+      "crc32": "c7e3cc24",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1152",
+      "member": "axial/1152.npy",
+      "crc32": "72a17bdb",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1152",
+      "member": "coronal/1152.npy",
+      "crc32": "4576f263",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1152",
+      "member": "sagittal/1152.npy",
+      "crc32": "2030993a",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1153",
+      "member": "axial/1153.npy",
+      "crc32": "1846f7d2",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1153",
+      "member": "coronal/1153.npy",
+      "crc32": "591fc291",
+      "file_bytes": 1179776
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1153",
+      "member": "sagittal/1153.npy",
+      "crc32": "19321cd8",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1072",
+      "member": "CT-3/study_1072.nii",
+      "crc32": "9a0b43ad",
+      "file_bytes": 17301856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1154",
+      "member": "axial/1154.npy",
+      "crc32": "07de2c44",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1154",
+      "member": "coronal/1154.npy",
+      "crc32": "e3c91a16",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1154",
+      "member": "sagittal/1154.npy",
+      "crc32": "9f40068f",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1155",
+      "member": "axial/1155.npy",
+      "crc32": "b17da203",
+      "file_bytes": 3145856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1155",
+      "member": "coronal/1155.npy",
+      "crc32": "c6d4643b",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1155",
+      "member": "sagittal/1155.npy",
+      "crc32": "f81582b7",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1156",
+      "member": "axial/1156.npy",
+      "crc32": "aa9c6dce",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1156",
+      "member": "coronal/1156.npy",
+      "crc32": "0be4ea24",
+      "file_bytes": 3014784
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1073",
+      "member": "CT-3/study_1073.nii",
+      "crc32": "526e560b",
+      "file_bytes": 18874720
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1156",
+      "member": "sagittal/1156.npy",
+      "crc32": "7b1dbe7c",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1157",
+      "member": "axial/1157.npy",
+      "crc32": "a3975639",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1157",
+      "member": "coronal/1157.npy",
+      "crc32": "82038e61",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1157",
+      "member": "sagittal/1157.npy",
+      "crc32": "0b47aab4",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1158",
+      "member": "axial/1158.npy",
+      "crc32": "bc53fcd4",
+      "file_bytes": 2818176
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1158",
+      "member": "coronal/1158.npy",
+      "crc32": "e1605f13",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1158",
+      "member": "sagittal/1158.npy",
+      "crc32": "23baff9a",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1159",
+      "member": "axial/1159.npy",
+      "crc32": "114ce9fc",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1074",
+      "member": "CT-3/study_1074.nii",
+      "crc32": "189ec41c",
+      "file_bytes": 20447584
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1159",
+      "member": "coronal/1159.npy",
+      "crc32": "afa6d9d9",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1159",
+      "member": "sagittal/1159.npy",
+      "crc32": "92a218dc",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1160",
+      "member": "axial/1160.npy",
+      "crc32": "253fe518",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1160",
+      "member": "coronal/1160.npy",
+      "crc32": "3fac7ecf",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1160",
+      "member": "sagittal/1160.npy",
+      "crc32": "03ee2dd4",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1161",
+      "member": "axial/1161.npy",
+      "crc32": "19b2988b",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1161",
+      "member": "coronal/1161.npy",
+      "crc32": "6bce7f8c",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1161",
+      "member": "sagittal/1161.npy",
+      "crc32": "34ca8fb7",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1075",
+      "member": "CT-3/study_1075.nii",
+      "crc32": "335085cc",
+      "file_bytes": 20971872
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1162",
+      "member": "axial/1162.npy",
+      "crc32": "2902c83d",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1162",
+      "member": "coronal/1162.npy",
+      "crc32": "35ca8f57",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1162",
+      "member": "sagittal/1162.npy",
+      "crc32": "4e03962b",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1163",
+      "member": "axial/1163.npy",
+      "crc32": "602ff0f6",
+      "file_bytes": 3276928
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1163",
+      "member": "coronal/1163.npy",
+      "crc32": "23217a3f",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1163",
+      "member": "sagittal/1163.npy",
+      "crc32": "bb429167",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1164",
+      "member": "axial/1164.npy",
+      "crc32": "4f77722c",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1164",
+      "member": "coronal/1164.npy",
+      "crc32": "a17d829e",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1076",
+      "member": "CT-3/study_1076.nii",
+      "crc32": "5a3e40a1",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1164",
+      "member": "sagittal/1164.npy",
+      "crc32": "ada25193",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1165",
+      "member": "axial/1165.npy",
+      "crc32": "5c978f79",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1165",
+      "member": "coronal/1165.npy",
+      "crc32": "032a53ba",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1165",
+      "member": "sagittal/1165.npy",
+      "crc32": "709cfb89",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1166",
+      "member": "axial/1166.npy",
+      "crc32": "4f133758",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1166",
+      "member": "coronal/1166.npy",
+      "crc32": "5b276d77",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1166",
+      "member": "sagittal/1166.npy",
+      "crc32": "f8336c60",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1167",
+      "member": "axial/1167.npy",
+      "crc32": "43758670",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1077",
+      "member": "CT-3/study_1077.nii",
+      "crc32": "7ba21b85",
+      "file_bytes": 17301856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1167",
+      "member": "coronal/1167.npy",
+      "crc32": "b5ad5673",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1167",
+      "member": "sagittal/1167.npy",
+      "crc32": "ce122198",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1168",
+      "member": "axial/1168.npy",
+      "crc32": "6401dfa8",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1168",
+      "member": "coronal/1168.npy",
+      "crc32": "b027635e",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1168",
+      "member": "sagittal/1168.npy",
+      "crc32": "2c5e2830",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1169",
+      "member": "axial/1169.npy",
+      "crc32": "ca66c255",
+      "file_bytes": 2031744
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1169",
+      "member": "coronal/1169.npy",
+      "crc32": "9a74b134",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1169",
+      "member": "sagittal/1169.npy",
+      "crc32": "297b1821",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1078",
+      "member": "CT-3/study_1078.nii",
+      "crc32": "ed0e021d",
+      "file_bytes": 17826144
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1170",
+      "member": "axial/1170.npy",
+      "crc32": "6437405f",
+      "file_bytes": 2031744
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1170",
+      "member": "coronal/1170.npy",
+      "crc32": "64067dbe",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1170",
+      "member": "sagittal/1170.npy",
+      "crc32": "479c4ba6",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1171",
+      "member": "axial/1171.npy",
+      "crc32": "25b39a66",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1171",
+      "member": "coronal/1171.npy",
+      "crc32": "2485bb24",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1171",
+      "member": "sagittal/1171.npy",
+      "crc32": "07e20cf7",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1172",
+      "member": "axial/1172.npy",
+      "crc32": "9714c02c",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1172",
+      "member": "coronal/1172.npy",
+      "crc32": "449b5aad",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1079",
+      "member": "CT-3/study_1079.nii",
+      "crc32": "23e1d953",
+      "file_bytes": 20971872
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1172",
+      "member": "sagittal/1172.npy",
+      "crc32": "7dfb94cf",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1173",
+      "member": "axial/1173.npy",
+      "crc32": "e926c218",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1173",
+      "member": "coronal/1173.npy",
+      "crc32": "c7c68f64",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1173",
+      "member": "sagittal/1173.npy",
+      "crc32": "12ac7ea2",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1174",
+      "member": "axial/1174.npy",
+      "crc32": "be1d0b01",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1174",
+      "member": "coronal/1174.npy",
+      "crc32": "393df60f",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1174",
+      "member": "sagittal/1174.npy",
+      "crc32": "aa5052dd",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1175",
+      "member": "axial/1175.npy",
+      "crc32": "b7261765",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1080",
+      "member": "CT-3/study_1080.nii",
+      "crc32": "77a73311",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1175",
+      "member": "coronal/1175.npy",
+      "crc32": "4ec49a6c",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1175",
+      "member": "sagittal/1175.npy",
+      "crc32": "7015f4a7",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1176",
+      "member": "axial/1176.npy",
+      "crc32": "5fcb23df",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1176",
+      "member": "coronal/1176.npy",
+      "crc32": "49ac0956",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1176",
+      "member": "sagittal/1176.npy",
+      "crc32": "1270df99",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1177",
+      "member": "axial/1177.npy",
+      "crc32": "50087527",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1177",
+      "member": "coronal/1177.npy",
+      "crc32": "e1d17989",
+      "file_bytes": 1245312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1177",
+      "member": "sagittal/1177.npy",
+      "crc32": "45840031",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1081",
+      "member": "CT-3/study_1081.nii",
+      "crc32": "6e992d8e",
+      "file_bytes": 17826144
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1178",
+      "member": "axial/1178.npy",
+      "crc32": "d827fe8c",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1178",
+      "member": "coronal/1178.npy",
+      "crc32": "fe9a49b5",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1178",
+      "member": "sagittal/1178.npy",
+      "crc32": "870953b4",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1179",
+      "member": "axial/1179.npy",
+      "crc32": "bc077d24",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1179",
+      "member": "coronal/1179.npy",
+      "crc32": "d33439d8",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1179",
+      "member": "sagittal/1179.npy",
+      "crc32": "937a0940",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1180",
+      "member": "axial/1180.npy",
+      "crc32": "c15bf4e2",
+      "file_bytes": 3014784
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1180",
+      "member": "coronal/1180.npy",
+      "crc32": "aef66a58",
+      "file_bytes": 3145856
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1082",
+      "member": "CT-3/study_1082.nii",
+      "crc32": "5b3d5113",
+      "file_bytes": 20447584
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1180",
+      "member": "sagittal/1180.npy",
+      "crc32": "c1342cce",
+      "file_bytes": 2949248
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1181",
+      "member": "axial/1181.npy",
+      "crc32": "16570daf",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1181",
+      "member": "coronal/1181.npy",
+      "crc32": "6a9302c7",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1181",
+      "member": "sagittal/1181.npy",
+      "crc32": "3e63744b",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1182",
+      "member": "axial/1182.npy",
+      "crc32": "9f24501e",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1182",
+      "member": "coronal/1182.npy",
+      "crc32": "42079807",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1182",
+      "member": "sagittal/1182.npy",
+      "crc32": "3fd97d92",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1183",
+      "member": "axial/1183.npy",
+      "crc32": "7d54f111",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1083",
+      "member": "CT-3/study_1083.nii",
+      "crc32": "88c83bc1",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1183",
+      "member": "coronal/1183.npy",
+      "crc32": "5f0373a7",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1183",
+      "member": "sagittal/1183.npy",
+      "crc32": "43e951df",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1184",
+      "member": "axial/1184.npy",
+      "crc32": "81f04b5f",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1184",
+      "member": "coronal/1184.npy",
+      "crc32": "ba97357c",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1184",
+      "member": "sagittal/1184.npy",
+      "crc32": "61100017",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1185",
+      "member": "axial/1185.npy",
+      "crc32": "c76be314",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1185",
+      "member": "coronal/1185.npy",
+      "crc32": "a25c80a8",
+      "file_bytes": 1114240
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1185",
+      "member": "sagittal/1185.npy",
+      "crc32": "8d90f18c",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1084",
+      "member": "CT-3/study_1084.nii",
+      "crc32": "eaf25a75",
+      "file_bytes": 24117600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1186",
+      "member": "axial/1186.npy",
+      "crc32": "242532e3",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1186",
+      "member": "coronal/1186.npy",
+      "crc32": "57f4d8a4",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1186",
+      "member": "sagittal/1186.npy",
+      "crc32": "07ec0e98",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1187",
+      "member": "axial/1187.npy",
+      "crc32": "31aa3ac9",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1187",
+      "member": "coronal/1187.npy",
+      "crc32": "dcf84e89",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1187",
+      "member": "sagittal/1187.npy",
+      "crc32": "f98401d0",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1188",
+      "member": "axial/1188.npy",
+      "crc32": "ef0d644f",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1188",
+      "member": "coronal/1188.npy",
+      "crc32": "30f69646",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1085",
+      "member": "CT-3/study_1085.nii",
+      "crc32": "384cf20b",
+      "file_bytes": 22020448
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1188",
+      "member": "sagittal/1188.npy",
+      "crc32": "caaa7526",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1189",
+      "member": "axial/1189.npy",
+      "crc32": "06caf807",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1189",
+      "member": "coronal/1189.npy",
+      "crc32": "1f3875b9",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1189",
+      "member": "sagittal/1189.npy",
+      "crc32": "65af30e8",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1190",
+      "member": "axial/1190.npy",
+      "crc32": "b2a26dec",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1190",
+      "member": "coronal/1190.npy",
+      "crc32": "e5c86145",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1190",
+      "member": "sagittal/1190.npy",
+      "crc32": "f0b8d35e",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1191",
+      "member": "axial/1191.npy",
+      "crc32": "5784aa0e",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1086",
+      "member": "CT-3/study_1086.nii",
+      "crc32": "0732eebc",
+      "file_bytes": 18874720
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1191",
+      "member": "coronal/1191.npy",
+      "crc32": "ab8568ec",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1191",
+      "member": "sagittal/1191.npy",
+      "crc32": "0fe8dbbe",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1192",
+      "member": "axial/1192.npy",
+      "crc32": "1cd95eed",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1192",
+      "member": "coronal/1192.npy",
+      "crc32": "0b1ebef4",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1192",
+      "member": "sagittal/1192.npy",
+      "crc32": "22f2deb4",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1193",
+      "member": "axial/1193.npy",
+      "crc32": "459df564",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1193",
+      "member": "coronal/1193.npy",
+      "crc32": "d4a737b4",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1193",
+      "member": "sagittal/1193.npy",
+      "crc32": "a1f0eadf",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1087",
+      "member": "CT-3/study_1087.nii",
+      "crc32": "6acf3aca",
+      "file_bytes": 21496160
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1194",
+      "member": "axial/1194.npy",
+      "crc32": "37977c35",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1194",
+      "member": "coronal/1194.npy",
+      "crc32": "56f24e50",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1194",
+      "member": "sagittal/1194.npy",
+      "crc32": "62ad7daf",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1195",
+      "member": "axial/1195.npy",
+      "crc32": "2d86fd64",
+      "file_bytes": 2687104
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1195",
+      "member": "coronal/1195.npy",
+      "crc32": "7d6db0e0",
+      "file_bytes": 1900672
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1195",
+      "member": "sagittal/1195.npy",
+      "crc32": "47cd588c",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1196",
+      "member": "axial/1196.npy",
+      "crc32": "e4305d3d",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1196",
+      "member": "coronal/1196.npy",
+      "crc32": "67544d94",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1088",
+      "member": "CT-3/study_1088.nii",
+      "crc32": "1741c397",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1196",
+      "member": "sagittal/1196.npy",
+      "crc32": "6cd0c5af",
+      "file_bytes": 2556032
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1197",
+      "member": "axial/1197.npy",
+      "crc32": "57cf751f",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1197",
+      "member": "coronal/1197.npy",
+      "crc32": "60dcfffc",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1197",
+      "member": "sagittal/1197.npy",
+      "crc32": "67b88c00",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1198",
+      "member": "axial/1198.npy",
+      "crc32": "532fab7c",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1198",
+      "member": "coronal/1198.npy",
+      "crc32": "219ad176",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1198",
+      "member": "sagittal/1198.npy",
+      "crc32": "b7070460",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1199",
+      "member": "axial/1199.npy",
+      "crc32": "ceb8a02e",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1089",
+      "member": "CT-3/study_1089.nii",
+      "crc32": "c9062d48",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1199",
+      "member": "coronal/1199.npy",
+      "crc32": "b0ebee91",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1199",
+      "member": "sagittal/1199.npy",
+      "crc32": "77cb46e7",
+      "file_bytes": 2031744
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1200",
+      "member": "axial/1200.npy",
+      "crc32": "90f75ad8",
+      "file_bytes": 1900672
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1200",
+      "member": "coronal/1200.npy",
+      "crc32": "afdccc76",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1200",
+      "member": "sagittal/1200.npy",
+      "crc32": "48f6e5db",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1201",
+      "member": "axial/1201.npy",
+      "crc32": "5fd63235",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1201",
+      "member": "coronal/1201.npy",
+      "crc32": "780e97de",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1201",
+      "member": "sagittal/1201.npy",
+      "crc32": "ec297fc2",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1090",
+      "member": "CT-3/study_1090.nii",
+      "crc32": "4648e976",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1202",
+      "member": "axial/1202.npy",
+      "crc32": "eed1e0b7",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1202",
+      "member": "coronal/1202.npy",
+      "crc32": "edb88677",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1202",
+      "member": "sagittal/1202.npy",
+      "crc32": "d43ba2c4",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1203",
+      "member": "axial/1203.npy",
+      "crc32": "11772cb0",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1203",
+      "member": "coronal/1203.npy",
+      "crc32": "1ada57cb",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1203",
+      "member": "sagittal/1203.npy",
+      "crc32": "de3b146c",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1204",
+      "member": "axial/1204.npy",
+      "crc32": "c5351402",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1204",
+      "member": "coronal/1204.npy",
+      "crc32": "46ba58ba",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1091",
+      "member": "CT-3/study_1091.nii",
+      "crc32": "0deea4bc",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1204",
+      "member": "sagittal/1204.npy",
+      "crc32": "17d843da",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1205",
+      "member": "axial/1205.npy",
+      "crc32": "e250136a",
+      "file_bytes": 2687104
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1205",
+      "member": "coronal/1205.npy",
+      "crc32": "f7af2a66",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1205",
+      "member": "sagittal/1205.npy",
+      "crc32": "02542d21",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1206",
+      "member": "axial/1206.npy",
+      "crc32": "99c81137",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1206",
+      "member": "coronal/1206.npy",
+      "crc32": "d2d59538",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1206",
+      "member": "sagittal/1206.npy",
+      "crc32": "0899fd6d",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1207",
+      "member": "axial/1207.npy",
+      "crc32": "8c5d4c0c",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1092",
+      "member": "CT-3/study_1092.nii",
+      "crc32": "de42e6e2",
+      "file_bytes": 20971872
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1207",
+      "member": "coronal/1207.npy",
+      "crc32": "9f768863",
+      "file_bytes": 1114240
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1207",
+      "member": "sagittal/1207.npy",
+      "crc32": "b7f8e5a2",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1208",
+      "member": "axial/1208.npy",
+      "crc32": "3bd16ea7",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1208",
+      "member": "coronal/1208.npy",
+      "crc32": "a754bb09",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1208",
+      "member": "sagittal/1208.npy",
+      "crc32": "50ddd65a",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1209",
+      "member": "axial/1209.npy",
+      "crc32": "469ddc38",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1209",
+      "member": "coronal/1209.npy",
+      "crc32": "e41e151b",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1209",
+      "member": "sagittal/1209.npy",
+      "crc32": "801b9e28",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1093",
+      "member": "CT-3/study_1093.nii",
+      "crc32": "dae65ed7",
+      "file_bytes": 20971872
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1210",
+      "member": "axial/1210.npy",
+      "crc32": "f1f4e829",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1210",
+      "member": "coronal/1210.npy",
+      "crc32": "6f997fc3",
+      "file_bytes": 1245312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1210",
+      "member": "sagittal/1210.npy",
+      "crc32": "3231f918",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1211",
+      "member": "axial/1211.npy",
+      "crc32": "586107ed",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1211",
+      "member": "coronal/1211.npy",
+      "crc32": "5001269e",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1211",
+      "member": "sagittal/1211.npy",
+      "crc32": "d0a93dba",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1212",
+      "member": "axial/1212.npy",
+      "crc32": "09c2355b",
+      "file_bytes": 1900672
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1212",
+      "member": "coronal/1212.npy",
+      "crc32": "ce070509",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1094",
+      "member": "CT-3/study_1094.nii",
+      "crc32": "59bb88c6",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1212",
+      "member": "sagittal/1212.npy",
+      "crc32": "f96cd736",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1213",
+      "member": "axial/1213.npy",
+      "crc32": "4575b795",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1213",
+      "member": "coronal/1213.npy",
+      "crc32": "c5eddb86",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1213",
+      "member": "sagittal/1213.npy",
+      "crc32": "ea8ddce9",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1214",
+      "member": "axial/1214.npy",
+      "crc32": "5b157857",
+      "file_bytes": 3014784
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1214",
+      "member": "coronal/1214.npy",
+      "crc32": "c1affab8",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1214",
+      "member": "sagittal/1214.npy",
+      "crc32": "1e420985",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1215",
+      "member": "axial/1215.npy",
+      "crc32": "a3dba2f2",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1095",
+      "member": "CT-3/study_1095.nii",
+      "crc32": "4f673e18",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1215",
+      "member": "coronal/1215.npy",
+      "crc32": "b6e70a1a",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1215",
+      "member": "sagittal/1215.npy",
+      "crc32": "cda95683",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1216",
+      "member": "axial/1216.npy",
+      "crc32": "0d83b2c7",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1216",
+      "member": "coronal/1216.npy",
+      "crc32": "d51c51fb",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1216",
+      "member": "sagittal/1216.npy",
+      "crc32": "6715e9c2",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1217",
+      "member": "axial/1217.npy",
+      "crc32": "4b52c4c3",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1217",
+      "member": "coronal/1217.npy",
+      "crc32": "93795ed8",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1217",
+      "member": "sagittal/1217.npy",
+      "crc32": "c0101e3d",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1096",
+      "member": "CT-3/study_1096.nii",
+      "crc32": "3d6bb924",
+      "file_bytes": 21496160
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1218",
+      "member": "axial/1218.npy",
+      "crc32": "f307c1b9",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1218",
+      "member": "coronal/1218.npy",
+      "crc32": "25fcf404",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1218",
+      "member": "sagittal/1218.npy",
+      "crc32": "5efe4823",
+      "file_bytes": 1507456
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1219",
+      "member": "axial/1219.npy",
+      "crc32": "360188fb",
+      "file_bytes": 2687104
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1219",
+      "member": "coronal/1219.npy",
+      "crc32": "76e85775",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1219",
+      "member": "sagittal/1219.npy",
+      "crc32": "e66716ea",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1220",
+      "member": "axial/1220.npy",
+      "crc32": "f642201d",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1220",
+      "member": "coronal/1220.npy",
+      "crc32": "4392143f",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1097",
+      "member": "CT-3/study_1097.nii",
+      "crc32": "fcb5b7b4",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1220",
+      "member": "sagittal/1220.npy",
+      "crc32": "ffae1017",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1221",
+      "member": "axial/1221.npy",
+      "crc32": "d8009c8a",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1221",
+      "member": "coronal/1221.npy",
+      "crc32": "ac833657",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1221",
+      "member": "sagittal/1221.npy",
+      "crc32": "f6f2d7c6",
+      "file_bytes": 2031744
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1222",
+      "member": "axial/1222.npy",
+      "crc32": "d019b973",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1222",
+      "member": "coronal/1222.npy",
+      "crc32": "954988f2",
+      "file_bytes": 3145856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1222",
+      "member": "sagittal/1222.npy",
+      "crc32": "cafc2a7c",
+      "file_bytes": 2818176
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1223",
+      "member": "axial/1223.npy",
+      "crc32": "64b92f45",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1098",
+      "member": "CT-3/study_1098.nii",
+      "crc32": "5db9cc55",
+      "file_bytes": 18350432
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1223",
+      "member": "coronal/1223.npy",
+      "crc32": "a46bb0e1",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1223",
+      "member": "sagittal/1223.npy",
+      "crc32": "0690f7a6",
+      "file_bytes": 1966208
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1224",
+      "member": "axial/1224.npy",
+      "crc32": "9b4f3807",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1224",
+      "member": "coronal/1224.npy",
+      "crc32": "0415d2a9",
+      "file_bytes": 2556032
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1224",
+      "member": "sagittal/1224.npy",
+      "crc32": "e43a7dee",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1225",
+      "member": "axial/1225.npy",
+      "crc32": "4d4c2ec6",
+      "file_bytes": 1638528
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1225",
+      "member": "coronal/1225.npy",
+      "crc32": "25ecb62d",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1225",
+      "member": "sagittal/1225.npy",
+      "crc32": "20b59b88",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1099",
+      "member": "CT-3/study_1099.nii",
+      "crc32": "e0f9cfc0",
+      "file_bytes": 22020448
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1226",
+      "member": "axial/1226.npy",
+      "crc32": "90f87ab1",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1226",
+      "member": "coronal/1226.npy",
+      "crc32": "fe15d896",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1226",
+      "member": "sagittal/1226.npy",
+      "crc32": "f307bcff",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1227",
+      "member": "axial/1227.npy",
+      "crc32": "64b0c3bd",
+      "file_bytes": 3145856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1227",
+      "member": "coronal/1227.npy",
+      "crc32": "f0b69608",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1227",
+      "member": "sagittal/1227.npy",
+      "crc32": "d0238087",
+      "file_bytes": 2031744
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1228",
+      "member": "axial/1228.npy",
+      "crc32": "e39ed838",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1228",
+      "member": "coronal/1228.npy",
+      "crc32": "62b2b9e2",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1100",
+      "member": "CT-3/study_1100.nii",
+      "crc32": "fb632325",
+      "file_bytes": 21496160
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1228",
+      "member": "sagittal/1228.npy",
+      "crc32": "8eddaab8",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1229",
+      "member": "axial/1229.npy",
+      "crc32": "c617c58a",
+      "file_bytes": 1572992
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1229",
+      "member": "coronal/1229.npy",
+      "crc32": "359773a0",
+      "file_bytes": 1179776
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1229",
+      "member": "sagittal/1229.npy",
+      "crc32": "b71e07c9",
+      "file_bytes": 1704064
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1230",
+      "member": "axial/1230.npy",
+      "crc32": "c598182f",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1230",
+      "member": "coronal/1230.npy",
+      "crc32": "162b1bfe",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1230",
+      "member": "sagittal/1230.npy",
+      "crc32": "dbff5af2",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1231",
+      "member": "axial/1231.npy",
+      "crc32": "9bd45e2f",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1101",
+      "member": "CT-3/study_1101.nii",
+      "crc32": "1a8f319d",
+      "file_bytes": 22544736
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1231",
+      "member": "coronal/1231.npy",
+      "crc32": "d5e705ba",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1231",
+      "member": "sagittal/1231.npy",
+      "crc32": "b7b9f683",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1232",
+      "member": "axial/1232.npy",
+      "crc32": "4bd5c32e",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1232",
+      "member": "coronal/1232.npy",
+      "crc32": "b41c2050",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1232",
+      "member": "sagittal/1232.npy",
+      "crc32": "ffa90c49",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1233",
+      "member": "axial/1233.npy",
+      "crc32": "5c341866",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1233",
+      "member": "coronal/1233.npy",
+      "crc32": "d1ce78a1",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1233",
+      "member": "sagittal/1233.npy",
+      "crc32": "95ac0978",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1102",
+      "member": "CT-3/study_1102.nii",
+      "crc32": "5bcadab7",
+      "file_bytes": 24117600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1234",
+      "member": "axial/1234.npy",
+      "crc32": "f28446b1",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1234",
+      "member": "coronal/1234.npy",
+      "crc32": "17ea1f4b",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1234",
+      "member": "sagittal/1234.npy",
+      "crc32": "d6c49d74",
+      "file_bytes": 1769600
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1235",
+      "member": "axial/1235.npy",
+      "crc32": "bc1f5ca1",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1235",
+      "member": "coronal/1235.npy",
+      "crc32": "0c612b1b",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1235",
+      "member": "sagittal/1235.npy",
+      "crc32": "00c992cf",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1236",
+      "member": "axial/1236.npy",
+      "crc32": "6912d11c",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1236",
+      "member": "coronal/1236.npy",
+      "crc32": "14829f87",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1103",
+      "member": "CT-3/study_1103.nii",
+      "crc32": "6451acc9",
+      "file_bytes": 20447584
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1236",
+      "member": "sagittal/1236.npy",
+      "crc32": "2e14bf3c",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1237",
+      "member": "axial/1237.npy",
+      "crc32": "934804b8",
+      "file_bytes": 1835136
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1237",
+      "member": "coronal/1237.npy",
+      "crc32": "ca96b811",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1237",
+      "member": "sagittal/1237.npy",
+      "crc32": "c02fd8aa",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1238",
+      "member": "axial/1238.npy",
+      "crc32": "198a0275",
+      "file_bytes": 3145856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1238",
+      "member": "coronal/1238.npy",
+      "crc32": "df0a47a7",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1238",
+      "member": "sagittal/1238.npy",
+      "crc32": "7ad6fd88",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1239",
+      "member": "axial/1239.npy",
+      "crc32": "c496f420",
+      "file_bytes": 2424960
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1104",
+      "member": "CT-3/study_1104.nii",
+      "crc32": "ffa94892",
+      "file_bytes": 23593312
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1239",
+      "member": "coronal/1239.npy",
+      "crc32": "1e3d7bbe",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1239",
+      "member": "sagittal/1239.npy",
+      "crc32": "a53d69e6",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1240",
+      "member": "axial/1240.npy",
+      "crc32": "af2a89ac",
+      "file_bytes": 3145856
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1240",
+      "member": "coronal/1240.npy",
+      "crc32": "b1f1bf35",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1240",
+      "member": "sagittal/1240.npy",
+      "crc32": "c2195509",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1241",
+      "member": "axial/1241.npy",
+      "crc32": "b2e01395",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1241",
+      "member": "coronal/1241.npy",
+      "crc32": "ead352ee",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1241",
+      "member": "sagittal/1241.npy",
+      "crc32": "8616eb4c",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1105",
+      "member": "CT-3/study_1105.nii",
+      "crc32": "baeb9502",
+      "file_bytes": 27263328
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1242",
+      "member": "axial/1242.npy",
+      "crc32": "5c9dbb6e",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1242",
+      "member": "coronal/1242.npy",
+      "crc32": "723b89a4",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1242",
+      "member": "sagittal/1242.npy",
+      "crc32": "5d1525b6",
+      "file_bytes": 1376384
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1243",
+      "member": "axial/1243.npy",
+      "crc32": "5ede4a1b",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1243",
+      "member": "coronal/1243.npy",
+      "crc32": "56601723",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1243",
+      "member": "sagittal/1243.npy",
+      "crc32": "10fd78e5",
+      "file_bytes": 2818176
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1244",
+      "member": "axial/1244.npy",
+      "crc32": "8fa606f6",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1244",
+      "member": "coronal/1244.npy",
+      "crc32": "6b98e66e",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1106",
+      "member": "CT-3/study_1106.nii",
+      "crc32": "f4059580",
+      "file_bytes": 19923296
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1244",
+      "member": "sagittal/1244.npy",
+      "crc32": "5a2a3d7a",
+      "file_bytes": 2883712
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1245",
+      "member": "axial/1245.npy",
+      "crc32": "e37a6c55",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1245",
+      "member": "coronal/1245.npy",
+      "crc32": "f92e42a5",
+      "file_bytes": 2162816
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1245",
+      "member": "sagittal/1245.npy",
+      "crc32": "bf9a1b54",
+      "file_bytes": 2097280
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1246",
+      "member": "axial/1246.npy",
+      "crc32": "49e56634",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1246",
+      "member": "coronal/1246.npy",
+      "crc32": "8401b7d6",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1246",
+      "member": "sagittal/1246.npy",
+      "crc32": "2f44085c",
+      "file_bytes": 2359424
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1247",
+      "member": "axial/1247.npy",
+      "crc32": "eec17d45",
+      "file_bytes": 2621568
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1107",
+      "member": "CT-3/study_1107.nii",
+      "crc32": "8742d0e5",
+      "file_bytes": 18874720
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1247",
+      "member": "coronal/1247.npy",
+      "crc32": "60c2278c",
+      "file_bytes": 2490496
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1247",
+      "member": "sagittal/1247.npy",
+      "crc32": "450ca86c",
+      "file_bytes": 2228352
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1248",
+      "member": "axial/1248.npy",
+      "crc32": "2271c243",
+      "file_bytes": 2293888
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1248",
+      "member": "coronal/1248.npy",
+      "crc32": "6d31d830",
+      "file_bytes": 2752640
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1248",
+      "member": "sagittal/1248.npy",
+      "crc32": "b640438d",
+      "file_bytes": 2687104
+    },
+    {
+      "dataset": "mrnet",
+      "group": "axial",
+      "case": "1249",
+      "member": "axial/1249.npy",
+      "crc32": "33cd5ab2",
+      "file_bytes": 1310848
+    },
+    {
+      "dataset": "mrnet",
+      "group": "coronal",
+      "case": "1249",
+      "member": "coronal/1249.npy",
+      "crc32": "81299800",
+      "file_bytes": 1114240
+    },
+    {
+      "dataset": "mrnet",
+      "group": "sagittal",
+      "case": "1249",
+      "member": "sagittal/1249.npy",
+      "crc32": "e729772e",
+      "file_bytes": 1441920
+    },
+    {
+      "dataset": "ct",
+      "group": "CT-3",
+      "case": "study_1108",
+      "member": "CT-3/study_1108.nii",
+      "crc32": "b596ab25",
+      "file_bytes": 37749088
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿Method,Parameters(millions),Checkpoint(bytes),Stream(bpv),With checkpoint(bpv)
+SCALE,0.213602,"435,007",1.84940,1.86741
+BCM-Net,12.5,"50,566,503",1.90962,4.00249
+ICEC,17.7,—,—,—
+BD-LVIC,5.6,—,—,—

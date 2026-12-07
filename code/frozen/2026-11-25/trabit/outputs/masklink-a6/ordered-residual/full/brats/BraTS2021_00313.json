@@ -1,0 +1,144 @@
+{
+  "dataset": "brats",
+  "case": "BraTS2021_00313",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\brats\\BraTS2021_00313.stream",
+  "bytes": 4423958,
+  "off_bytes": 4424926,
+  "sha256": "f39d78d3dd0a6546b9b601f748a4735c21f18fdcbb1a9075f370e156781d4cce",
+  "source": [
+    {
+      "sha256": "8f1aa45650ebd8a946804c2e9051e3205b707b3ddf2527eb0118912d27554939",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1169899,
+      "independent_sha256": "67712aba92bec834f08353beb636dede25f3dbb767cbcd0d468caa9b0521e465",
+      "original_bytes": 1174676,
+      "jpegxl_bytes": 1307999
+    },
+    {
+      "sha256": "3396ac95642f752ef6638fd25a6556d341e5e47470a1f0ba3803ad141c29a7e9",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1299675,
+      "independent_sha256": "346f31795eb09eaa0835be02efe97eeb6b3566e510aab16ce94b5065a478fa3b",
+      "original_bytes": 1303813,
+      "jpegxl_bytes": 1454923
+    },
+    {
+      "sha256": "c39c4e1c9e74fb55123d8f46052c9c1eb8fde92a6edc73257d0abdbc839e9d52",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1099566,
+      "independent_sha256": "18c179547329184c2e56c67863774de1608dc5f3601e474a3d78b7eb51fb818b",
+      "original_bytes": 1099658,
+      "jpegxl_bytes": 1486245
+    },
+    {
+      "sha256": "b9bc03cb816a0f505b14f3edbbb807cba16976344d82a301f794b2a3fb0e9ca1",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 939312,
+      "independent_sha256": "143de68862b0e31156f8333c860ca61facd9e6e656508799dc5f7cf6c1162268",
+      "original_bytes": 941538,
+      "jpegxl_bytes": 1312606
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "t1",
+      "off_bytes": 1141718,
+      "on_bytes": null,
+      "bytes": 1141718,
+      "sha256": "62d6928e451949eba378317ea3a34c48c1d7932e49b2bb12ea3a52931854419c",
+      "active": false,
+      "decoded": {
+        "sha256": "8f1aa45650ebd8a946804c2e9051e3205b707b3ddf2527eb0118912d27554939",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "t1ce",
+      "off_bytes": 1271565,
+      "on_bytes": 1270641,
+      "bytes": 1270641,
+      "sha256": "487f1af43d3652ccec034191a8671e2c5cdbbb407acbd9660d6e9166e4981d6e",
+      "active": true,
+      "decoded": {
+        "sha256": "3396ac95642f752ef6638fd25a6556d341e5e47470a1f0ba3803ad141c29a7e9",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "t2",
+      "off_bytes": 1070597,
+      "on_bytes": 1070553,
+      "bytes": 1070553,
+      "sha256": "07b285fed8865d3e77d510c6b84c1e2acc374eef182bb82d3c3823c2b878f686",
+      "active": true,
+      "decoded": {
+        "sha256": "c39c4e1c9e74fb55123d8f46052c9c1eb8fde92a6edc73257d0abdbc839e9d52",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "flair",
+      "off_bytes": 912798,
+      "on_bytes": 913441,
+      "bytes": 912798,
+      "sha256": "1f59d7f26b7e3dea4212acb4d82a822259b051484f594b2f12c3faa9477d295e",
+      "active": false,
+      "decoded": {
+        "sha256": "b9bc03cb816a0f505b14f3edbbb807cba16976344d82a301f794b2a3fb0e9ca1",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    }
+  ],
+  "encode_seconds": 77.22600169999896,
+  "protocol_sha256": "0c16b82a8689623d286d6427677fe3b2e67ee294320e2f7bc7b01d1325998186",
+  "decode_seconds": 54.93684450000001
+}

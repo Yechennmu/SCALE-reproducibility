@@ -1,0 +1,133 @@
+{
+  "baseline_checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+  "selected_checkpoint_sha256": "1c264cb1c645d23b612726e87cf748fe54e1c01fd506608c14ea220ad3cfdb94",
+  "frozen_codec_archive_sha256": "db975634cda2a765dacd7db8c4e3636bb9c37bfb6365e94a1a80f3f332e8ce15",
+  "frozen_codec_verified": true,
+  "frozen_profile_fields": {
+    "width": 64,
+    "mask_template": true,
+    "mask_template_bytes": 13214,
+    "mask_block": 176,
+    "mask_mode": "pack-zstd-19",
+    "hybrid_jpegls": true,
+    "levels": 4,
+    "coarse_mode": "minimum",
+    "geometry_mixed": [
+      [
+        [
+          "pair",
+          4,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "mad",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "mad",
+          4,
+          1
+        ],
+        [
+          "pair",
+          4,
+          1
+        ]
+      ]
+    ],
+    "geometry_reset": [
+      [
+        [
+          "pair",
+          8,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          8,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "range",
+          20,
+          2
+        ],
+        [
+          "range",
+          12,
+          1
+        ]
+      ]
+    ],
+    "interval": 0
+  },
+  "entropy_trials": [
+    {
+      "screened": 30195,
+      "exact": 72
+    },
+    {
+      "screened": 28908,
+      "exact": 68
+    }
+  ],
+  "training_trials": 10,
+  "scripts": {
+    "evaluate_tuning.py": "309f17eba7535eadf2ae0fd682cf43ab900c1869fc41f917fa59dadf81a0d3b3",
+    "tune_entropy.py": "77f2edf23e1446c32042fc8cb5fb1050f115f05b703b97f5fb932dc8940c998d",
+    "tune_weights.py": "c28f2a918def7838f284ea8cb414091a33304b2fb77aaaac7905e1a1e1f4d02f"
+  }
+}

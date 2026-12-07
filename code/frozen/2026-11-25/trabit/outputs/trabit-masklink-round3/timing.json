@@ -1,0 +1,33 @@
+{
+  "cases": [
+    809576,
+    474960,
+    105756
+  ],
+  "mean_seconds": {
+    "cpu_encode": {
+      "seconds": 74.59906259999843,
+      "model_seconds": 58.569502466959726,
+      "m2_seconds": 23.363496866678663,
+      "calibration_seconds": 35.20600560028106
+    },
+    "cpu_decode": {
+      "seconds": 52.692658033338375,
+      "model_seconds": 47.86424659986127,
+      "m2_seconds": 19.13025969991577,
+      "calibration_seconds": 28.733986899945496
+    },
+    "gpu_encode": {
+      "seconds": 29.663262099997763,
+      "model_seconds": 9.936061767094847,
+      "m2_seconds": 3.1412319002265576,
+      "calibration_seconds": 6.794829866868288
+    },
+    "gpu_decode": {
+      "seconds": 17.6794225666672,
+      "model_seconds": 10.304365565971239,
+      "m2_seconds": 3.19915406620324,
+      "calibration_seconds": 7.105211499767999
+    }
+  }
+}

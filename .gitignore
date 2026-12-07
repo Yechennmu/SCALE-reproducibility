@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.part
+*.stream
+*.nii
+*.nii.gz
+*.dcm
+.env
+.venv/

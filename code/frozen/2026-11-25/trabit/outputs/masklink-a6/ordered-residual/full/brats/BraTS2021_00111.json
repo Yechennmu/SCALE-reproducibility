@@ -1,0 +1,144 @@
+{
+  "dataset": "brats",
+  "case": "BraTS2021_00111",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\brats\\BraTS2021_00111.stream",
+  "bytes": 3166309,
+  "off_bytes": 3167146,
+  "sha256": "a27c21085c44e3012e2c0f371f3a59fcda30dc6b3bc17a276ed8607b69c11271",
+  "source": [
+    {
+      "sha256": "fa94b52a57ba6b2f004b07e4f9eee14b922d7c796605d9420bcac57c4546121b",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 653077,
+      "independent_sha256": "32b326ad484079f2455fc5714fbb0f8b4b96d89a0b6eb34b2940d2407e17a2dc",
+      "original_bytes": 654695,
+      "jpegxl_bytes": 1019673
+    },
+    {
+      "sha256": "e653d6fde6ae7e6d79e727e1846f63e55af52d5488401c94e5716e8bb952bf23",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1018412,
+      "independent_sha256": "8d59d265ee8fec8a4e38947a0270fdcb3638cfbd34999fdbb3035c07e7f20ef5",
+      "original_bytes": 1023801,
+      "jpegxl_bytes": 1204347
+    },
+    {
+      "sha256": "e59a600c7f28d1a682d5f2c6bfb755a635b613d4f006594b6b416f39889afbbd",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 843447,
+      "independent_sha256": "baa917bb27cfec1c5fa217a072e78ec6d45be1b46dbaa3b3808421f4b23d3a9a",
+      "original_bytes": 839365,
+      "jpegxl_bytes": 1311579
+    },
+    {
+      "sha256": "a44988b14f4323a3816e8b10e25b88d7afa0000247d770a82b0b06c896577791",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 712780,
+      "independent_sha256": "eecc8be5e4e5633eb86c994fa14945abde80a9812f7e1282b7018510355a00d9",
+      "original_bytes": 711762,
+      "jpegxl_bytes": 1140436
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "t1",
+      "off_bytes": 632043,
+      "on_bytes": null,
+      "bytes": 632043,
+      "sha256": "0964380526116d71abed7b049b6260966abf393b01dd8bb6d01676ee6e80bb7a",
+      "active": false,
+      "decoded": {
+        "sha256": "fa94b52a57ba6b2f004b07e4f9eee14b922d7c796605d9420bcac57c4546121b",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "t1ce",
+      "off_bytes": 993998,
+      "on_bytes": 993588,
+      "bytes": 993588,
+      "sha256": "3de08c7759eb2d334ea21e190cd710135707e7dca03b291e422a070492542561",
+      "active": true,
+      "decoded": {
+        "sha256": "e653d6fde6ae7e6d79e727e1846f63e55af52d5488401c94e5716e8bb952bf23",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "t2",
+      "off_bytes": 825794,
+      "on_bytes": 825888,
+      "bytes": 825794,
+      "sha256": "77fc0cc3af6cc6f732c1f01c2e25043c63f232ec1cc5caa8393f7317821163b5",
+      "active": false,
+      "decoded": {
+        "sha256": "e59a600c7f28d1a682d5f2c6bfb755a635b613d4f006594b6b416f39889afbbd",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    },
+    {
+      "mode": "flair",
+      "off_bytes": 690852,
+      "on_bytes": 690425,
+      "bytes": 690425,
+      "sha256": "dbe0ab67a55f96a65720081f534878fad2950cb9daf946f791c56c8f8c12e35a",
+      "active": true,
+      "decoded": {
+        "sha256": "a44988b14f4323a3816e8b10e25b88d7afa0000247d770a82b0b06c896577791",
+        "dtype": "<i2",
+        "shape": [
+          155,
+          240,
+          240
+        ],
+        "voxels": 8928000
+      }
+    }
+  ],
+  "encode_seconds": 76.44103299999915,
+  "protocol_sha256": "0c16b82a8689623d286d6427677fe3b2e67ee294320e2f7bc7b01d1325998186",
+  "decode_seconds": 43.29112090000126
+}

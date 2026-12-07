@@ -1,0 +1,23 @@
+{
+  "dataset": "ixi",
+  "train_cases": [
+    "IXI135-Guys-0779",
+    "IXI078-Guys-0751",
+    "IXI308-Guys-0884",
+    "IXI255-HH-1882",
+    "IXI257-HH-1724",
+    "IXI608-HH-2599"
+  ],
+  "modalities": [
+    "T2",
+    "PD"
+  ],
+  "seed": 42,
+  "slices_per_subject": 32,
+  "sample_voxels": 423718,
+  "sha256": "b5592079122448de6e22a293c4816132042a6bceb8c1b0064c5dea8f23656be4",
+  "stored_parameters": 432,
+  "nonzero_parameters": 48,
+  "bytes": 117,
+  "source_sha256": "68deac11cf98c82443d7a8f98ce296d0523d37a7df7736cab0ef37028ab7df90"
+}

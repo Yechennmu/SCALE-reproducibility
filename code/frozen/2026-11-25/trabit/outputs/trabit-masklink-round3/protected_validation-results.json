@@ -1,0 +1,82 @@
+{
+  "protocol_sha256": "a70e1cab9889329e498d54a2894bbc1374a478feffcc4a91129562823a574437",
+  "summary": {
+    "bytes": 10506976,
+    "voxels": 45101056,
+    "bpv": 1.8637215057669603,
+    "bpv_with_resources": 2.1105974990918175,
+    "exact": 7,
+    "below_target": 2
+  },
+  "resources": {
+    "trabit-m2-tuned.pt": 822645,
+    "calibrator-final.pt": 435007,
+    "range.dll": 105984,
+    "stencil.dll": 28160
+  },
+  "cases": [
+    {
+      "scan": 308293,
+      "source_sha256": "62f53df53468606e283ae133b9ab0ab2cd570cb35e4bd0d176f412fe64df736b",
+      "voxels": 6443008,
+      "bytes": 1544279,
+      "bpv": 1.917463395979021,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "f247c9abcf7fe5ea6c2ce09454428e9676015eaaba7c9b96dc3c4a278bb3d989"
+    },
+    {
+      "scan": 334309,
+      "source_sha256": "2b8306082dd2620833dc7d128d6578a5c5f89753105c68af488b4d847ede292c",
+      "voxels": 6443008,
+      "bytes": 1507098,
+      "bpv": 1.871297381595677,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "ee544cb15b40f68cecc47cbd288df9ca99a1660842a9c02ad60ccf88ad0168b8"
+    },
+    {
+      "scan": 436960,
+      "source_sha256": "52eed67eb5174a1cd53c4b3fb7c7da906fd576a778bcb708c8755a7686eae604",
+      "voxels": 6443008,
+      "bytes": 1518111,
+      "bpv": 1.8849717399078194,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "b36e4b5f64d428f2a3fb597e991723066a877969c3191a816340532a2480ed6c"
+    },
+    {
+      "scan": 543149,
+      "source_sha256": "c6ded2687675fbbeda8745d4223ef41b768190d59a358e9bc40dfc2b4dcd5bf0",
+      "voxels": 6443008,
+      "bytes": 1449539,
+      "bpv": 1.7998288997933884,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "29f4bc643c7c56d16d237fff8cb92ad058191ae85f8492c8e020bcaf51599ad3"
+    },
+    {
+      "scan": 809737,
+      "source_sha256": "af17aa85a7f051bd1211ac4507e3c056cc066cd1e977f89de0d1d040047e8243",
+      "voxels": 6443008,
+      "bytes": 1516413,
+      "bpv": 1.8828634078989193,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "0f92590aaf4b50916c50edaaee301fcc4730b23b7edb96f25a34eb2f2b2b089f"
+    },
+    {
+      "scan": 997388,
+      "source_sha256": "cf67e6867c670f317b76c9d7c53c7b768ca50e3ad4ba3700c7f14ca885d4a50b",
+      "voxels": 6443008,
+      "bytes": 1453687,
+      "bpv": 1.8049792891767324,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "61f19d14e80ffb285b7d925eeb20163caa274ad04c5af06ac7eaf2edc00cd286"
+    },
+    {
+      "scan": 998530,
+      "source_sha256": "42d3bb99d26843b2d0fa93733c94ad5648f738753f895ab4c1f19481e94434d1",
+      "voxels": 6443008,
+      "bytes": 1517849,
+      "bpv": 1.8846464260171647,
+      "gpu_decoded_gpu_exact": true,
+      "stream_sha256": "cd5ed1b5319d51bf18e046df89c82bade5ce39f93e6fb3fd53583faa67e2a11f"
+    }
+  ]
+}

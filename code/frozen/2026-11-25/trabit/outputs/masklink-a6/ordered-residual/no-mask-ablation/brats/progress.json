@@ -1,0 +1,40 @@
+{
+  "dataset": "brats",
+  "cases_verified": 3,
+  "cases_expected": 3,
+  "volumes_verified": 12,
+  "cases_matched": 3,
+  "complete": true,
+  "comparison_complete": true,
+  "matched_voxels": 107136000,
+  "matched_totals": {
+    "no_mask_bytes": 32771835,
+    "shared_bytes": 30607989,
+    "no_mask_bpv": 2.447120295698925,
+    "shared_bpv": 2.2855427867383513,
+    "delta_bytes": 2163846
+  },
+  "per_case": [
+    {
+      "case": "BraTS2021_00094",
+      "no_mask_bytes": 5976127,
+      "shared_bytes": 5427784,
+      "standalone": false,
+      "voxels": 35712000
+    },
+    {
+      "case": "BraTS2021_01499",
+      "no_mask_bytes": 4541906,
+      "shared_bytes": 3762874,
+      "standalone": false,
+      "voxels": 35712000
+    },
+    {
+      "case": "BraTS2021_01587",
+      "no_mask_bytes": 22253802,
+      "shared_bytes": 21417331,
+      "standalone": false,
+      "voxels": 35712000
+    }
+  ]
+}

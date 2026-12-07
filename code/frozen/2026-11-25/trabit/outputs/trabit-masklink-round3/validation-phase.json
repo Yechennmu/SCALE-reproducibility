@@ -1,0 +1,119 @@
+[
+  {
+    "label": "phase",
+    "scan": 607235,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "calibrator-phase.pt",
+      "calibrator_sha256": "322aee186123ec05f6d6dbe30f07cc5c840588788e47878ba29136576f821cb8"
+    },
+    "bytes": 1479917,
+    "voxels": 6443008,
+    "bpv": 1.8375479279243483
+  },
+  {
+    "label": "phase",
+    "scan": 818904,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "calibrator-phase.pt",
+      "calibrator_sha256": "322aee186123ec05f6d6dbe30f07cc5c840588788e47878ba29136576f821cb8"
+    },
+    "bytes": 1517770,
+    "voxels": 6443008,
+    "bpv": 1.8845483351875398
+  },
+  {
+    "label": "phase",
+    "scan": 192500,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "calibrator-phase.pt",
+      "calibrator_sha256": "322aee186123ec05f6d6dbe30f07cc5c840588788e47878ba29136576f821cb8"
+    },
+    "bytes": 1402456,
+    "voxels": 6443008,
+    "bpv": 1.741368006993007
+  }
+]

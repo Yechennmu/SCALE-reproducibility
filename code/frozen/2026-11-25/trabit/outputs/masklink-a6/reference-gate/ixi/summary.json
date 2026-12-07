@@ -1,0 +1,53 @@
+{
+  "dataset": "ixi",
+  "subjects": 3,
+  "volumes": 6,
+  "voxels": 51904512,
+  "exact_decodes_per_variant": 6,
+  "bytes": {
+    "shared": 26361322,
+    "reference": 26202702,
+    "independent": 26658181,
+    "old_model": 26572719,
+    "jpegxl": 27974129
+  },
+  "bpv": {
+    "shared": 4.063049008147885,
+    "reference": 4.038601037227746,
+    "independent": 4.10880364312066,
+    "old_model": 4.095631454930161,
+    "jpegxl": 4.311629632506707
+  },
+  "archive_bpv": {
+    "independent": 4.196484806561711,
+    "shared": 4.150730171588936,
+    "reference": 4.127086292613637
+  },
+  "gate_bytes_delta": -158620,
+  "gate_percent_delta": -0.6017148912334513,
+  "cases_improved": 3,
+  "gate_parameters": 1203,
+  "gate_weight_bytes": 5217,
+  "base_resources": 568881,
+  "timings": {
+    "shared": {
+      "encode_seconds": 480.55491989999996,
+      "decode_seconds": 231.12701070000026
+    },
+    "reference": {
+      "encode_seconds": 486.1687800999998,
+      "decode_seconds": 227.38086649999968
+    }
+  },
+  "standalone_check": {
+    "mode": "PD",
+    "standalone_bytes": 5830,
+    "exact": true,
+    "bitstream_identical": true
+  },
+  "cases": [
+    "IXI417-Guys-0939",
+    "IXI481-HH-2175",
+    "IXI596-IOP-1160"
+  ]
+}

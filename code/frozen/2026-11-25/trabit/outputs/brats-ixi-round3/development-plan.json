@@ -1,0 +1,49 @@
+{
+  "selection": {
+    "brats": [
+      "BraTS2021_00620",
+      "BraTS2021_00304",
+      "BraTS2021_00140"
+    ],
+    "ixi": [
+      "IXI154-Guys-0821",
+      "IXI316-HH-1862",
+      "IXI305-IOP-0871"
+    ]
+  },
+  "confirmation": {
+    "brats": [
+      "BraTS2021_01308",
+      "BraTS2021_01278",
+      "BraTS2021_01132"
+    ],
+    "ixi": [
+      "IXI061-Guys-0715",
+      "IXI248-HH-1972",
+      "IXI595-IOP-1159"
+    ]
+  },
+  "selection_rule": "Minimum total physical bytes on the predefined three paired complete development cases. On request, compare IXI joint M2 and calibrator fine-tuning against the best frozen-M2 version regardless of the JPEG XL gap. Confirm both IXI versions on three other subjects. BraTS retains the best frozen-backbone model.",
+  "joint_finetune": {
+    "datasets": [
+      "ixi"
+    ],
+    "seed": 42,
+    "updates": 4800,
+    "m2_lr": 3e-06,
+    "calibrator_lr": 1e-05,
+    "paired_and_standalone": true,
+    "training_subjects": 404
+  },
+  "checkpoint_steps": [
+    3600,
+    10800
+  ],
+  "seed": 42,
+  "brats_split_sha": "6671f278845c0919ddd29427805f4a9b0be2277c64252c6c083e4f9d33adafdf",
+  "ixi_split_sha": "51c7f770fcb1134b829f4208a56346091a8a26ad3fc44ed8e712b9f558d89576",
+  "test_volumes": {
+    "brats": 500,
+    "ixi": 234
+  }
+}

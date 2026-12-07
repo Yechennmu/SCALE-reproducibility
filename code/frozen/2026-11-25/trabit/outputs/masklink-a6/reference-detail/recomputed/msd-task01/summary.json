@@ -1,0 +1,34 @@
+{
+  "dataset": "msd-task01",
+  "cases": [
+    "BRATS_557",
+    "BRATS_549",
+    "BRATS_683"
+  ],
+  "bytes": {
+    "independent": 12160191,
+    "shared": 11984394,
+    "reference": 11985551,
+    "detail": 12058920,
+    "recomputed": 11995509
+  },
+  "bpv": {
+    "independent": 0.908019041218638,
+    "shared": 0.8948920250896057,
+    "reference": 0.8949784199522103,
+    "detail": 0.9004569892473119,
+    "recomputed": 0.8957219982078853
+  },
+  "delta_to_shared": 11115,
+  "percent_to_shared": 0.09274561567318297,
+  "delta_to_guarded": -63411,
+  "archive_delta_to_shared": 17508,
+  "case_deltas": {
+    "BRATS_557": -608,
+    "BRATS_549": 145,
+    "BRATS_683": 11578
+  },
+  "exact_volumes": 12,
+  "weights_added_bytes": 6393,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

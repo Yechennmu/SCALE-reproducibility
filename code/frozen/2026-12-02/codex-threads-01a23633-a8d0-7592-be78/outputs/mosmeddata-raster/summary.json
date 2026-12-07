@@ -1,0 +1,63 @@
+{
+  "cohort": "MosMedData CT-3",
+  "complete": true,
+  "verified": 45,
+  "target": 45,
+  "voxels": 482082816,
+  "storage_dtype": "int16",
+  "max_abs_error": 0,
+  "grid_stride": 16,
+  "same_refinement_packets": 45,
+  "entropy_recipe": {
+    "mode": "E1",
+    "k": [
+      3,
+      4,
+      4,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      9
+    ]
+  },
+  "stream_bytes": {
+    "raster": 298288231,
+    "e1": 298362093,
+    "e0": 308650979,
+    "jpegxl": 290098593
+  },
+  "stream_bpv": {
+    "raster": 4.949991513491325,
+    "e1": 4.9512172282033795,
+    "e0": 5.121957784116495,
+    "jpegxl": 4.814087262550341
+  },
+  "anchor_packet_bytes_before_brotli": {
+    "e1": 2259628,
+    "raster": 2183814
+  },
+  "raster_comparisons": {
+    "e1": {
+      "delta_bytes": -73862,
+      "savings_percent": 0.024755825801235413,
+      "wins": 43,
+      "ties": 0,
+      "losses": 2
+    },
+    "jpegxl": {
+      "delta_bytes": 8189638,
+      "savings_percent": -2.823053333457567,
+      "wins": 0,
+      "ties": 0,
+      "losses": 45
+    }
+  },
+  "baseline_shared_bytes": 569001,
+  "raster_native_library_bytes": 13824,
+  "raster_archive_bpv": 4.959663295693991,
+  "e1_archive_bpv": 4.960659605838346
+}

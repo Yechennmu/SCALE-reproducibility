@@ -1,0 +1,76 @@
+{
+  "sha256": "98f793e2ba65f9242e9f9ea3951a25ce9662e2a5ddeb6896a70ef022ac43cb74",
+  "bytes": 6069,
+  "parameters": 1587,
+  "dataset": "msd-task01",
+  "modalities": [
+    "flair",
+    "t1",
+    "t1ce",
+    "t2"
+  ],
+  "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+  "train_cases": [
+    "BRATS_457",
+    "BRATS_306",
+    "BRATS_206",
+    "BRATS_449",
+    "BRATS_318",
+    "BRATS_218",
+    "BRATS_434",
+    "BRATS_365",
+    "BRATS_265",
+    "BRATS_214",
+    "BRATS_314",
+    "BRATS_445",
+    "BRATS_269",
+    "BRATS_369",
+    "BRATS_438",
+    "BRATS_277"
+  ],
+  "seed": 42,
+  "steps": 1600,
+  "training_script_sha256": "c179e4913b131e2b4eb77c950b6985232d0d63cab3d1b3e5fea7529a0b64cc99",
+  "loss_log": [
+    {
+      "step": 200,
+      "loss": -0.6599210500717163,
+      "seconds": 2.9911858000000393
+    },
+    {
+      "step": 400,
+      "loss": -0.7022365927696228,
+      "seconds": 6.771718100000044
+    },
+    {
+      "step": 600,
+      "loss": -0.7216859459877014,
+      "seconds": 10.472092900000007
+    },
+    {
+      "step": 800,
+      "loss": -0.7467686533927917,
+      "seconds": 14.150482900000043
+    },
+    {
+      "step": 1000,
+      "loss": -0.7208927273750305,
+      "seconds": 17.8745921000002
+    },
+    {
+      "step": 1200,
+      "loss": -0.7422857284545898,
+      "seconds": 21.63458770000011
+    },
+    {
+      "step": 1400,
+      "loss": -0.7203419208526611,
+      "seconds": 25.289710100000093
+    },
+    {
+      "step": 1600,
+      "loss": -0.7491410374641418,
+      "seconds": 28.88083770000003
+    }
+  ]
+}

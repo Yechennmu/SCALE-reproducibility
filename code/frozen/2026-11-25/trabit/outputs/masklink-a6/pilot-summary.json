@@ -1,0 +1,65 @@
+{
+  "trabit": {
+    "cases": 3,
+    "volumes": 3,
+    "voxels": 19329024,
+    "bytes": 4420283,
+    "original_bytes": 4431787,
+    "jpegxl_bytes": 5087146,
+    "bpv": {
+      "bytes": 1.8294904077929646,
+      "original_bytes": 1.8342517449406655,
+      "jpegxl_bytes": 2.1054952386628525
+    },
+    "resources": 452149,
+    "libraries": 134144,
+    "inclusive_bpv": 2.07214849544395,
+    "parameters": 213602,
+    "encode_seconds_per_volume": 24.183544599994395,
+    "decode_seconds_per_volume": 20.48444793332601,
+    "wins_vs_old": 3,
+    "wins_vs_jpegxl": 3
+  },
+  "brats": {
+    "cases": 3,
+    "volumes": 12,
+    "voxels": 107136000,
+    "bytes": 30854877,
+    "original_bytes": 30896808,
+    "jpegxl_bytes": 35820454,
+    "bpv": {
+      "bytes": 2.303978270609319,
+      "original_bytes": 2.3071093189964156,
+      "jpegxl_bytes": 2.674765083632019
+    },
+    "resources": 434797,
+    "libraries": 134144,
+    "inclusive_bpv": 2.346461917562724,
+    "parameters": 213602,
+    "encode_seconds_per_volume": 29.6688479083338,
+    "decode_seconds_per_volume": 21.88150163334406,
+    "wins_vs_old": 9,
+    "wins_vs_jpegxl": 12
+  },
+  "ixi": {
+    "cases": 3,
+    "volumes": 6,
+    "voxels": 51904512,
+    "bytes": 26658181,
+    "original_bytes": 26572719,
+    "jpegxl_bytes": 27974129,
+    "bpv": {
+      "bytes": 4.10880364312066,
+      "original_bytes": 4.095631454930161,
+      "jpegxl_bytes": 4.311629632506707
+    },
+    "resources": 434737,
+    "libraries": 134144,
+    "inclusive_bpv": 4.196484806561711,
+    "parameters": 213602,
+    "encode_seconds_per_volume": 69.63242351667334,
+    "decode_seconds_per_volume": 32.37094559998756,
+    "wins_vs_old": 2,
+    "wins_vs_jpegxl": 6
+  }
+}

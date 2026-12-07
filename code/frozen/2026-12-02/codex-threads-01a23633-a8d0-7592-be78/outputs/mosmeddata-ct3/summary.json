@@ -1,0 +1,64 @@
+{
+  "complete": true,
+  "cohort": "MosMedData CT-3",
+  "target_cases": 45,
+  "exact_cases": 45,
+  "prior_verified_cases": 23,
+  "newly_verified_cases": 22,
+  "frozen_manifest_sha256": "c10e66343f8aec56df7695ebaa5f8c766ef48ff734e4edd977dc878bc53a6c6a",
+  "storage_dtype": "int16",
+  "voxels": 482082816,
+  "preset": "C2",
+  "constant_support": -2048,
+  "checkpoint_sha256": "1e679eadc371a206d2395b09bb33722533479cf01263f6a72b3bb6236394c44e",
+  "entropy_recipe": {
+    "mode": "E1",
+    "k": [
+      3,
+      4,
+      4,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      9
+    ]
+  },
+  "modes": {
+    "baseline": "LazyCodec A6 C2＋E0",
+    "candidate": "LazyCodec A6 C2＋E1",
+    "jpegxl": "逐切片无损 JPEG XL"
+  },
+  "stream_bytes": {
+    "baseline": 308650979,
+    "candidate": 298362093,
+    "jpegxl": 290098593
+  },
+  "stream_bpv": {
+    "baseline": 5.121957784116495,
+    "candidate": 4.9512172282033795,
+    "jpegxl": 4.814087262550341
+  },
+  "e1_comparisons": {
+    "baseline": {
+      "byte_difference": -10288886,
+      "savings_pct": 3.3335018192182697,
+      "wins": 44,
+      "ties": 0,
+      "losses": 1
+    },
+    "jpegxl": {
+      "byte_difference": 8263500,
+      "savings_pct": -2.8485143325048803,
+      "wins": 0,
+      "ties": 0,
+      "losses": 45
+    }
+  },
+  "e1_shared_weight_bytes": 434857,
+  "e1_shared_library_bytes": 134144,
+  "e1_including_shared_bpv": 4.960659605838346
+}

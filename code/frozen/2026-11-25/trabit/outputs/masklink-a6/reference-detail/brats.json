@@ -1,0 +1,29 @@
+{
+  "dataset": "brats",
+  "train_cases": [
+    "BraTS2021_00778",
+    "BraTS2021_00155",
+    "BraTS2021_00162",
+    "BraTS2021_01331",
+    "BraTS2021_01279",
+    "BraTS2021_01224",
+    "BraTS2021_01068",
+    "BraTS2021_01363",
+    "BraTS2021_01396",
+    "BraTS2021_01309",
+    "BraTS2021_00764",
+    "BraTS2021_00150",
+    "BraTS2021_01483",
+    "BraTS2021_01631",
+    "BraTS2021_01367",
+    "BraTS2021_00351"
+  ],
+  "seed": 42,
+  "steps": 2800,
+  "sha256": "0ce10173895e8679fd1b4acb9cee7f71ecfe683defe6fc6a827df485123f1ef3",
+  "bytes": 6013,
+  "base_sha256": "0763585611871df4cd38dfbaf5a8a665f1f1780e440a8451d487f94be0d5a884",
+  "parameters": 1700,
+  "training_seconds": 39.79117240000005,
+  "source_sha256": "787c9ede5ab2331b4f33b571b25c98120319a6c4ab0c8fc1d82a5f6e4af8ecf3"
+}

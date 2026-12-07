@@ -1,0 +1,57 @@
+{
+  "selection": {
+    "a6-cal10800": {
+      "cases": [
+        "IXI154-Guys-0821",
+        "IXI316-HH-1862",
+        "IXI305-IOP-0871"
+      ],
+      "volumes": 6,
+      "bytes": 25319555,
+      "voxels": 51904512,
+      "bpv": 3.9024823121350223
+    },
+    "step-3000": {
+      "cases": [
+        "IXI154-Guys-0821",
+        "IXI316-HH-1862",
+        "IXI305-IOP-0871"
+      ],
+      "volumes": 6,
+      "bytes": 25388847,
+      "voxels": 51904512,
+      "bpv": 3.9131622314453125
+    },
+    "step-6000": {
+      "cases": [
+        "IXI154-Guys-0821",
+        "IXI316-HH-1862",
+        "IXI305-IOP-0871"
+      ],
+      "volumes": 6,
+      "bytes": 25374854,
+      "voxels": 51904512,
+      "bpv": 3.9110055017952967
+    }
+  },
+  "confirmation": {
+    "a6-cal10800": {
+      "cases": [
+        "IXI061-Guys-0715",
+        "IXI248-HH-1972",
+        "IXI595-IOP-1159"
+      ],
+      "volumes": 6,
+      "bytes": 23622253,
+      "voxels": 51904512,
+      "bpv": 3.6408785425051295
+    }
+  },
+  "selection_winner": "a6-cal10800",
+  "confirmed": "a6-cal10800",
+  "confirmed_checkpoint": {
+    "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\assets\\ixi-calibrator.pt",
+    "sha256": "852315e72722c510ccb0b5f8e803ae6a3846ac5ccbc458008ad22de471571356",
+    "bytes": 434737
+  }
+}

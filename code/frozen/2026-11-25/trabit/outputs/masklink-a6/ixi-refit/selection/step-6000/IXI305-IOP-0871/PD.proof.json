@@ -1,0 +1,25 @@
+{
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\ixi-refit\\selection\\step-6000\\IXI305-IOP-0871\\PD.stream",
+  "sha256": "be188e7c7d05b915d4a9010a3992e08254b372d394cf903f56f8ec2aa82a44be",
+  "shape": [
+    136,
+    256,
+    256
+  ],
+  "dtype": "<i2",
+  "voxels": 8912896,
+  "bytes": 4821589,
+  "stream_sha256": "8c73a73e96a23dc47573d876a387954550ee9599f0a3cd06c7307d56e1509c94",
+  "case": "IXI305-IOP-0871",
+  "mode": "PD",
+  "decode": {
+    "sha256": "be188e7c7d05b915d4a9010a3992e08254b372d394cf903f56f8ec2aa82a44be",
+    "shape": [
+      136,
+      256,
+      256
+    ],
+    "dtype": "<i2",
+    "stream_sha256": "8c73a73e96a23dc47573d876a387954550ee9599f0a3cd06c7307d56e1509c94"
+  }
+}

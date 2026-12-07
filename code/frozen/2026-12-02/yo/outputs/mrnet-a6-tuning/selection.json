@@ -1,0 +1,17 @@
+{
+  "tag": "combined",
+  "params": {
+    "sigma": 1.5,
+    "cdf_count": 36,
+    "gray_count": 72,
+    "tile_count": 48,
+    "anchor_stride": 1,
+    "anchor_ridge": 32.0,
+    "anchor_floor": 12.0
+  },
+  "confirmation_bytes": {
+    "prior-1.5": 4909766,
+    "baseline": 4918702,
+    "combined": 4904286
+  }
+}

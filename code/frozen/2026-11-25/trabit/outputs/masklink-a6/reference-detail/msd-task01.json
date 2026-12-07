@@ -1,0 +1,29 @@
+{
+  "dataset": "msd-task01",
+  "train_cases": [
+    "BRATS_457",
+    "BRATS_306",
+    "BRATS_206",
+    "BRATS_449",
+    "BRATS_318",
+    "BRATS_218",
+    "BRATS_434",
+    "BRATS_365",
+    "BRATS_265",
+    "BRATS_214",
+    "BRATS_314",
+    "BRATS_445",
+    "BRATS_269",
+    "BRATS_369",
+    "BRATS_438",
+    "BRATS_277"
+  ],
+  "seed": 42,
+  "steps": 2800,
+  "sha256": "37f3b04f810506a0cf0474ffb6bf19d5ad779adac82453a0393c93046dbbc54f",
+  "bytes": 6393,
+  "base_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+  "parameters": 1700,
+  "training_seconds": 39.307514699999956,
+  "source_sha256": "787c9ede5ab2331b4f33b571b25c98120319a6c4ab0c8fc1d82a5f6e4af8ecf3"
+}

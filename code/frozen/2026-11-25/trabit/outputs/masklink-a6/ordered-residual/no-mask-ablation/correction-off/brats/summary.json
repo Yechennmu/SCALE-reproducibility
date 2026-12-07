@@ -1,0 +1,54 @@
+{
+  "dataset": "brats",
+  "cases_expected": 3,
+  "cases_verified": 3,
+  "volumes_verified": 12,
+  "cases_matched": 3,
+  "complete": true,
+  "voxels": 107136000,
+  "bytes": {
+    "dense_off": 32799551,
+    "dense_on": 32771835,
+    "shared_off": 30613333,
+    "shared_on": 30607989
+  },
+  "bpv": {
+    "dense_off": 2.4491898894862603,
+    "dense_on": 2.447120295698925,
+    "shared_off": 2.2859418309438473,
+    "shared_on": 2.2855427867383513
+  },
+  "savings_bytes": {
+    "mask_off": 2186218,
+    "mask_on": 2163846,
+    "correction_dense": 27716,
+    "correction_shared": 5344,
+    "correction_gain_shared_minus_dense": -22372
+  },
+  "per_case": [
+    {
+      "case": "BraTS2021_00094",
+      "voxels": 35712000,
+      "dense_off": 5981187,
+      "dense_on": 5976127,
+      "shared_off": 5429069,
+      "shared_on": 5427784
+    },
+    {
+      "case": "BraTS2021_01499",
+      "voxels": 35712000,
+      "dense_off": 4556129,
+      "dense_on": 4541906,
+      "shared_off": 3765768,
+      "shared_on": 3762874
+    },
+    {
+      "case": "BraTS2021_01587",
+      "voxels": 35712000,
+      "dense_off": 22262235,
+      "dense_on": 22253802,
+      "shared_off": 21418496,
+      "shared_on": 21417331
+    }
+  ]
+}

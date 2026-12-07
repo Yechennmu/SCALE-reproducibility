@@ -1,0 +1,748 @@
+{
+  "complete": true,
+  "counts": {
+    "M0": 2,
+    "M1": 2,
+    "C0": 2,
+    "C1": 2,
+    "C2": 2,
+    "C3": 2
+  },
+  "arms": {
+    "M0": {
+      "mask_bytes": 19313,
+      "coefficient_raw_bytes": 58176,
+      "coefficient_brotli_marginal_bytes": 3067,
+      "coarse_bytes": 14124,
+      "entropy_bytes": 1570671,
+      "rounding_bytes": 49436,
+      "voxels": 2883584,
+      "bytes": 1619637,
+      "exact": 2,
+      "residual_mae": {
+        "MED": 9.445752285164748,
+        "neural_intensity": 20.771047060388888,
+        "static": 6.983879488335412,
+        "final": 5.881909514397784
+      },
+      "common_residual_voxels": 2788311,
+      "common_residual_mae": {
+        "MED": 9.445752285164748,
+        "neural_intensity": 20.771047060388888,
+        "static": 6.983879488335412,
+        "final": 5.881909514397784
+      },
+      "med_intensity_groups": [
+        2788311,
+        0,
+        0,
+        0
+      ],
+      "scale_calibration": [
+        {
+          "k": 0,
+          "count": 1449517,
+          "observed_final_mae": 3.247172678899247,
+          "adaptive_range_mae": 3.247172678899247,
+          "training_proxy_scale": 7.96892617242387
+        },
+        {
+          "k": 1,
+          "count": 370351,
+          "observed_final_mae": 5.154761294015677,
+          "adaptive_range_mae": 5.154761294015677,
+          "training_proxy_scale": 12.088038581603957
+        },
+        {
+          "k": 2,
+          "count": 526373,
+          "observed_final_mae": 9.180679860099207,
+          "adaptive_range_mae": 9.180679860099207,
+          "training_proxy_scale": 18.336306999052166
+        },
+        {
+          "k": 3,
+          "count": 353596,
+          "observed_final_mae": 10.372968020000226,
+          "adaptive_range_mae": 10.372968020000226,
+          "training_proxy_scale": 27.814285344453005
+        },
+        {
+          "k": 4,
+          "count": 83467,
+          "observed_final_mae": 14.225574179016856,
+          "adaptive_range_mae": 14.225574179016856,
+          "training_proxy_scale": 42.1914003328284
+        },
+        {
+          "k": 5,
+          "count": 5007,
+          "observed_final_mae": 19.377271819452766,
+          "adaptive_range_mae": 19.377271819452766,
+          "training_proxy_scale": 64.0
+        }
+      ],
+      "stream_bpv": 4.4933998801491475,
+      "inclusive_bpv": 6.0722434303977275,
+      "shared_bytes": 569091,
+      "normalization_bytes": 0
+    },
+    "M1": {
+      "mask_bytes": 19313,
+      "coefficient_raw_bytes": 58176,
+      "coefficient_brotli_marginal_bytes": 2980,
+      "coarse_bytes": 14124,
+      "entropy_bytes": 1570928,
+      "rounding_bytes": 49436,
+      "voxels": 2883584,
+      "bytes": 1619225,
+      "exact": 2,
+      "residual_mae": {
+        "MED": 9.445752285164748,
+        "neural_intensity": 7.422282162929458,
+        "static": 6.975285755426851,
+        "final": 5.876117477569754
+      },
+      "common_residual_voxels": 2788311,
+      "common_residual_mae": {
+        "MED": 9.445752285164748,
+        "neural_intensity": 7.422282162929458,
+        "static": 6.975285755426851,
+        "final": 5.876117477569754
+      },
+      "med_intensity_groups": [
+        2788311,
+        0,
+        0,
+        0
+      ],
+      "scale_calibration": [
+        {
+          "k": 0,
+          "count": 2273016,
+          "observed_final_mae": 3.6369264448644443,
+          "adaptive_range_mae": 3.6369264448644443,
+          "training_proxy_scale": 7.96892617242387
+        },
+        {
+          "k": 1,
+          "count": 257267,
+          "observed_final_mae": 11.885585792192547,
+          "adaptive_range_mae": 11.885585792192547,
+          "training_proxy_scale": 12.088038581603957
+        },
+        {
+          "k": 2,
+          "count": 185157,
+          "observed_final_mae": 16.935859837867323,
+          "adaptive_range_mae": 16.935859837867323,
+          "training_proxy_scale": 18.336306999052166
+        },
+        {
+          "k": 3,
+          "count": 62746,
+          "observed_final_mae": 24.77109297803844,
+          "adaptive_range_mae": 24.77109297803844,
+          "training_proxy_scale": 27.814285344453005
+        },
+        {
+          "k": 4,
+          "count": 10030,
+          "observed_final_mae": 36.423529411764704,
+          "adaptive_range_mae": 36.423529411764704,
+          "training_proxy_scale": 42.1914003328284
+        },
+        {
+          "k": 5,
+          "count": 95,
+          "observed_final_mae": 47.09473684210526,
+          "adaptive_range_mae": 47.09473684210526,
+          "training_proxy_scale": 64.0
+        }
+      ],
+      "stream_bpv": 4.4922568581321025,
+      "inclusive_bpv": 6.0711447975852275,
+      "shared_bytes": 569107,
+      "normalization_bytes": 16
+    },
+    "C0": {
+      "mask_bytes": 68931,
+      "coefficient_raw_bytes": 58176,
+      "coefficient_brotli_marginal_bytes": 7634,
+      "coarse_bytes": 98148,
+      "entropy_bytes": 13562484,
+      "rounding_bytes": 327990,
+      "voxels": 20447232,
+      "bytes": 13787173,
+      "exact": 2,
+      "residual_mae": {
+        "MED": 34.34244990391906,
+        "neural_intensity": 25.02948590389093,
+        "static": 19.009011882285957,
+        "final": 16.32639752855613
+      },
+      "common_residual_voxels": 15963427,
+      "common_residual_mae": {
+        "MED": 38.74213488118811,
+        "neural_intensity": 23.60105991025611,
+        "static": 21.412693903383026,
+        "final": 18.547518712617286
+      },
+      "med_intensity_groups": [
+        20268423,
+        54144,
+        9016,
+        1794
+      ],
+      "scale_calibration": [
+        {
+          "k": 0,
+          "count": 8275104,
+          "observed_final_mae": 4.047497892473618,
+          "adaptive_range_mae": 4.047497892473618,
+          "training_proxy_scale": 7.96892617242387
+        },
+        {
+          "k": 1,
+          "count": 5063934,
+          "observed_final_mae": 10.650708717767648,
+          "adaptive_range_mae": 10.650708717767648,
+          "training_proxy_scale": 12.088038581603957
+        },
+        {
+          "k": 2,
+          "count": 3348123,
+          "observed_final_mae": 16.12151405429251,
+          "adaptive_range_mae": 16.12151405429251,
+          "training_proxy_scale": 18.336306999052166
+        },
+        {
+          "k": 3,
+          "count": 1398731,
+          "observed_final_mae": 25.010329362829594,
+          "adaptive_range_mae": 25.010329362829594,
+          "training_proxy_scale": 27.814285344453005
+        },
+        {
+          "k": 4,
+          "count": 759816,
+          "observed_final_mae": 34.53531907725028,
+          "adaptive_range_mae": 34.53531907725028,
+          "training_proxy_scale": 42.1914003328284
+        },
+        {
+          "k": 5,
+          "count": 580965,
+          "observed_final_mae": 47.07886877866997,
+          "adaptive_range_mae": 47.07886877866997,
+          "training_proxy_scale": 64.0
+        },
+        {
+          "k": 6,
+          "count": 356155,
+          "observed_final_mae": 76.16725863739103,
+          "adaptive_range_mae": 76.16725863739103,
+          "training_proxy_scale": 97.08139496884566
+        },
+        {
+          "k": 7,
+          "count": 193600,
+          "observed_final_mae": 116.30247417355372,
+          "adaptive_range_mae": 116.30247417355372,
+          "training_proxy_scale": 147.2624570171408
+        },
+        {
+          "k": 8,
+          "count": 109652,
+          "observed_final_mae": 170.15104147667165,
+          "adaptive_range_mae": 170.15104147667165,
+          "training_proxy_scale": 223.38194927755785
+        },
+        {
+          "k": 9,
+          "count": 104499,
+          "observed_final_mae": 89.76147140164021,
+          "adaptive_range_mae": 89.76147140164021,
+          "training_proxy_scale": 338.8473632300819
+        },
+        {
+          "k": 10,
+          "count": 142798,
+          "observed_final_mae": 170.24573873583662,
+          "adaptive_range_mae": 170.24573873583662,
+          "training_proxy_scale": 513.9964797483045
+        }
+      ],
+      "stream_bpv": 5.394245245517829,
+      "inclusive_bpv": 5.616867456680689,
+      "shared_bytes": 569001,
+      "normalization_bytes": 0
+    },
+    "C1": {
+      "mask_bytes": 68931,
+      "coefficient_raw_bytes": 58176,
+      "coefficient_brotli_marginal_bytes": 7770,
+      "coarse_bytes": 98148,
+      "entropy_bytes": 13534057,
+      "rounding_bytes": 327990,
+      "voxels": 20447232,
+      "bytes": 13757367,
+      "exact": 2,
+      "residual_mae": {
+        "MED": 34.34244990391906,
+        "neural_intensity": 21.07708134266138,
+        "static": 18.58890439104139,
+        "final": 16.012769447986923
+      },
+      "common_residual_voxels": 15963427,
+      "common_residual_mae": {
+        "MED": 38.74213488118811,
+        "neural_intensity": 21.893512025957836,
+        "static": 20.85419678368561,
+        "final": 18.1126422916583
+      },
+      "med_intensity_groups": [
+        20268423,
+        54144,
+        9016,
+        1794
+      ],
+      "scale_calibration": [
+        {
+          "k": 0,
+          "count": 10080101,
+          "observed_final_mae": 4.769802306544349,
+          "adaptive_range_mae": 4.769802306544349,
+          "training_proxy_scale": 7.96892617242387
+        },
+        {
+          "k": 1,
+          "count": 3814432,
+          "observed_final_mae": 11.457421445709349,
+          "adaptive_range_mae": 11.457421445709349,
+          "training_proxy_scale": 12.088038581603957
+        },
+        {
+          "k": 2,
+          "count": 2837195,
+          "observed_final_mae": 16.5108397554627,
+          "adaptive_range_mae": 16.5108397554627,
+          "training_proxy_scale": 18.336306999052166
+        },
+        {
+          "k": 3,
+          "count": 1388658,
+          "observed_final_mae": 25.112726099586794,
+          "adaptive_range_mae": 25.112726099586794,
+          "training_proxy_scale": 27.814285344453005
+        },
+        {
+          "k": 4,
+          "count": 824532,
+          "observed_final_mae": 33.632788054314446,
+          "adaptive_range_mae": 33.632788054314446,
+          "training_proxy_scale": 42.1914003328284
+        },
+        {
+          "k": 5,
+          "count": 608909,
+          "observed_final_mae": 46.97671573256431,
+          "adaptive_range_mae": 46.97671573256431,
+          "training_proxy_scale": 64.0
+        },
+        {
+          "k": 6,
+          "count": 413501,
+          "observed_final_mae": 66.53927801867468,
+          "adaptive_range_mae": 66.53927801867468,
+          "training_proxy_scale": 97.08139496884566
+        },
+        {
+          "k": 7,
+          "count": 186945,
+          "observed_final_mae": 124.24612586589639,
+          "adaptive_range_mae": 124.24612586589639,
+          "training_proxy_scale": 147.2624570171408
+        },
+        {
+          "k": 8,
+          "count": 91309,
+          "observed_final_mae": 174.4864580709459,
+          "adaptive_range_mae": 174.4864580709459,
+          "training_proxy_scale": 223.38194927755785
+        },
+        {
+          "k": 9,
+          "count": 30826,
+          "observed_final_mae": 220.25403879841693,
+          "adaptive_range_mae": 220.25403879841693,
+          "training_proxy_scale": 338.8473632300819
+        },
+        {
+          "k": 10,
+          "count": 56969,
+          "observed_final_mae": 391.33096947462656,
+          "adaptive_range_mae": 391.33096947462656,
+          "training_proxy_scale": 513.9964797483045
+        }
+      ],
+      "stream_bpv": 5.3825836181640625,
+      "inclusive_bpv": 5.605212089342949,
+      "shared_bytes": 569017,
+      "normalization_bytes": 16
+    },
+    "C2": {
+      "mask_bytes": 3276,
+      "coefficient_raw_bytes": 58176,
+      "coefficient_brotli_marginal_bytes": 7496,
+      "coarse_bytes": 95404,
+      "entropy_bytes": 12807396,
+      "rounding_bytes": 260832,
+      "voxels": 20447232,
+      "bytes": 12967605,
+      "exact": 2,
+      "residual_mae": {
+        "MED": 38.730781857813234,
+        "neural_intensity": 23.60578937465502,
+        "static": 19.425690096084303,
+        "final": 18.053622492640997
+      },
+      "common_residual_voxels": 15963427,
+      "common_residual_mae": {
+        "MED": 38.74213488118811,
+        "neural_intensity": 23.601700248950305,
+        "static": 19.427685483824995,
+        "final": 18.05493269083136
+      },
+      "med_intensity_groups": [
+        15932457,
+        54145,
+        9015,
+        1793
+      ],
+      "scale_calibration": [
+        {
+          "k": 0,
+          "count": 4413813,
+          "observed_final_mae": 6.086495055409008,
+          "adaptive_range_mae": 6.086495055409008,
+          "training_proxy_scale": 7.96892617242387
+        },
+        {
+          "k": 1,
+          "count": 5023724,
+          "observed_final_mae": 9.4057529832451,
+          "adaptive_range_mae": 9.4057529832451,
+          "training_proxy_scale": 12.088038581603957
+        },
+        {
+          "k": 2,
+          "count": 3255411,
+          "observed_final_mae": 15.139912287572905,
+          "adaptive_range_mae": 15.139912287572905,
+          "training_proxy_scale": 18.336306999052166
+        },
+        {
+          "k": 3,
+          "count": 1371883,
+          "observed_final_mae": 23.102406692115874,
+          "adaptive_range_mae": 23.102406692115874,
+          "training_proxy_scale": 27.814285344453005
+        },
+        {
+          "k": 4,
+          "count": 735984,
+          "observed_final_mae": 32.4058158873019,
+          "adaptive_range_mae": 32.4058158873019,
+          "training_proxy_scale": 42.1914003328284
+        },
+        {
+          "k": 5,
+          "count": 562787,
+          "observed_final_mae": 43.80231775076539,
+          "adaptive_range_mae": 43.80231775076539,
+          "training_proxy_scale": 64.0
+        },
+        {
+          "k": 6,
+          "count": 345222,
+          "observed_final_mae": 72.07453754395722,
+          "adaptive_range_mae": 72.07453754395722,
+          "training_proxy_scale": 97.08139496884566
+        },
+        {
+          "k": 7,
+          "count": 158730,
+          "observed_final_mae": 124.12033012033012,
+          "adaptive_range_mae": 124.12033012033012,
+          "training_proxy_scale": 147.2624570171408
+        },
+        {
+          "k": 8,
+          "count": 71138,
+          "observed_final_mae": 224.83208692962972,
+          "adaptive_range_mae": 224.83208692962972,
+          "training_proxy_scale": 223.38194927755785
+        },
+        {
+          "k": 9,
+          "count": 26704,
+          "observed_final_mae": 296.31422258837625,
+          "adaptive_range_mae": 296.31422258837625,
+          "training_proxy_scale": 338.8473632300819
+        },
+        {
+          "k": 10,
+          "count": 32014,
+          "observed_final_mae": 522.3481601799213,
+          "adaptive_range_mae": 522.3481601799213,
+          "training_proxy_scale": 513.9964797483045
+        }
+      ],
+      "stream_bpv": 5.073588444636418,
+      "inclusive_bpv": 5.296210655799279,
+      "shared_bytes": 569001,
+      "normalization_bytes": 0
+    },
+    "C3": {
+      "mask_bytes": 3276,
+      "coefficient_raw_bytes": 58176,
+      "coefficient_brotli_marginal_bytes": 7809,
+      "coarse_bytes": 95404,
+      "entropy_bytes": 12850932,
+      "rounding_bytes": 260832,
+      "voxels": 20447232,
+      "bytes": 13010970,
+      "exact": 2,
+      "residual_mae": {
+        "MED": 38.730781857813234,
+        "neural_intensity": 21.904512980538726,
+        "static": 19.161540399352145,
+        "final": 17.937354671787496
+      },
+      "common_residual_voxels": 15963427,
+      "common_residual_mae": {
+        "MED": 38.74213488118811,
+        "neural_intensity": 21.893121257734947,
+        "static": 19.163011363412128,
+        "final": 17.938126193078716
+      },
+      "med_intensity_groups": [
+        15932457,
+        54145,
+        9015,
+        1793
+      ],
+      "scale_calibration": [
+        {
+          "k": 0,
+          "count": 6086864,
+          "observed_final_mae": 6.574461003235821,
+          "adaptive_range_mae": 6.574461003235821,
+          "training_proxy_scale": 7.96892617242387
+        },
+        {
+          "k": 1,
+          "count": 3801225,
+          "observed_final_mae": 10.520273596011812,
+          "adaptive_range_mae": 10.520273596011812,
+          "training_proxy_scale": 12.088038581603957
+        },
+        {
+          "k": 2,
+          "count": 2831828,
+          "observed_final_mae": 15.610080485114208,
+          "adaptive_range_mae": 15.610080485114208,
+          "training_proxy_scale": 18.336306999052166
+        },
+        {
+          "k": 3,
+          "count": 1363380,
+          "observed_final_mae": 23.566151769866067,
+          "adaptive_range_mae": 23.566151769866067,
+          "training_proxy_scale": 27.814285344453005
+        },
+        {
+          "k": 4,
+          "count": 777751,
+          "observed_final_mae": 33.052276371229354,
+          "adaptive_range_mae": 33.052276371229354,
+          "training_proxy_scale": 42.1914003328284
+        },
+        {
+          "k": 5,
+          "count": 533885,
+          "observed_final_mae": 45.989220525019434,
+          "adaptive_range_mae": 45.989220525019434,
+          "training_proxy_scale": 64.0
+        },
+        {
+          "k": 6,
+          "count": 312156,
+          "observed_final_mae": 71.91149617498942,
+          "adaptive_range_mae": 71.91149617498942,
+          "training_proxy_scale": 97.08139496884566
+        },
+        {
+          "k": 7,
+          "count": 154518,
+          "observed_final_mae": 129.43599451196624,
+          "adaptive_range_mae": 129.43599451196624,
+          "training_proxy_scale": 147.2624570171408
+        },
+        {
+          "k": 8,
+          "count": 77003,
+          "observed_final_mae": 191.27846967001287,
+          "adaptive_range_mae": 191.27846967001287,
+          "training_proxy_scale": 223.38194927755785
+        },
+        {
+          "k": 9,
+          "count": 25281,
+          "observed_final_mae": 242.2353546141371,
+          "adaptive_range_mae": 242.2353546141371,
+          "training_proxy_scale": 338.8473632300819
+        },
+        {
+          "k": 10,
+          "count": 33519,
+          "observed_final_mae": 508.624869477013,
+          "adaptive_range_mae": 508.624869477013,
+          "training_proxy_scale": 513.9964797483045
+        }
+      ],
+      "stream_bpv": 5.090555044320913,
+      "inclusive_bpv": 5.3131835154998,
+      "shared_bytes": 569017,
+      "normalization_bytes": 16
+    }
+  },
+  "paired": {
+    "M1 vs M0": {
+      "volumes": 2,
+      "stream_delta_bytes": -412,
+      "stream_delta_bpv": -0.0011430220170454545,
+      "inclusive_delta_bytes": -396,
+      "inclusive_delta_bpv": -0.0010986328125
+    },
+    "C1 vs C0": {
+      "volumes": 2,
+      "stream_delta_bytes": -29806,
+      "stream_delta_bpv": -0.011661627353766026,
+      "inclusive_delta_bytes": -29790,
+      "inclusive_delta_bpv": -0.011655367337740384
+    },
+    "C2 vs C0": {
+      "volumes": 2,
+      "stream_delta_bytes": -819568,
+      "stream_delta_bpv": -0.32065680088141024,
+      "inclusive_delta_bytes": -819568,
+      "inclusive_delta_bpv": -0.32065680088141024
+    },
+    "C3 vs C1": {
+      "volumes": 2,
+      "stream_delta_bytes": -746397,
+      "stream_delta_bpv": -0.29202857384314906,
+      "inclusive_delta_bytes": -746397,
+      "inclusive_delta_bpv": -0.29202857384314906
+    },
+    "C3 vs C2": {
+      "volumes": 2,
+      "stream_delta_bytes": 43365,
+      "stream_delta_bpv": 0.016966599684495192,
+      "inclusive_delta_bytes": 43381,
+      "inclusive_delta_bpv": 0.016972859700520832
+    },
+    "C3 vs C0": {
+      "volumes": 2,
+      "stream_delta_bytes": -776203,
+      "stream_delta_bpv": -0.3036902011969151,
+      "inclusive_delta_bytes": -776187,
+      "inclusive_delta_bpv": -0.3036839411808894
+    },
+    "CT 交互项": {
+      "volumes": 2,
+      "stream_delta_bytes": 73171,
+      "stream_delta_bpv": 0.028628227038261216,
+      "inclusive_delta_bytes": 73171,
+      "inclusive_delta_bpv": 0.028628227038261216
+    }
+  },
+  "jpegxl": {
+    "axial/0017.npy": {
+      "bytes": 1024200,
+      "encode_seconds": 0.9919647999922745,
+      "decode_seconds": 0.1662528000306338,
+      "stream_sha256": "c01078ea1d57e838c2521cc47d6c3c561e246ba72dac3ee317b0c6f7e26e65b8",
+      "exact": true
+    },
+    "coronal/0017.npy": {
+      "bytes": 859940,
+      "encode_seconds": 0.7480328000383452,
+      "decode_seconds": 0.16200169996591285,
+      "stream_sha256": "7a1996b9590799f4621e4f7b4fc1a57d0b60377c75266315b0cb4a656dc221cb",
+      "exact": true
+    },
+    "sagittal/0017.npy": {
+      "bytes": 1280164,
+      "encode_seconds": 0.9441260999883525,
+      "decode_seconds": 0.19402319996152073,
+      "stream_sha256": "78e362b6d7621e66b02615427c8270d0ce6b92adc1e3bb9e5a5e31de2a74aa93",
+      "exact": true
+    },
+    "axial/0685.npy": {
+      "bytes": 1045828,
+      "encode_seconds": 1.0976534999790601,
+      "decode_seconds": 0.20696969999698922,
+      "stream_sha256": "a44c6cff9bbeb8035a51144b4325cda9adf875a61fe0a8ee6f52ddde235d9f63",
+      "exact": true
+    },
+    "coronal/0685.npy": {
+      "bytes": 682492,
+      "encode_seconds": 0.7516632999759167,
+      "decode_seconds": 0.13586969999596477,
+      "stream_sha256": "87e6b1b9ae85fd6d3aada69cfc2ba361d6406fd15e19560f3faf9710e8b7a8b9",
+      "exact": true
+    },
+    "sagittal/0685.npy": {
+      "bytes": 1044100,
+      "encode_seconds": 0.6788767000543885,
+      "decode_seconds": 0.14686519996030256,
+      "stream_sha256": "e2682d81e2e33ebb97a9dd509fcad52afdbe32ffb9be9f315e673aa001778424",
+      "exact": true
+    },
+    "CT-2/study_1033.nii": {
+      "bytes": 6217510,
+      "encode_seconds": 6.520387800002936,
+      "decode_seconds": 0.951902600005269,
+      "stream_sha256": "705d0b23d0c45c2fc5c4415bc256cbde89c4acb93981df9863a71458f9db37bc",
+      "exact": true
+    },
+    "CT-2/study_1063.nii": {
+      "bytes": 5809503,
+      "encode_seconds": 4.662410099990666,
+      "decode_seconds": 0.6374109000316821,
+      "stream_sha256": "afe044c12f9574286f79249e8618c3d9f70c4ca0adf10f6e81b3013b654113c4",
+      "exact": true
+    }
+  },
+  "ct_constant_spatial": {
+    "study_1033": {
+      "constant_voxels": 2250080,
+      "constant_on_xy_perimeter": 76640,
+      "perimeter_connected_constant": 2250080,
+      "central_xy_voxels": 2621440,
+      "central_xy_constant_voxels": 0,
+      "xy_perimeter_voxels": 81760
+    },
+    "study_1063": {
+      "constant_voxels": 2137576,
+      "constant_on_xy_perimeter": 72808,
+      "perimeter_connected_constant": 2137576,
+      "central_xy_voxels": 2490368,
+      "central_xy_constant_voxels": 0,
+      "xy_perimeter_voxels": 77672
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\ixi-refit\\selection\\step-6000\\IXI316-HH-1862\\T2.stream",
+  "sha256": "8bb436dea48c8b84983507339888cfe7dacd4d7dceb563e62504fb264b13b381",
+  "shape": [
+    130,
+    256,
+    256
+  ],
+  "dtype": "<i2",
+  "voxels": 8519680,
+  "bytes": 4319550,
+  "stream_sha256": "ac58e3c41ad8c9fc9d5cc5532ce4b833a9a2c6511366499777e278c0bf688fac",
+  "case": "IXI316-HH-1862",
+  "mode": "T2",
+  "decode": {
+    "sha256": "8bb436dea48c8b84983507339888cfe7dacd4d7dceb563e62504fb264b13b381",
+    "shape": [
+      130,
+      256,
+      256
+    ],
+    "dtype": "<i2",
+    "stream_sha256": "ac58e3c41ad8c9fc9d5cc5532ce4b833a9a2c6511366499777e278c0bf688fac"
+  }
+}

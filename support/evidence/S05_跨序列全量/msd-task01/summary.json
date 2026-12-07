@@ -1,0 +1,1625 @@
+{
+  "dataset": "msd-task01",
+  "scope": "full",
+  "complete": true,
+  "cases_verified": 266,
+  "cases_expected": 266,
+  "volumes_verified": 1064,
+  "voxels": 9499392000,
+  "active_volumes": 655,
+  "encode_seconds": 30337.248656900058,
+  "decode_seconds": 15963.150886199965,
+  "bytes": {
+    "final": 1150581771,
+    "shared_a6": 1152692625,
+    "independent": 1172147372
+  },
+  "bpv": {
+    "final": 0.9689729793233083,
+    "shared_a6": 0.9707506543576684,
+    "independent": 0.9871346477753523
+  },
+  "delta_to_shared": -2110854,
+  "archive_delta_to_shared": -2110381,
+  "shared_resource_bytes": 569151,
+  "incremental_weight_bytes": 473,
+  "final_archive_bpv": 0.9694526933934298,
+  "per_case": [
+    {
+      "case": "BRATS_557",
+      "bytes": 4933941,
+      "off_bytes": 4956256,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_549",
+      "bytes": 3517068,
+      "off_bytes": 3517661,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_683",
+      "bytes": 3504095,
+      "off_bytes": 3510477,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_534",
+      "bytes": 3892398,
+      "off_bytes": 3899131,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_545",
+      "bytes": 3759518,
+      "off_bytes": 3762699,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_538",
+      "bytes": 4279246,
+      "off_bytes": 4282922,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_526",
+      "bytes": 4266089,
+      "off_bytes": 4273693,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_691",
+      "bytes": 2792319,
+      "off_bytes": 2793637,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_573",
+      "bytes": 3842409,
+      "off_bytes": 3852899,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_510",
+      "bytes": 4614035,
+      "off_bytes": 4639851,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_561",
+      "bytes": 3049431,
+      "off_bytes": 3052861,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_502",
+      "bytes": 3974582,
+      "off_bytes": 3981914,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_662",
+      "bytes": 5276748,
+      "off_bytes": 5289078,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_601",
+      "bytes": 5135581,
+      "off_bytes": 5144400,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_701",
+      "bytes": 4708631,
+      "off_bytes": 4712132,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_670",
+      "bytes": 4552427,
+      "off_bytes": 4562237,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_713",
+      "bytes": 4082127,
+      "off_bytes": 4085196,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_613",
+      "bytes": 5214447,
+      "off_bytes": 5222255,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_746",
+      "bytes": 2463594,
+      "off_bytes": 2467656,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_646",
+      "bytes": 5538435,
+      "off_bytes": 5546275,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_658",
+      "bytes": 4845484,
+      "off_bytes": 4851076,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_725",
+      "bytes": 3774555,
+      "off_bytes": 3785062,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_592",
+      "bytes": 4666065,
+      "off_bytes": 4672722,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_625",
+      "bytes": 5485556,
+      "off_bytes": 5494863,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_492",
+      "bytes": 4227549,
+      "off_bytes": 4234401,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_654",
+      "bytes": 4685979,
+      "off_bytes": 4692313,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_629",
+      "bytes": 4937228,
+      "off_bytes": 4943863,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_729",
+      "bytes": 3181458,
+      "off_bytes": 3182978,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_637",
+      "bytes": 4796719,
+      "off_bytes": 4807750,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_580",
+      "bytes": 4490418,
+      "off_bytes": 4508545,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_737",
+      "bytes": 4142157,
+      "off_bytes": 4147693,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_711",
+      "bytes": 4641604,
+      "off_bytes": 4645673,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_611",
+      "bytes": 4449762,
+      "off_bytes": 4457489,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_672",
+      "bytes": 4894013,
+      "off_bytes": 4898487,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_603",
+      "bytes": 5223410,
+      "off_bytes": 5237017,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_703",
+      "bytes": 3062762,
+      "off_bytes": 3070676,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_660",
+      "bytes": 5244075,
+      "off_bytes": 5254153,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_648",
+      "bytes": 4702297,
+      "off_bytes": 4709439,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_748",
+      "bytes": 3806903,
+      "off_bytes": 3808556,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_635",
+      "bytes": 5397997,
+      "off_bytes": 5407800,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_582",
+      "bytes": 4407233,
+      "off_bytes": 4420192,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_735",
+      "bytes": 4055052,
+      "off_bytes": 4058447,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_656",
+      "bytes": 4703327,
+      "off_bytes": 4712857,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_727",
+      "bytes": 2817428,
+      "off_bytes": 2820792,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_590",
+      "bytes": 5207747,
+      "off_bytes": 5219301,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_627",
+      "bytes": 4756374,
+      "off_bytes": 4762701,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_490",
+      "bytes": 3949602,
+      "off_bytes": 3962791,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_744",
+      "bytes": 2903894,
+      "off_bytes": 2908363,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_644",
+      "bytes": 4354676,
+      "off_bytes": 4369209,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_739",
+      "bytes": 7179111,
+      "off_bytes": 7179111,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_639",
+      "bytes": 4552485,
+      "off_bytes": 4559091,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_559",
+      "bytes": 3572418,
+      "off_bytes": 3574651,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_524",
+      "bytes": 4076850,
+      "off_bytes": 4076850,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_693",
+      "bytes": 3102442,
+      "off_bytes": 3104476,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_547",
+      "bytes": 4498467,
+      "off_bytes": 4515915,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_681",
+      "bytes": 2859220,
+      "off_bytes": 2863932,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_536",
+      "bytes": 4075053,
+      "off_bytes": 4080051,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_555",
+      "bytes": 4993728,
+      "off_bytes": 5015227,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_528",
+      "bytes": 4141930,
+      "off_bytes": 4157427,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_500",
+      "bytes": 4797723,
+      "off_bytes": 4829407,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_563",
+      "bytes": 3691751,
+      "off_bytes": 3697972,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_512",
+      "bytes": 4425201,
+      "off_bytes": 4441584,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_571",
+      "bytes": 3992744,
+      "off_bytes": 3998080,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_723",
+      "bytes": 3120954,
+      "off_bytes": 3124125,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_594",
+      "bytes": 4784765,
+      "off_bytes": 4793134,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_623",
+      "bytes": 4920015,
+      "off_bytes": 4927211,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_494",
+      "bytes": 3851464,
+      "off_bytes": 3853477,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_740",
+      "bytes": 3383961,
+      "off_bytes": 3384316,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_640",
+      "bytes": 4648725,
+      "off_bytes": 4655088,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_486",
+      "bytes": 4491387,
+      "off_bytes": 4502152,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_631",
+      "bytes": 5507384,
+      "off_bytes": 5519017,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_586",
+      "bytes": 4405577,
+      "off_bytes": 4413294,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_731",
+      "bytes": 7401424,
+      "off_bytes": 7401424,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_498",
+      "bytes": 3681377,
+      "off_bytes": 3700713,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_598",
+      "bytes": 5144834,
+      "off_bytes": 5155547,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_652",
+      "bytes": 5567060,
+      "off_bytes": 5572459,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_607",
+      "bytes": 4883194,
+      "off_bytes": 4890605,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_707",
+      "bytes": 3653272,
+      "off_bytes": 3653355,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_619",
+      "bytes": 4182997,
+      "off_bytes": 4188866,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_719",
+      "bytes": 4316911,
+      "off_bytes": 4326088,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_664",
+      "bytes": 4725012,
+      "off_bytes": 4730313,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_715",
+      "bytes": 4768454,
+      "off_bytes": 4776349,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_615",
+      "bytes": 5459124,
+      "off_bytes": 5471237,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_668",
+      "bytes": 4883432,
+      "off_bytes": 4886651,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_676",
+      "bytes": 3124566,
+      "off_bytes": 3129409,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_516",
+      "bytes": 4398442,
+      "off_bytes": 4399781,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_508",
+      "bytes": 4515425,
+      "off_bytes": 4516650,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_575",
+      "bytes": 3718982,
+      "off_bytes": 3726151,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_504",
+      "bytes": 3824628,
+      "off_bytes": 3829615,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_579",
+      "bytes": 3669153,
+      "off_bytes": 3681278,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_567",
+      "bytes": 3910319,
+      "off_bytes": 3925610,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_685",
+      "bytes": 2647432,
+      "off_bytes": 2654317,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_532",
+      "bytes": 3902220,
+      "off_bytes": 3903110,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_551",
+      "bytes": 3981125,
+      "off_bytes": 3988657,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_520",
+      "bytes": 4835647,
+      "off_bytes": 4850717,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_697",
+      "bytes": 2815476,
+      "off_bytes": 2817728,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_689",
+      "bytes": 3306595,
+      "off_bytes": 3311830,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_543",
+      "bytes": 4525769,
+      "off_bytes": 4530092,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_518",
+      "bytes": 4606227,
+      "off_bytes": 4616083,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_565",
+      "bytes": 3623203,
+      "off_bytes": 3632161,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_506",
+      "bytes": 4212858,
+      "off_bytes": 4218803,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_577",
+      "bytes": 3666330,
+      "off_bytes": 3673225,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_514",
+      "bytes": 5136890,
+      "off_bytes": 5156939,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_569",
+      "bytes": 3553816,
+      "off_bytes": 3554840,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_541",
+      "bytes": 4323481,
+      "off_bytes": 4325874,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_522",
+      "bytes": 5414645,
+      "off_bytes": 5444735,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_695",
+      "bytes": 2809267,
+      "off_bytes": 2812486,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_699",
+      "bytes": 4184575,
+      "off_bytes": 4188228,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_553",
+      "bytes": 3909820,
+      "off_bytes": 3911752,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_687",
+      "bytes": 2982905,
+      "off_bytes": 2989853,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_530",
+      "bytes": 4002003,
+      "off_bytes": 4007489,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_650",
+      "bytes": 4703364,
+      "off_bytes": 4709849,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_750",
+      "bytes": 4326762,
+      "off_bytes": 4328582,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_633",
+      "bytes": 5307891,
+      "off_bytes": 5315073,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_584",
+      "bytes": 4222525,
+      "off_bytes": 4240068,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_733",
+      "bytes": 4023123,
+      "off_bytes": 4026969,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_588",
+      "bytes": 4656044,
+      "off_bytes": 4664981,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_488",
+      "bytes": 4654044,
+      "off_bytes": 4669539,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_742",
+      "bytes": 6703625,
+      "off_bytes": 6703625,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_642",
+      "bytes": 4552485,
+      "off_bytes": 4559091,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_721",
+      "bytes": 2787065,
+      "off_bytes": 2794011,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_596",
+      "bytes": 5139101,
+      "off_bytes": 5152728,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_621",
+      "bytes": 3886296,
+      "off_bytes": 3896404,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_496",
+      "bytes": 4673647,
+      "off_bytes": 4677448,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_709",
+      "bytes": 4851361,
+      "off_bytes": 4853710,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_609",
+      "bytes": 4793691,
+      "off_bytes": 4798551,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_674",
+      "bytes": 4937148,
+      "off_bytes": 4941153,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_717",
+      "bytes": 4636589,
+      "off_bytes": 4642092,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_617",
+      "bytes": 5352530,
+      "off_bytes": 5359797,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_666",
+      "bytes": 4618441,
+      "off_bytes": 4621981,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_605",
+      "bytes": 5503694,
+      "off_bytes": 5518249,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_705",
+      "bytes": 3937217,
+      "off_bytes": 3941448,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_678",
+      "bytes": 3895276,
+      "off_bytes": 3903078,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_624",
+      "bytes": 4816590,
+      "off_bytes": 4823953,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_493",
+      "bytes": 4022522,
+      "off_bytes": 4024056,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_724",
+      "bytes": 3636768,
+      "off_bytes": 3644323,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_593",
+      "bytes": 4991979,
+      "off_bytes": 5001288,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_659",
+      "bytes": 4934744,
+      "off_bytes": 4934744,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_647",
+      "bytes": 5422957,
+      "off_bytes": 5430881,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_747",
+      "bytes": 4854104,
+      "off_bytes": 4874732,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_581",
+      "bytes": 4469041,
+      "off_bytes": 4484186,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_736",
+      "bytes": 4205210,
+      "off_bytes": 4209576,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_636",
+      "bytes": 4522105,
+      "off_bytes": 4529450,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_728",
+      "bytes": 2973744,
+      "off_bytes": 2976400,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_628",
+      "bytes": 5014807,
+      "off_bytes": 5025180,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_655",
+      "bytes": 4987129,
+      "off_bytes": 4994613,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_700",
+      "bytes": 4169729,
+      "off_bytes": 4173505,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_600",
+      "bytes": 5500245,
+      "off_bytes": 5513794,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_663",
+      "bytes": 4618441,
+      "off_bytes": 4621981,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_612",
+      "bytes": 4440439,
+      "off_bytes": 4448212,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_712",
+      "bytes": 4388382,
+      "off_bytes": 4392219,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_671",
+      "bytes": 4499240,
+      "off_bytes": 4509857,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_511",
+      "bytes": 4664633,
+      "off_bytes": 4687786,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_572",
+      "bytes": 4016699,
+      "off_bytes": 4023487,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_503",
+      "bytes": 3986485,
+      "off_bytes": 3996988,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_560",
+      "bytes": 3476900,
+      "off_bytes": 3480215,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_535",
+      "bytes": 3466877,
+      "off_bytes": 3466877,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_682",
+      "bytes": 2731686,
+      "off_bytes": 2738366,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_548",
+      "bytes": 4421621,
+      "off_bytes": 4440016,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_556",
+      "bytes": 5094360,
+      "off_bytes": 5122090,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_690",
+      "bytes": 3576309,
+      "off_bytes": 3577465,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_527",
+      "bytes": 4128465,
+      "off_bytes": 4149889,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_539",
+      "bytes": 4147698,
+      "off_bytes": 4152515,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_544",
+      "bytes": 3652130,
+      "off_bytes": 3661154,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_562",
+      "bytes": 3244230,
+      "off_bytes": 3249472,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_501",
+      "bytes": 3690204,
+      "off_bytes": 3690792,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_570",
+      "bytes": 3709309,
+      "off_bytes": 3710318,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_513",
+      "bytes": 3680753,
+      "off_bytes": 3683522,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_546",
+      "bytes": 4345038,
+      "off_bytes": 4364701,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_692",
+      "bytes": 3067487,
+      "off_bytes": 3072510,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_525",
+      "bytes": 3920432,
+      "off_bytes": 3928748,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_558",
+      "bytes": 4288535,
+      "off_bytes": 4296022,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_529",
+      "bytes": 4175147,
+      "off_bytes": 4196100,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_554",
+      "bytes": 3907852,
+      "off_bytes": 3909829,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_537",
+      "bytes": 4168416,
+      "off_bytes": 4168416,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_680",
+      "bytes": 2558991,
+      "off_bytes": 2563966,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_657",
+      "bytes": 4620099,
+      "off_bytes": 4621425,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_583",
+      "bytes": 4183221,
+      "off_bytes": 4205887,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_734",
+      "bytes": 4328020,
+      "off_bytes": 4330081,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_634",
+      "bytes": 3625795,
+      "off_bytes": 3632297,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_749",
+      "bytes": 5078654,
+      "off_bytes": 5080380,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_649",
+      "bytes": 4866126,
+      "off_bytes": 4872972,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_638",
+      "bytes": 4672797,
+      "off_bytes": 4678618,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_738",
+      "bytes": 3694713,
+      "off_bytes": 3695740,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_645",
+      "bytes": 5241650,
+      "off_bytes": 5252138,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_745",
+      "bytes": 4533180,
+      "off_bytes": 4534311,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_626",
+      "bytes": 5606806,
+      "off_bytes": 5615617,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_491",
+      "bytes": 4978843,
+      "off_bytes": 4992456,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_726",
+      "bytes": 3707581,
+      "off_bytes": 3714947,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_591",
+      "bytes": 5005668,
+      "off_bytes": 5012994,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_673",
+      "bytes": 4893289,
+      "off_bytes": 4899479,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_610",
+      "bytes": 4438909,
+      "off_bytes": 4443955,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_710",
+      "bytes": 4929903,
+      "off_bytes": 4934852,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_661",
+      "bytes": 5306217,
+      "off_bytes": 5317238,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_702",
+      "bytes": 4108127,
+      "off_bytes": 4115772,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_602",
+      "bytes": 5521647,
+      "off_bytes": 5532965,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_550",
+      "bytes": 3517068,
+      "off_bytes": 3517661,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_533",
+      "bytes": 4081293,
+      "off_bytes": 4084709,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_684",
+      "bytes": 3500307,
+      "off_bytes": 3506146,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_542",
+      "bytes": 3998989,
+      "off_bytes": 4006519,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_688",
+      "bytes": 3097361,
+      "off_bytes": 3102347,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_696",
+      "bytes": 3515263,
+      "off_bytes": 3525778,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_521",
+      "bytes": 5368841,
+      "off_bytes": 5397911,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_574",
+      "bytes": 3615182,
+      "off_bytes": 3620648,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_509",
+      "bytes": 4518075,
+      "off_bytes": 4519149,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_517",
+      "bytes": 4309963,
+      "off_bytes": 4325133,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_566",
+      "bytes": 3527171,
+      "off_bytes": 3540074,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_578",
+      "bytes": 3649382,
+      "off_bytes": 3654151,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_505",
+      "bytes": 4142842,
+      "off_bytes": 4148637,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_665",
+      "bytes": 4701870,
+      "off_bytes": 4702683,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_718",
+      "bytes": 4014599,
+      "off_bytes": 4019260,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_618",
+      "bytes": 5317876,
+      "off_bytes": 5324217,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_706",
+      "bytes": 3327910,
+      "off_bytes": 3333776,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_606",
+      "bytes": 5520082,
+      "off_bytes": 5531120,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_677",
+      "bytes": 3867095,
+      "off_bytes": 3879124,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_669",
+      "bytes": 4412077,
+      "off_bytes": 4420316,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_614",
+      "bytes": 5238019,
+      "off_bytes": 5249043,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_714",
+      "bytes": 4080330,
+      "off_bytes": 4087094,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_641",
+      "bytes": 4700479,
+      "off_bytes": 4704101,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_741",
+      "bytes": 4438860,
+      "off_bytes": 4445608,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_622",
+      "bytes": 4736171,
+      "off_bytes": 4741329,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_495",
+      "bytes": 4463157,
+      "off_bytes": 4466354,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_722",
+      "bytes": 3120628,
+      "off_bytes": 3122366,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_595",
+      "bytes": 4840805,
+      "off_bytes": 4849312,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_653",
+      "bytes": 5329436,
+      "off_bytes": 5337528,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_599",
+      "bytes": 5449917,
+      "off_bytes": 5466151,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_499",
+      "bytes": 4711520,
+      "off_bytes": 4743388,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_587",
+      "bytes": 4634820,
+      "off_bytes": 4642978,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_730",
+      "bytes": 4726391,
+      "off_bytes": 4729293,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_487",
+      "bytes": 3719292,
+      "off_bytes": 3732204,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_630",
+      "bytes": 5146809,
+      "off_bytes": 5155079,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_616",
+      "bytes": 5201473,
+      "off_bytes": 5208464,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_716",
+      "bytes": 4354793,
+      "off_bytes": 4359197,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_675",
+      "bytes": 3543665,
+      "off_bytes": 3564350,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_608",
+      "bytes": 5007490,
+      "off_bytes": 5016361,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_708",
+      "bytes": 4462974,
+      "off_bytes": 4467299,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_679",
+      "bytes": 2901301,
+      "off_bytes": 2908794,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_704",
+      "bytes": 2999417,
+      "off_bytes": 3001583,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_604",
+      "bytes": 5294877,
+      "off_bytes": 5308340,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_667",
+      "bytes": 4897711,
+      "off_bytes": 4904036,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_585",
+      "bytes": 4258499,
+      "off_bytes": 4273573,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_732",
+      "bytes": 3495011,
+      "off_bytes": 3495352,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_485",
+      "bytes": 3805096,
+      "off_bytes": 3816658,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_632",
+      "bytes": 5141807,
+      "off_bytes": 5149821,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_651",
+      "bytes": 5017673,
+      "off_bytes": 5027469,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_620",
+      "bytes": 3938179,
+      "off_bytes": 3947041,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_497",
+      "bytes": 3564926,
+      "off_bytes": 3584159,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_720",
+      "bytes": 4281932,
+      "off_bytes": 4287332,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_597",
+      "bytes": 4947621,
+      "off_bytes": 4957107,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_643",
+      "bytes": 4722717,
+      "off_bytes": 4730471,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_743",
+      "bytes": 6227771,
+      "off_bytes": 6227907,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_489",
+      "bytes": 4503152,
+      "off_bytes": 4516995,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_589",
+      "bytes": 4986521,
+      "off_bytes": 4993512,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_694",
+      "bytes": 4152377,
+      "off_bytes": 4156235,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_523",
+      "bytes": 5572254,
+      "off_bytes": 5593319,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_540",
+      "bytes": 4254656,
+      "off_bytes": 4255848,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_531",
+      "bytes": 3934304,
+      "off_bytes": 3940277,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_686",
+      "bytes": 3210965,
+      "off_bytes": 3214086,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_552",
+      "bytes": 3893739,
+      "off_bytes": 3904554,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_698",
+      "bytes": 2679168,
+      "off_bytes": 2682955,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_507",
+      "bytes": 4372958,
+      "off_bytes": 4377901,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_564",
+      "bytes": 3612221,
+      "off_bytes": 3617963,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_519",
+      "bytes": 4845103,
+      "off_bytes": 4856726,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_568",
+      "bytes": 4122954,
+      "off_bytes": 4134096,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_515",
+      "bytes": 5057575,
+      "off_bytes": 5082967,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_576",
+      "bytes": 3336724,
+      "off_bytes": 3336898,
+      "voxels": 35712000
+    }
+  ]
+}

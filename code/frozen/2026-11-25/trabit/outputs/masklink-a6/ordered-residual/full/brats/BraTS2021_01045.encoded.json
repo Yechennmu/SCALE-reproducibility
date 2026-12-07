@@ -1,0 +1,103 @@
+{
+  "dataset": "brats",
+  "case": "BraTS2021_01045",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\brats\\BraTS2021_01045.stream",
+  "bytes": 4544302,
+  "off_bytes": 4546964,
+  "sha256": "59ee53db60609dd5b67c79fa6b11253e20839624d156bf28a17cef074205d86a",
+  "source": [
+    {
+      "sha256": "eafbe80813b81d6566b44155b31de1d733c165f081ff640f8b8adab31533f9ed",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1220055,
+      "independent_sha256": "ef6261338b2d0143bac979ad5a46df1cb05fe803f7bb6cf4489c924adb05e038",
+      "original_bytes": 1225681,
+      "jpegxl_bytes": 1356183
+    },
+    {
+      "sha256": "f899c29ec3821d99a76fed570f18214660208566386a5c4814e3255c7582591a",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1316979,
+      "independent_sha256": "dc73c6d548d94041eb99d82b34aff2b47c3bf6955122f3abd4e801fea6a37e99",
+      "original_bytes": 1321480,
+      "jpegxl_bytes": 1475764
+    },
+    {
+      "sha256": "43eb51f1fdc0d65ff4743645069023cec95f71d6cace5e0f532d698bd4582307",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 1110287,
+      "independent_sha256": "7abf96b44b08ae9c22287b90dff053fc13ec30540d7b65cb29cec2d11535e11c",
+      "original_bytes": 1105429,
+      "jpegxl_bytes": 1532382
+    },
+    {
+      "sha256": "e6372ede76f083d3eee4b369c053790ec9f2337d849ab1c7830272cd222b8d93",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 987254,
+      "independent_sha256": "06b5bf6b467aa6fac7c62321856bd3e8f6ff02a22ef79868ff9402a4aed970ee",
+      "original_bytes": 989695,
+      "jpegxl_bytes": 1376731
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "t1",
+      "off_bytes": 1191813,
+      "on_bytes": null,
+      "bytes": 1191813,
+      "sha256": "b318d45493e9e8361e29b67be2be66d7808240c2e838876402e4e7fd5cc415f3",
+      "active": false
+    },
+    {
+      "mode": "t1ce",
+      "off_bytes": 1288580,
+      "on_bytes": 1286056,
+      "bytes": 1286056,
+      "sha256": "35eaac04d17b074e6eb39ecbcef63bc552c718de85f79d105a0985ddb25a682c",
+      "active": true
+    },
+    {
+      "mode": "t2",
+      "off_bytes": 1079280,
+      "on_bytes": 1079291,
+      "bytes": 1079280,
+      "sha256": "cbe6d306832f25b4dc1257d677be5406467b2091281f5275991e7140bd4f7525",
+      "active": false
+    },
+    {
+      "mode": "flair",
+      "off_bytes": 958967,
+      "on_bytes": 958829,
+      "bytes": 958829,
+      "sha256": "f7cf9b444a08b880f39f38a9a668120bd3d9d16085fa9682b8655f1dec570ce0",
+      "active": true
+    }
+  ],
+  "encode_seconds": 136.17188299999907,
+  "protocol_sha256": "0c16b82a8689623d286d6427677fe3b2e67ee294320e2f7bc7b01d1325998186"
+}

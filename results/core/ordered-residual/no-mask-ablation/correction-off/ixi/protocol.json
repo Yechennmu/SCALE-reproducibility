@@ -1,0 +1,11 @@
+{
+  "dataset": "ixi",
+  "cases": [
+    "IXI417-Guys-0939",
+    "IXI481-HH-2175",
+    "IXI596-IOP-1160"
+  ],
+  "dense_protocol_sha256": "47bf073c77e99e73a32894a744d60945c4058918adefbe16c2de0dd70f8d8e03",
+  "implementation_sha256": "c568420ef72d713a209a41bff6c048c56b483de9b4b2ab9299e2b9b5db330b1d",
+  "rule": "Full grid, no mask payload, no cross-sequence correction. Standard A6 prediction residuals."
+}

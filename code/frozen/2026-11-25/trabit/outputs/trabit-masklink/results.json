@@ -1,0 +1,160 @@
+{
+  "protocol_sha256": "ed5aafce3b263bd4f22d6ef7de7d80ced1a2a799b8e833901db28ee408dfa250",
+  "voxels": 19329024,
+  "cases": [
+    {
+      "scan_id": 607235,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+      "protocol_sha256": "ed5aafce3b263bd4f22d6ef7de7d80ced1a2a799b8e833901db28ee408dfa250",
+      "methods": {
+        "masklink": {
+          "bytes": 1563423,
+          "bpv": 1.941233659806103,
+          "sha256": "60b25caf178b1813b6d3621bbdc7b618b0d17c9b2afb7a634bce119274e29754",
+          "decoded_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "encode_seconds": 53.534626099979505,
+          "decode_seconds": 51.202553299983265,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1682471,
+          "bpv": 2.089050331770502,
+          "sha256": "8fe643bec159051c2a171a00d1838d2e54fefe812cc2a96198d6c184f91e3ef9",
+          "decoded_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "encode_seconds": 2.674385699996492,
+          "decode_seconds": 0.4613410999882035,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1645906,
+          "bpv": 2.0436491775270182,
+          "sha256": "90af05d32a9f46287cb70bebfbb3e81c328b775ec0b947861aa985dcfd066458",
+          "decoded_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "encode_seconds": null,
+          "decode_seconds": 56.627203399984865,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1634125
+    },
+    {
+      "scan_id": 818904,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+      "protocol_sha256": "ed5aafce3b263bd4f22d6ef7de7d80ced1a2a799b8e833901db28ee408dfa250",
+      "methods": {
+        "masklink": {
+          "bytes": 1600763,
+          "bpv": 1.9875970975047679,
+          "sha256": "6a1d57f88904326e357dff242d90f2f3ad2e530219452322e68140443c778cec",
+          "decoded_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "encode_seconds": 53.82028700000956,
+          "decode_seconds": 50.71427679999033,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1729072,
+          "bpv": 2.1469127463445643,
+          "sha256": "cb5a6c10a6031e9b0187ff7ed7ecbe5a51961e79d5f75220d598f3741cbe574a",
+          "decoded_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "encode_seconds": 2.892737699992722,
+          "decode_seconds": 0.45112179999705404,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1694890,
+          "bpv": 2.104470458518754,
+          "sha256": "e8605e2207c10e49f68aba9bd9b09bdfbec23ca79960f5341c55d0282ce19d9f",
+          "decoded_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "encode_seconds": null,
+          "decode_seconds": 57.558124900009716,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1682679
+    },
+    {
+      "scan_id": 192500,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+      "protocol_sha256": "ed5aafce3b263bd4f22d6ef7de7d80ced1a2a799b8e833901db28ee408dfa250",
+      "methods": {
+        "masklink": {
+          "bytes": 1503775,
+          "bpv": 1.8671713584710743,
+          "sha256": "25eb5c08b986c61e5071f7d5d917ddda8c8b2c5590e8fa9750d0dbad0c191296",
+          "decoded_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "encode_seconds": 53.36412669997662,
+          "decode_seconds": 50.89788559998851,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1645868,
+          "bpv": 2.0436019945963126,
+          "sha256": "120da8ab996289379328a2332df5b8ede26e499e8d5ffd2ec5495cb49c4994c9",
+          "decoded_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "encode_seconds": 2.7114312000048812,
+          "decode_seconds": 0.5783162000006996,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1607197,
+          "bpv": 1.9955859126668787,
+          "sha256": "b05fd039464b0807ae8de38e9a1f0d94e638fc7bf6ee5bb97aa81894a4a3d099",
+          "decoded_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "encode_seconds": null,
+          "decode_seconds": 57.07550280002761,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1595193
+    }
+  ],
+  "summary": {
+    "masklink": {
+      "bytes": 4667961,
+      "bpv": 1.9320007052606485,
+      "verified_cases": 3,
+      "encode_seconds": 160.71903979996569,
+      "decode_seconds": 152.8147156999621,
+      "checkpoint_bytes_once": 822645,
+      "incremental_dll_bytes_once": 105472,
+      "bytes_with_checkpoint_and_dll": 5596078,
+      "bpv_with_checkpoint_and_dll": 2.316134741205764,
+      "delta_bytes_vs_jpegxl": -389450,
+      "delta_with_resources_vs_jpegxl": 538667,
+      "cases_smaller_than_jpegxl": 3
+    },
+    "jpegxl": {
+      "bytes": 5057411,
+      "bpv": 2.09318835757046,
+      "verified_cases": 3,
+      "encode_seconds": 8.278554599994095,
+      "decode_seconds": 1.4907790999859571
+    },
+    "previous": {
+      "bytes": 4947993,
+      "bpv": 2.047901849570884,
+      "verified_cases": 3,
+      "encode_seconds": null,
+      "decode_seconds": 171.2608311000222
+    },
+    "previous_brotli_bytes": 4911997
+  }
+}

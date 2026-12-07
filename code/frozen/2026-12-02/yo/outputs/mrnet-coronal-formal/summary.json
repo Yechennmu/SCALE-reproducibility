@@ -1,0 +1,19 @@
+{
+  "verified": 120,
+  "target": 120,
+  "voxels": 231407616,
+  "selected_bytes": 110352816,
+  "jpegxl_bytes": 112039488,
+  "selected_bpv": 3.8150106865972813,
+  "jpegxl_bpv": 3.8733206775700935,
+  "gap_bpv": -0.05830999097281223,
+  "relative_to_jpegxl_pct": -1.5054263725303718,
+  "wins_jpegxl": 109,
+  "ties_jpegxl": 0,
+  "target_bpv": 3.461,
+  "target_hits": 13,
+  "reduction_to_target_pct": 9.279415332726993,
+  "shared_bytes": 590083,
+  "amortized_selected_bpv": 3.835410464623602,
+  "median_case_bpv": 3.798357205513196
+}

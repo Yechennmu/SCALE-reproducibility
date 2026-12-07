@@ -1,0 +1,23 @@
+{
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "seed": 42,
+  "steps": [
+    3000,
+    6000
+  ],
+  "train_cases": 404,
+  "train_case_sha256": "f2c6377bb3139300b108c42229d4967169c7593d149d02fe3fe529ca4d2b0f9e",
+  "selection": [
+    "IXI154-Guys-0821",
+    "IXI316-HH-1862",
+    "IXI305-IOP-0871"
+  ],
+  "confirmation": [
+    "IXI061-Guys-0715",
+    "IXI248-HH-1972",
+    "IXI595-IOP-1159"
+  ],
+  "criterion": "Lowest summed physical bytes on the three selection cases. Confirm the selected profile versus A6 on three further cases.",
+  "training_loss": "Laplace proxy using straight-through approximations to the intensity and scale quantizers, with a small auxiliary absolute error loss.",
+  "geometry": "Unmodified A6 codec. Evaluation on independent full T2 and PD volumes."
+}

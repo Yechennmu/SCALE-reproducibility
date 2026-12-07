@@ -1,0 +1,89 @@
+{
+  "seed": 42,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261202,
+  "rule": "SHA-256 ranking within eligible strata. BraTS 10 int16 and 2 float32. IXI 4 per site; redistribute deficits by an independent global rank. Historical test exposure declared.",
+  "source_locks": {
+    "outputs\\trabit-masklink-round3\\protocol.json": "a70e1cab9889329e498d54a2894bbc1374a478feffcc4a91129562823a574437",
+    "outputs\\brats-ixi-round3\\frozen-test-protocol.json": "c8a4f88348bb96475201295d6469a46c00382a4abf8ec5fd89e70fb98b1de6cd"
+  },
+  "test": {
+    "trabit": [
+      539274,
+      599436,
+      62974,
+      971022,
+      273,
+      827216,
+      938957,
+      355280,
+      165362,
+      463457
+    ],
+    "brats": [
+      "BraTS2021_00094",
+      "BraTS2021_01499",
+      "BraTS2021_00300",
+      "BraTS2021_01372",
+      "BraTS2021_00016",
+      "BraTS2021_00526",
+      "BraTS2021_00675",
+      "BraTS2021_01130",
+      "BraTS2021_01344",
+      "BraTS2021_00556",
+      "BraTS2021_01587",
+      "BraTS2021_01543"
+    ],
+    "ixi": [
+      "IXI417-Guys-0939",
+      "IXI055-Guys-0730",
+      "IXI144-Guys-0788",
+      "IXI186-Guys-0796",
+      "IXI481-HH-2175",
+      "IXI094-HH-1355",
+      "IXI242-HH-1722",
+      "IXI262-HH-1861",
+      "IXI596-IOP-1160",
+      "IXI463-IOP-1043",
+      "IXI314-IOP-0889",
+      "IXI232-IOP-0898"
+    ]
+  },
+  "ixi_site_deficits": {},
+  "ixi_global_train": [
+    "IXI460-Guys-0999",
+    "IXI106-Guys-0760",
+    "IXI219-Guys-0894",
+    "IXI589-Guys-1080",
+    "IXI201-HH-1588",
+    "IXI049-HH-1358",
+    "IXI328-HH-2295",
+    "IXI267-HH-1772",
+    "IXI547-IOP-1149",
+    "IXI372-IOP-0971",
+    "IXI427-IOP-1012",
+    "IXI553-IOP-1151"
+  ],
+  "ixi_training_site_deficits": {},
+  "trabit_capacity_validation": [
+    607235,
+    818904,
+    192500
+  ],
+  "timing_cases": [
+    809576,
+    474960,
+    105756
+  ],
+  "brats_nested_sequences": [
+    "t1",
+    "t1ce",
+    "t2",
+    "flair"
+  ],
+  "pilot": {
+    "trabit": 607235,
+    "brats": "BraTS2021_00620",
+    "ixi": "IXI154-Guys-0821"
+  }
+}

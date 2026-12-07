@@ -1,0 +1,25 @@
+{
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\ixi-refit\\confirmation\\a6-cal10800\\IXI061-Guys-0715\\PD.stream",
+  "sha256": "2fb5613bfd6ad81c00e0646869abdabf6083b1cd73510a18374a1d8397d266af",
+  "shape": [
+    130,
+    256,
+    256
+  ],
+  "dtype": "<i2",
+  "voxels": 8519680,
+  "bytes": 3365620,
+  "stream_sha256": "53c5324bc3c85aa1af4bacfdded05bc6d3ab0fe68ecd5b8ede2d1a124e556b74",
+  "case": "IXI061-Guys-0715",
+  "mode": "PD",
+  "decode": {
+    "sha256": "2fb5613bfd6ad81c00e0646869abdabf6083b1cd73510a18374a1d8397d266af",
+    "shape": [
+      130,
+      256,
+      256
+    ],
+    "dtype": "<i2",
+    "stream_sha256": "53c5324bc3c85aa1af4bacfdded05bc6d3ab0fe68ecd5b8ede2d1a124e556b74"
+  }
+}

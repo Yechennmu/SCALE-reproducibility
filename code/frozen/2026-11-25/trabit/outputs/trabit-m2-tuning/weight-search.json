@@ -1,0 +1,530 @@
+{
+  "seed": 42,
+  "baseline_phase_bytes": 549136.125,
+  "validation_frames": 400,
+  "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+  "trials": [
+    {
+      "name": "lr10",
+      "settings": {
+        "lr": 1e-05,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548927.5625
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549039.125
+        },
+        {
+          "step": 600,
+          "phase_bytes": 548958.25
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548933.625
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548927.5625
+        }
+      ],
+      "checkpoint": "lr10.pt",
+      "sha256": "b656f8dcd0e7935f24443784d7f5442c1fcdf780e0c1a380fe34883dd95975ff",
+      "seconds": 27.762439299986
+    },
+    {
+      "name": "lr30",
+      "settings": {
+        "lr": 3e-05,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548795.5
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549223.875
+        },
+        {
+          "step": 600,
+          "phase_bytes": 548852.5
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548810.9375
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548795.5
+        }
+      ],
+      "checkpoint": "lr30.pt",
+      "sha256": "2760f3a7e17e09c1cb335c8c409eab44b9d544ea3ff96cc1f9cb970f451ec268",
+      "seconds": 28.799058300006436
+    },
+    {
+      "name": "lr100",
+      "settings": {
+        "lr": 0.0001,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548675.0
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549772.0
+        },
+        {
+          "step": 600,
+          "phase_bytes": 549042.75
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548768.4375
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548675.0
+        }
+      ],
+      "checkpoint": "lr100.pt",
+      "sha256": "51e723d80905824ef258de7a1a40f719d79804266cf7f4d7e0152b9736b83325",
+      "seconds": 28.17781979998108
+    },
+    {
+      "name": "lr300",
+      "settings": {
+        "lr": 0.0003,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548486.4375
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 550406.375
+        },
+        {
+          "step": 600,
+          "phase_bytes": 550006.0
+        },
+        {
+          "step": 900,
+          "phase_bytes": 549092.375
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548486.4375
+        }
+      ],
+      "checkpoint": "lr300.pt",
+      "sha256": "c2ff860d8315df6707ac5137384bd9bb2b78ef9d72cf3ba9443251e7278bd0fa",
+      "seconds": 28.29587860000902
+    },
+    {
+      "name": "low-decay",
+      "settings": {
+        "lr": 0.0001,
+        "decay": 0.0,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548653.125
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549855.25
+        },
+        {
+          "step": 600,
+          "phase_bytes": 548996.125
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548750.0
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548653.125
+        }
+      ],
+      "checkpoint": "low-decay.pt",
+      "sha256": "9a895fe1a6cf2fb2f30fe8ae7a2fcb2b258886c857030fed399e9954aaacd139",
+      "seconds": 27.901726899988716
+    },
+    {
+      "name": "tight-clip",
+      "settings": {
+        "lr": 0.0001,
+        "decay": 0.01,
+        "clip": 0.1,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548621.9375
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549803.8125
+        },
+        {
+          "step": 600,
+          "phase_bytes": 549053.125
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548702.0
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548621.9375
+        }
+      ],
+      "checkpoint": "tight-clip.pt",
+      "sha256": "38523f1730859c06ed3bd05438427f213213d1e90372909a1829978528a2bcb5",
+      "seconds": 27.56249409998418
+    },
+    {
+      "name": "smooth025",
+      "settings": {
+        "lr": 0.0001,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.25,
+        "sampling": "balanced",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548658.6875
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549892.6875
+        },
+        {
+          "step": 600,
+          "phase_bytes": 548967.875
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548773.6875
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548658.6875
+        }
+      ],
+      "checkpoint": "smooth025.pt",
+      "sha256": "60d77a990549948dbba1e3d39eaec039d305b3e5f954de0df6c582248b5982ee",
+      "seconds": 28.09137009998085
+    },
+    {
+      "name": "fine",
+      "settings": {
+        "lr": 0.0001,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "fine",
+        "steps": 1200,
+        "initial_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4"
+      },
+      "best": {
+        "step": 1200,
+        "phase_bytes": 548426.8125
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 549136.125
+        },
+        {
+          "step": 300,
+          "phase_bytes": 549001.75
+        },
+        {
+          "step": 600,
+          "phase_bytes": 548563.0
+        },
+        {
+          "step": 900,
+          "phase_bytes": 548545.375
+        },
+        {
+          "step": 1200,
+          "phase_bytes": 548426.8125
+        }
+      ],
+      "checkpoint": "fine.pt",
+      "sha256": "fa65047b9a34861be9df754ec60fa6fb121ff60ee6ea5090ea817979cc5a96f9",
+      "seconds": 30.367003100021975
+    },
+    {
+      "name": "continue-1",
+      "settings": {
+        "lr": 5e-05,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "fine",
+        "steps": 7200,
+        "initial_sha256": "fa65047b9a34861be9df754ec60fa6fb121ff60ee6ea5090ea817979cc5a96f9"
+      },
+      "best": {
+        "step": 7200,
+        "phase_bytes": 547195.1875
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 548426.8125
+        },
+        {
+          "step": 1800,
+          "phase_bytes": 547817.8125
+        },
+        {
+          "step": 3600,
+          "phase_bytes": 547540.1875
+        },
+        {
+          "step": 5400,
+          "phase_bytes": 547272.0
+        },
+        {
+          "step": 7200,
+          "phase_bytes": 547195.1875
+        }
+      ],
+      "checkpoint": "continue-1.pt",
+      "sha256": "30ecf05e5b88bafce85985c148eaf89bedc57dcb88884d94c04d74d9ec60b97c",
+      "seconds": 154.3504566999909
+    },
+    {
+      "name": "continue-2",
+      "settings": {
+        "lr": 0.0001,
+        "decay": 0.01,
+        "clip": 0.3,
+        "smooth": 0.5,
+        "sampling": "balanced",
+        "steps": 7200,
+        "initial_sha256": "c2ff860d8315df6707ac5137384bd9bb2b78ef9d72cf3ba9443251e7278bd0fa"
+      },
+      "best": {
+        "step": 7200,
+        "phase_bytes": 547042.6875
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "phase_bytes": 548486.4375
+        },
+        {
+          "step": 1800,
+          "phase_bytes": 547964.1875
+        },
+        {
+          "step": 3600,
+          "phase_bytes": 547751.8125
+        },
+        {
+          "step": 5400,
+          "phase_bytes": 547126.4375
+        },
+        {
+          "step": 7200,
+          "phase_bytes": 547042.6875
+        }
+      ],
+      "checkpoint": "continue-2.pt",
+      "sha256": "1c264cb1c645d23b612726e87cf748fe54e1c01fd506608c14ea220ad3cfdb94",
+      "seconds": 185.10687109999708
+    }
+  ],
+  "split": {
+    "train": [
+      4519,
+      14004,
+      31532,
+      51473,
+      60925,
+      69265,
+      86578,
+      99096,
+      104899,
+      156141,
+      176703,
+      177796,
+      192841,
+      200058,
+      214032,
+      223836,
+      244559,
+      249592,
+      255860,
+      267322,
+      271028,
+      271234,
+      287774,
+      291918,
+      301002,
+      301927,
+      311534,
+      412494,
+      420210,
+      453910,
+      483155,
+      491550,
+      496219,
+      524259,
+      538739,
+      629033,
+      652893,
+      679456,
+      695368,
+      697188,
+      714482,
+      724728,
+      732240,
+      744717,
+      758451,
+      768258,
+      775099,
+      821896,
+      827843,
+      855385,
+      864372,
+      892379,
+      893391,
+      922826,
+      927711,
+      945813,
+      952270,
+      955450,
+      963940,
+      964741
+    ],
+    "validation": [
+      192500,
+      308293,
+      334309,
+      436960,
+      543149,
+      607235,
+      809737,
+      818904,
+      997388,
+      998530
+    ],
+    "test": [
+      273,
+      41615,
+      62974,
+      78322,
+      87269,
+      99700,
+      105756,
+      135829,
+      142010,
+      165362,
+      300760,
+      355280,
+      378216,
+      448143,
+      459453,
+      463457,
+      474960,
+      490864,
+      539274,
+      592344,
+      599436,
+      790224,
+      809576,
+      827216,
+      864608,
+      903585,
+      938957,
+      940715,
+      957886,
+      971022
+    ]
+  },
+  "finalists": [
+    "continue-2",
+    "continue-1"
+  ]
+}

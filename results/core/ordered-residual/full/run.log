@@ -1,0 +1,639 @@
+encoded brats BraTS2021_00016 t1 delta 0
+encoded msd-task01 BRATS_557 t1 delta 0
+encoded brats BraTS2021_00016 t1ce delta -4441
+encoded msd-task01 BRATS_557 t1ce delta -15953
+encoded brats BraTS2021_00016 t2 delta 0
+encoded msd-task01 BRATS_557 t2 delta -2545
+encoded brats BraTS2021_00016 flair delta 0
+encoded msd-task01 BRATS_557 flair delta -3817
+verified brats BraTS2021_00016 delta -4441
+encoded ixi IXI064-Guys-0743 T2 delta 0
+encoded msd-task01 BRATS_549 t1 delta 0
+encoded msd-task01 BRATS_549 t1ce delta 0
+verified msd-task01 BRATS_557 delta -22315
+encoded msd-task01 BRATS_549 t2 delta 0
+encoded ixi IXI064-Guys-0743 PD delta -117037
+encoded msd-task01 BRATS_549 flair delta -593
+encoded brats BraTS2021_00028 t1 delta 0
+encoded brats BraTS2021_00028 t1ce delta 0
+verified ixi IXI064-Guys-0743 delta -117037
+encoded brats BraTS2021_00028 t2 delta -89
+encoded brats BraTS2021_00028 flair delta 0
+encoded ixi IXI081-Guys-0855 T2 delta 0
+verified msd-task01 BRATS_549 delta -593
+encoded msd-task01 BRATS_683 t1 delta 0
+encoded msd-task01 BRATS_683 t1ce delta -3278
+verified brats BraTS2021_00028 delta -89
+encoded ixi IXI081-Guys-0855 PD delta -104898
+encoded msd-task01 BRATS_683 t2 delta -2107
+encoded brats BraTS2021_00046 t1 delta 0
+encoded msd-task01 BRATS_683 flair delta -997
+encoded brats BraTS2021_00046 t1ce delta 0
+verified ixi IXI081-Guys-0855 delta -104898
+encoded brats BraTS2021_00046 t2 delta -610
+encoded brats BraTS2021_00046 flair delta -140
+verified msd-task01 BRATS_683 delta -6382
+encoded ixi IXI410-Guys-0958 T2 delta 0
+encoded msd-task01 BRATS_534 t1 delta 0
+encoded msd-task01 BRATS_534 t1ce delta -4957
+verified brats BraTS2021_00046 delta -750
+encoded msd-task01 BRATS_534 t2 delta -1038
+encoded ixi IXI410-Guys-0958 PD delta -96950
+encoded msd-task01 BRATS_534 flair delta -738
+encoded brats BraTS2021_00054 t1 delta 0
+encoded brats BraTS2021_00054 t1ce delta 0
+verified ixi IXI410-Guys-0958 delta -96950
+encoded brats BraTS2021_00054 t2 delta -29
+encoded brats BraTS2021_00054 flair delta 0
+verified msd-task01 BRATS_534 delta -6733
+encoded ixi IXI450-Guys-1093 T2 delta 0
+encoded msd-task01 BRATS_545 t1 delta 0
+encoded msd-task01 BRATS_545 t1ce delta -2419
+verified brats BraTS2021_00054 delta -29
+encoded msd-task01 BRATS_545 t2 delta 0
+encoded ixi IXI450-Guys-1093 PD delta -142473
+encoded msd-task01 BRATS_545 flair delta -762
+encoded brats BraTS2021_00063 t1 delta 0
+encoded brats BraTS2021_00063 t1ce delta -88
+verified ixi IXI450-Guys-1093 delta -142473
+encoded brats BraTS2021_00063 t2 delta -89
+encoded brats BraTS2021_00063 flair delta 0
+verified msd-task01 BRATS_545 delta -3181
+encoded ixi IXI244-Guys-0841 T2 delta 0
+encoded msd-task01 BRATS_538 t1 delta 0
+encoded msd-task01 BRATS_538 t1ce delta -2506
+verified brats BraTS2021_00063 delta -177
+encoded ixi IXI244-Guys-0841 PD delta -75967
+encoded msd-task01 BRATS_538 t2 delta 0
+encoded brats BraTS2021_00066 t1 delta 0
+encoded msd-task01 BRATS_538 flair delta -1170
+encoded brats BraTS2021_00066 t1ce delta -139
+verified ixi IXI244-Guys-0841 delta -75967
+encoded brats BraTS2021_00066 t2 delta -820
+encoded brats BraTS2021_00066 flair delta 0
+verified msd-task01 BRATS_538 delta -3676
+encoded ixi IXI156-Guys-0837 T2 delta 0
+encoded msd-task01 BRATS_526 t1 delta 0
+encoded msd-task01 BRATS_526 t1ce delta -3050
+verified brats BraTS2021_00066 delta -959
+encoded msd-task01 BRATS_526 t2 delta -3454
+encoded ixi IXI156-Guys-0837 PD delta -117600
+encoded msd-task01 BRATS_526 flair delta -1100
+encoded brats BraTS2021_00094 t1 delta 0
+encoded brats BraTS2021_00094 t1ce delta 0
+verified ixi IXI156-Guys-0837 delta -117600
+encoded brats BraTS2021_00094 t2 delta -685
+encoded brats BraTS2021_00094 flair delta -600
+encoded ixi IXI040-Guys-0724 T2 delta 0
+verified msd-task01 BRATS_526 delta -7604
+encoded msd-task01 BRATS_691 t1 delta 0
+encoded msd-task01 BRATS_691 t1ce delta 0
+verified brats BraTS2021_00094 delta -1285
+encoded ixi IXI040-Guys-0724 PD delta -100042
+encoded msd-task01 BRATS_691 t2 delta 0
+encoded brats BraTS2021_00103 t1 delta 0
+encoded msd-task01 BRATS_691 flair delta -1318
+encoded brats BraTS2021_00103 t1ce delta 0
+verified ixi IXI040-Guys-0724 delta -100042
+encoded brats BraTS2021_00103 t2 delta -430
+verified msd-task01 BRATS_691 delta -1318
+encoded ixi IXI360-Guys-0912 T2 delta 0
+encoded brats BraTS2021_00103 flair delta -162
+encoded msd-task01 BRATS_573 t1 delta 0
+encoded msd-task01 BRATS_573 t1ce delta -8894
+verified brats BraTS2021_00103 delta -592
+encoded ixi IXI360-Guys-0912 PD delta -101147
+encoded msd-task01 BRATS_573 t2 delta -1431
+encoded brats BraTS2021_00111 t1 delta 0
+encoded msd-task01 BRATS_573 flair delta -165
+encoded brats BraTS2021_00111 t1ce delta -410
+verified ixi IXI360-Guys-0912 delta -101147
+encoded brats BraTS2021_00111 t2 delta 0
+encoded brats BraTS2021_00111 flair delta -427
+verified msd-task01 BRATS_573 delta -10490
+encoded ixi IXI651-Guys-1118 T2 delta 0
+encoded msd-task01 BRATS_510 t1 delta 0
+encoded msd-task01 BRATS_510 t1ce delta -18387
+verified brats BraTS2021_00111 delta -837
+encoded msd-task01 BRATS_510 t2 delta -4273
+encoded ixi IXI651-Guys-1118 PD delta -114848
+encoded msd-task01 BRATS_510 flair delta -3156
+encoded brats BraTS2021_00115 t1 delta 0
+encoded brats BraTS2021_00115 t1ce delta -4847
+verified ixi IXI651-Guys-1118 delta -114848
+encoded brats BraTS2021_00115 t2 delta 0
+encoded brats BraTS2021_00115 flair delta 0
+verified msd-task01 BRATS_510 delta -25816
+encoded ixi IXI550-Guys-1069 T2 delta 0
+encoded msd-task01 BRATS_561 t1 delta 0
+encoded msd-task01 BRATS_561 t1ce delta -2395
+verified brats BraTS2021_00115 delta -4847
+encoded msd-task01 BRATS_561 t2 delta 0
+encoded ixi IXI550-Guys-1069 PD delta -115337
+encoded msd-task01 BRATS_561 flair delta -1035
+encoded brats BraTS2021_00117 t1 delta 0
+encoded brats BraTS2021_00117 t1ce delta -6898
+verified ixi IXI550-Guys-1069 delta -115337
+encoded brats BraTS2021_00117 t2 delta -500
+encoded brats BraTS2021_00117 flair delta -246
+verified msd-task01 BRATS_561 delta -3430
+encoded ixi IXI480-Guys-1033 T2 delta 0
+encoded msd-task01 BRATS_502 t1 delta 0
+encoded msd-task01 BRATS_502 t1ce delta -4922
+verified brats BraTS2021_00117 delta -7644
+encoded msd-task01 BRATS_502 t2 delta 0
+encoded ixi IXI480-Guys-1033 PD delta -94715
+encoded brats BraTS2021_00118 t1 delta 0
+encoded msd-task01 BRATS_502 flair delta -2410
+encoded brats BraTS2021_00118 t1ce delta -2957
+verified ixi IXI480-Guys-1033 delta -94715
+encoded brats BraTS2021_00118 t2 delta -75
+encoded brats BraTS2021_00118 flair delta -106
+verified msd-task01 BRATS_502 delta -7332
+encoded ixi IXI394-Guys-0940 T2 delta 0
+encoded msd-task01 BRATS_662 t1 delta 0
+encoded msd-task01 BRATS_662 t1ce delta -7134
+verified brats BraTS2021_00118 delta -3138
+encoded ixi IXI394-Guys-0940 PD delta -135057
+encoded msd-task01 BRATS_662 t2 delta -3265
+encoded brats BraTS2021_00139 t1 delta 0
+encoded msd-task01 BRATS_662 flair delta -1931
+encoded brats BraTS2021_00139 t1ce delta -1564
+encoded brats BraTS2021_00139 t2 delta -157
+verified ixi IXI394-Guys-0940 delta -135057
+encoded brats BraTS2021_00139 flair delta 0
+verified msd-task01 BRATS_662 delta -12330
+encoded ixi IXI196-Guys-0805 T2 delta 0
+encoded msd-task01 BRATS_601 t1 delta 0
+encoded msd-task01 BRATS_601 t1ce delta -7489
+verified brats BraTS2021_00139 delta -1721
+encoded ixi IXI196-Guys-0805 PD delta -92044
+encoded msd-task01 BRATS_601 t2 delta -1330
+encoded brats BraTS2021_00152 t1 delta 0
+encoded msd-task01 BRATS_601 flair delta 0
+encoded brats BraTS2021_00152 t1ce delta -3845
+verified ixi IXI196-Guys-0805 delta -92044
+encoded brats BraTS2021_00152 t2 delta -2165
+encoded brats BraTS2021_00152 flair delta -239
+verified msd-task01 BRATS_601 delta -8819
+encoded ixi IXI185-Guys-0795 T2 delta 0
+encoded msd-task01 BRATS_701 t1 delta 0
+encoded msd-task01 BRATS_701 t1ce delta -2408
+verified brats BraTS2021_00152 delta -6249
+encoded msd-task01 BRATS_701 t2 delta -381
+encoded ixi IXI185-Guys-0795 PD delta -127395
+encoded msd-task01 BRATS_701 flair delta -712
+encoded brats BraTS2021_00158 t1 delta 0
+encoded brats BraTS2021_00158 t1ce delta -584
+verified ixi IXI185-Guys-0795 delta -127395
+encoded brats BraTS2021_00158 t2 delta 0
+encoded brats BraTS2021_00158 flair delta 0
+verified msd-task01 BRATS_701 delta -3501
+encoded ixi IXI151-Guys-0793 T2 delta 0
+encoded msd-task01 BRATS_670 t1 delta 0
+encoded msd-task01 BRATS_670 t1ce delta -7031
+verified brats BraTS2021_00158 delta -584
+encoded msd-task01 BRATS_670 t2 delta -1639
+encoded ixi IXI151-Guys-0793 PD delta -126166
+encoded msd-task01 BRATS_670 flair delta -1140
+encoded brats BraTS2021_00170 t1 delta 0
+encoded brats BraTS2021_00170 t1ce delta -2163
+verified ixi IXI151-Guys-0793 delta -126166
+encoded brats BraTS2021_00170 t2 delta -48
+encoded brats BraTS2021_00170 flair delta -332
+verified msd-task01 BRATS_670 delta -9810
+encoded ixi IXI050-Guys-0711 T2 delta 0
+encoded msd-task01 BRATS_713 t1 delta 0
+encoded msd-task01 BRATS_713 t1ce delta -175
+verified brats BraTS2021_00170 delta -2543
+encoded ixi IXI050-Guys-0711 PD delta -154411
+encoded msd-task01 BRATS_713 t2 delta -874
+encoded brats BraTS2021_00177 t1 delta 0
+encoded msd-task01 BRATS_713 flair delta -2020
+encoded brats BraTS2021_00177 t1ce delta -2856
+verified ixi IXI050-Guys-0711 delta -154411
+encoded brats BraTS2021_00177 t2 delta 0
+encoded brats BraTS2021_00177 flair delta 0
+verified msd-task01 BRATS_713 delta -3069
+encoded ixi IXI139-Guys-0815 T2 delta 0
+encoded msd-task01 BRATS_613 t1 delta 0
+encoded msd-task01 BRATS_613 t1ce delta -6370
+verified brats BraTS2021_00177 delta -2856
+encoded ixi IXI139-Guys-0815 PD delta -101748
+encoded msd-task01 BRATS_613 t2 delta -399
+encoded brats BraTS2021_00183 t1 delta 0
+encoded msd-task01 BRATS_613 flair delta -1039
+encoded brats BraTS2021_00183 t1ce delta -812
+verified ixi IXI139-Guys-0815 delta -101748
+encoded brats BraTS2021_00183 t2 delta -205
+encoded brats BraTS2021_00183 flair delta 0
+verified msd-task01 BRATS_613 delta -7808
+encoded ixi IXI560-Guys-1070 T2 delta 0
+encoded msd-task01 BRATS_746 t1 delta 0
+encoded msd-task01 BRATS_746 t1ce delta -2946
+verified brats BraTS2021_00183 delta -1017
+encoded msd-task01 BRATS_746 t2 delta -547
+encoded ixi IXI560-Guys-1070 PD delta -138452
+encoded msd-task01 BRATS_746 flair delta -569
+encoded brats BraTS2021_00184 t1 delta 0
+encoded brats BraTS2021_00184 t1ce delta -4973
+verified ixi IXI560-Guys-1070 delta -138452
+encoded brats BraTS2021_00184 t2 delta -670
+encoded brats BraTS2021_00184 flair delta -506
+verified msd-task01 BRATS_746 delta -4062
+encoded ixi IXI025-Guys-0852 T2 delta 0
+encoded msd-task01 BRATS_646 t1 delta 0
+verified brats BraTS2021_00184 delta -6149
+encoded msd-task01 BRATS_646 t1ce delta -5005
+encoded ixi IXI025-Guys-0852 PD delta -101748
+encoded msd-task01 BRATS_646 t2 delta -1645
+encoded brats BraTS2021_00188 t1 delta 0
+encoded msd-task01 BRATS_646 flair delta -1190
+encoded brats BraTS2021_00188 t1ce delta -106
+verified ixi IXI025-Guys-0852 delta -101748
+encoded brats BraTS2021_00188 t2 delta 0
+encoded brats BraTS2021_00188 flair delta 0
+verified msd-task01 BRATS_646 delta -7840
+encoded ixi IXI264-Guys-0854 T2 delta 0
+encoded msd-task01 BRATS_658 t1 delta 0
+encoded msd-task01 BRATS_658 t1ce delta -4080
+verified brats BraTS2021_00188 delta -106
+encoded msd-task01 BRATS_658 t2 delta -519
+encoded ixi IXI264-Guys-0854 PD delta -68371
+encoded msd-task01 BRATS_658 flair delta -993
+encoded brats BraTS2021_00191 t1 delta 0
+encoded brats BraTS2021_00191 t1ce delta -3380
+verified ixi IXI264-Guys-0854 delta -68371
+encoded brats BraTS2021_00191 t2 delta 0
+encoded brats BraTS2021_00191 flair delta -41
+verified msd-task01 BRATS_658 delta -5592
+encoded ixi IXI207-Guys-0809 T2 delta 0
+encoded msd-task01 BRATS_725 t1 delta 0
+encoded msd-task01 BRATS_725 t1ce delta -8860
+verified brats BraTS2021_00191 delta -3421
+encoded msd-task01 BRATS_725 t2 delta -1647
+encoded ixi IXI207-Guys-0809 PD delta -101666
+encoded msd-task01 BRATS_725 flair delta 0
+encoded brats BraTS2021_00203 t1 delta 0
+encoded brats BraTS2021_00203 t1ce delta -4110
+verified ixi IXI207-Guys-0809 delta -101666
+encoded brats BraTS2021_00203 t2 delta -121
+encoded brats BraTS2021_00203 flair delta 0
+verified msd-task01 BRATS_725 delta -10507
+encoded ixi IXI186-Guys-0796 T2 delta 0
+encoded msd-task01 BRATS_592 t1 delta 0
+encoded msd-task01 BRATS_592 t1ce delta -4070
+verified brats BraTS2021_00203 delta -4231
+encoded ixi IXI186-Guys-0796 PD delta -106511
+encoded msd-task01 BRATS_592 t2 delta -2538
+encoded brats BraTS2021_00212 t1 delta 0
+encoded msd-task01 BRATS_592 flair delta -49
+encoded brats BraTS2021_00212 t1ce delta -3806
+verified ixi IXI186-Guys-0796 delta -106511
+encoded brats BraTS2021_00212 t2 delta -314
+encoded brats BraTS2021_00212 flair delta -178
+encoded ixi IXI044-Guys-0712 T2 delta 0
+verified msd-task01 BRATS_592 delta -6657
+encoded msd-task01 BRATS_625 t1 delta 0
+encoded msd-task01 BRATS_625 t1ce delta -5634
+verified brats BraTS2021_00212 delta -4298
+encoded ixi IXI044-Guys-0712 PD delta -128638
+encoded msd-task01 BRATS_625 t2 delta -2779
+encoded brats BraTS2021_00216 t1 delta 0
+encoded brats BraTS2021_00216 t1ce delta -5041
+encoded msd-task01 BRATS_625 flair delta -894
+verified ixi IXI044-Guys-0712 delta -128638
+encoded brats BraTS2021_00216 t2 delta 0
+encoded brats BraTS2021_00216 flair delta -424
+verified msd-task01 BRATS_625 delta -9307
+encoded ixi IXI350-Guys-0908 T2 delta 0
+encoded msd-task01 BRATS_492 t1 delta 0
+encoded msd-task01 BRATS_492 t1ce delta -3009
+verified brats BraTS2021_00216 delta -5465
+encoded msd-task01 BRATS_492 t2 delta -1522
+encoded ixi IXI350-Guys-0908 PD delta -128851
+encoded msd-task01 BRATS_492 flair delta -2321
+encoded brats BraTS2021_00243 t1 delta 0
+encoded brats BraTS2021_00243 t1ce delta -5859
+verified ixi IXI350-Guys-0908 delta -128851
+encoded brats BraTS2021_00243 t2 delta 0
+encoded brats BraTS2021_00243 flair delta -235
+verified msd-task01 BRATS_492 delta -6852
+encoded ixi IXI311-Guys-0885 T2 delta 0
+encoded msd-task01 BRATS_654 t1 delta 0
+encoded msd-task01 BRATS_654 t1ce delta -5235
+verified brats BraTS2021_00243 delta -6094
+encoded msd-task01 BRATS_654 t2 delta -139
+encoded ixi IXI311-Guys-0885 PD delta -116117
+encoded msd-task01 BRATS_654 flair delta -960
+encoded brats BraTS2021_00254 t1 delta 0
+encoded brats BraTS2021_00254 t1ce delta -2064
+verified ixi IXI311-Guys-0885 delta -116117
+encoded brats BraTS2021_00254 t2 delta -415
+encoded brats BraTS2021_00254 flair delta 0
+verified msd-task01 BRATS_654 delta -6334
+encoded ixi IXI403-Guys-0965 T2 delta 0
+encoded msd-task01 BRATS_629 t1 delta 0
+encoded msd-task01 BRATS_629 t1ce delta -4921
+verified brats BraTS2021_00254 delta -2479
+encoded msd-task01 BRATS_629 t2 delta -807
+encoded ixi IXI403-Guys-0965 PD delta -109438
+encoded msd-task01 BRATS_629 flair delta -907
+encoded brats BraTS2021_00261 t1 delta 0
+encoded brats BraTS2021_00261 t1ce delta -3713
+verified ixi IXI403-Guys-0965 delta -109438
+encoded brats BraTS2021_00261 t2 delta -512
+encoded brats BraTS2021_00261 flair delta -102
+verified msd-task01 BRATS_629 delta -6635
+encoded ixi IXI055-Guys-0730 T2 delta 0
+encoded msd-task01 BRATS_729 t1 delta 0
+encoded msd-task01 BRATS_729 t1ce delta -530
+verified brats BraTS2021_00261 delta -4327
+encoded msd-task01 BRATS_729 t2 delta 0
+encoded ixi IXI055-Guys-0730 PD delta -111034
+encoded msd-task01 BRATS_729 flair delta -990
+encoded brats BraTS2021_00300 t1 delta 0
+encoded brats BraTS2021_00300 t1ce delta -3292
+verified ixi IXI055-Guys-0730 delta -111034
+encoded brats BraTS2021_00300 t2 delta -531
+encoded brats BraTS2021_00300 flair delta -7
+verified msd-task01 BRATS_729 delta -1520
+encoded ixi IXI562-Guys-1131 T2 delta 0
+encoded msd-task01 BRATS_637 t1 delta 0
+encoded msd-task01 BRATS_637 t1ce delta -8042
+verified brats BraTS2021_00300 delta -3830
+encoded msd-task01 BRATS_637 t2 delta -1641
+encoded ixi IXI562-Guys-1131 PD delta -80258
+encoded msd-task01 BRATS_637 flair delta -1348
+encoded brats BraTS2021_00310 t1 delta 0
+encoded brats BraTS2021_00310 t1ce delta -3364
+verified ixi IXI562-Guys-1131 delta -80258
+encoded brats BraTS2021_00310 t2 delta -504
+encoded brats BraTS2021_00310 flair delta -426
+verified msd-task01 BRATS_637 delta -11031
+encoded ixi IXI045-Guys-0713 T2 delta 0
+encoded msd-task01 BRATS_580 t1 delta 0
+encoded msd-task01 BRATS_580 t1ce delta -12247
+verified brats BraTS2021_00310 delta -4294
+encoded msd-task01 BRATS_580 t2 delta -2519
+encoded ixi IXI045-Guys-0713 PD delta -95394
+encoded brats BraTS2021_00312 t1 delta 0
+encoded msd-task01 BRATS_580 flair delta -3361
+encoded brats BraTS2021_00312 t1ce delta -604
+verified ixi IXI045-Guys-0713 delta -95394
+encoded brats BraTS2021_00312 t2 delta -379
+encoded brats BraTS2021_00312 flair delta -105
+verified msd-task01 BRATS_580 delta -18127
+encoded ixi IXI100-Guys-0747 T2 delta 0
+encoded msd-task01 BRATS_737 t1 delta 0
+encoded msd-task01 BRATS_737 t1ce delta -2526
+verified brats BraTS2021_00312 delta -1088
+encoded msd-task01 BRATS_737 t2 delta -2044
+encoded ixi IXI100-Guys-0747 PD delta -111456
+encoded msd-task01 BRATS_737 flair delta -966
+encoded brats BraTS2021_00313 t1 delta 0
+encoded brats BraTS2021_00313 t1ce delta -924
+verified ixi IXI100-Guys-0747 delta -111456
+encoded brats BraTS2021_00313 t2 delta -44
+encoded brats BraTS2021_00313 flair delta 0
+verified msd-task01 BRATS_737 delta -5536
+encoded ixi IXI417-Guys-0939 T2 delta 0
+encoded msd-task01 BRATS_711 t1 delta 0
+encoded msd-task01 BRATS_711 t1ce delta -2164
+verified brats BraTS2021_00313 delta -968
+encoded msd-task01 BRATS_711 t2 delta -1183
+encoded ixi IXI417-Guys-0939 PD delta -101871
+encoded msd-task01 BRATS_711 flair delta -722
+encoded brats BraTS2021_00324 t1 delta 0
+encoded brats BraTS2021_00324 t1ce delta -984
+verified ixi IXI417-Guys-0939 delta -101871
+encoded brats BraTS2021_00324 t2 delta -65
+encoded brats BraTS2021_00324 flair delta 0
+encoded ixi IXI084-Guys-0741 T2 delta 0
+verified msd-task01 BRATS_711 delta -4069
+encoded msd-task01 BRATS_611 t1 delta 0
+encoded msd-task01 BRATS_611 t1ce delta -4818
+encoded ixi IXI084-Guys-0741 PD delta -109192
+verified brats BraTS2021_00324 delta -1049
+encoded msd-task01 BRATS_611 t2 delta -1520
+encoded brats BraTS2021_00327 t1 delta 0
+encoded msd-task01 BRATS_611 flair delta -1389
+encoded brats BraTS2021_00327 t1ce delta -2182
+verified ixi IXI084-Guys-0741 delta -109192
+encoded brats BraTS2021_00327 t2 delta -597
+encoded brats BraTS2021_00327 flair delta -174
+encoded ixi IXI037-Guys-0704 T2 delta 0
+verified msd-task01 BRATS_611 delta -7727
+encoded msd-task01 BRATS_672 t1 delta 0
+encoded msd-task01 BRATS_672 t1ce delta -3612
+verified brats BraTS2021_00327 delta -2953
+encoded ixi IXI037-Guys-0704 PD delta -133843
+encoded msd-task01 BRATS_672 t2 delta 0
+encoded brats BraTS2021_00339 t1 delta 0
+encoded msd-task01 BRATS_672 flair delta -862
+encoded brats BraTS2021_00339 t1ce delta -3287
+verified ixi IXI037-Guys-0704 delta -133843
+encoded brats BraTS2021_00339 t2 delta -610
+encoded brats BraTS2021_00339 flair delta -90
+verified msd-task01 BRATS_672 delta -4474
+encoded ixi IXI029-Guys-0829 T2 delta 0
+encoded msd-task01 BRATS_603 t1 delta 0
+encoded msd-task01 BRATS_603 t1ce delta -9517
+verified brats BraTS2021_00339 delta -3987
+encoded ixi IXI029-Guys-0829 PD delta -105142
+encoded msd-task01 BRATS_603 t2 delta -2414
+encoded brats BraTS2021_00407 t1 delta 0
+encoded msd-task01 BRATS_603 flair delta -1676
+encoded brats BraTS2021_00407 t1ce delta -2428
+verified ixi IXI029-Guys-0829 delta -105142
+encoded brats BraTS2021_00407 t2 delta -171
+encoded brats BraTS2021_00407 flair delta -18
+verified msd-task01 BRATS_603 delta -13607
+encoded ixi IXI592-Guys-1085 T2 delta 0
+encoded msd-task01 BRATS_703 t1 delta 0
+encoded msd-task01 BRATS_703 t1ce delta -5465
+verified brats BraTS2021_00407 delta -2617
+encoded msd-task01 BRATS_703 t2 delta -548
+encoded ixi IXI592-Guys-1085 PD delta -116997
+encoded msd-task01 BRATS_703 flair delta -1901
+encoded brats BraTS2021_00440 t1 delta 0
+encoded brats BraTS2021_00440 t1ce delta -4097
+verified ixi IXI592-Guys-1085 delta -116997
+encoded brats BraTS2021_00440 t2 delta -748
+encoded brats BraTS2021_00440 flair delta -736
+verified msd-task01 BRATS_703 delta -7914
+encoded ixi IXI042-Guys-0725 T2 delta 0
+encoded msd-task01 BRATS_660 t1 delta 0
+encoded msd-task01 BRATS_660 t1ce delta -6514
+verified brats BraTS2021_00440 delta -5581
+encoded ixi IXI042-Guys-0725 PD delta -117881
+encoded msd-task01 BRATS_660 t2 delta -2458
+encoded brats BraTS2021_00495 t1 delta 0
+encoded msd-task01 BRATS_660 flair delta -1106
+encoded brats BraTS2021_00495 t1ce delta -3891
+verified ixi IXI042-Guys-0725 delta -117881
+encoded brats BraTS2021_00495 t2 delta 0
+encoded brats BraTS2021_00495 flair delta 0
+encoded ixi IXI348-Guys-0910 T2 delta 0
+verified msd-task01 BRATS_660 delta -10078
+encoded msd-task01 BRATS_648 t1 delta 0
+encoded msd-task01 BRATS_648 t1ce delta -4725
+verified brats BraTS2021_00495 delta -3891
+encoded ixi IXI348-Guys-0910 PD delta -75154
+encoded msd-task01 BRATS_648 t2 delta -1097
+encoded brats BraTS2021_00510 t1 delta 0
+encoded msd-task01 BRATS_648 flair delta -1320
+encoded brats BraTS2021_00510 t1ce delta -13865
+verified ixi IXI348-Guys-0910 delta -75154
+encoded brats BraTS2021_00510 t2 delta 0
+encoded brats BraTS2021_00510 flair delta -311
+verified msd-task01 BRATS_648 delta -7142
+encoded ixi IXI549-Guys-1046 T2 delta 0
+encoded msd-task01 BRATS_748 t1 delta 0
+encoded msd-task01 BRATS_748 t1ce delta -596
+verified brats BraTS2021_00510 delta -14176
+encoded msd-task01 BRATS_748 t2 delta 0
+encoded ixi IXI549-Guys-1046 PD delta -77121
+encoded msd-task01 BRATS_748 flair delta -1057
+encoded brats BraTS2021_00518 t1 delta 0
+encoded brats BraTS2021_00518 t1ce delta -2858
+verified ixi IXI549-Guys-1046 delta -77121
+encoded brats BraTS2021_00518 t2 delta 0
+encoded brats BraTS2021_00518 flair delta 0
+encoded ixi IXI533-Guys-1066 T2 delta 0
+verified msd-task01 BRATS_748 delta -1653
+encoded msd-task01 BRATS_635 t1 delta 0
+verified brats BraTS2021_00518 delta -2858
+encoded msd-task01 BRATS_635 t1ce delta -6786
+encoded ixi IXI533-Guys-1066 PD delta -41990
+encoded msd-task01 BRATS_635 t2 delta -829
+encoded brats BraTS2021_00526 t1 delta 0
+encoded msd-task01 BRATS_635 flair delta -2188
+verified ixi IXI533-Guys-1066 delta -41990
+encoded brats BraTS2021_00526 t1ce delta -1325
+encoded brats BraTS2021_00526 t2 delta 0
+verified msd-task01 BRATS_635 delta -9803
+encoded ixi IXI058-Guys-0726 T2 delta 0
+encoded brats BraTS2021_00526 flair delta 0
+encoded msd-task01 BRATS_582 t1 delta 0
+encoded msd-task01 BRATS_582 t1ce delta -8915
+verified brats BraTS2021_00526 delta -1325
+encoded ixi IXI058-Guys-0726 PD delta -132135
+encoded msd-task01 BRATS_582 t2 delta -693
+encoded brats BraTS2021_00528 t1 delta 0
+encoded msd-task01 BRATS_582 flair delta -3351
+verified ixi IXI058-Guys-0726 delta -132135
+encoded brats BraTS2021_00528 t1ce delta 0
+encoded brats BraTS2021_00528 t2 delta -168
+encoded ixi IXI085-Guys-0759 T2 delta 0
+verified msd-task01 BRATS_582 delta -12959
+encoded brats BraTS2021_00528 flair delta -825
+encoded msd-task01 BRATS_735 t1 delta 0
+encoded ixi IXI085-Guys-0759 PD delta -113094
+encoded msd-task01 BRATS_735 t1ce delta -2128
+verified brats BraTS2021_00528 delta -993
+encoded msd-task01 BRATS_735 t2 delta 0
+encoded brats BraTS2021_00529 t1 delta 0
+encoded msd-task01 BRATS_735 flair delta -1267
+encoded brats BraTS2021_00529 t1ce delta 0
+verified ixi IXI085-Guys-0759 delta -113094
+encoded brats BraTS2021_00529 t2 delta 0
+encoded brats BraTS2021_00529 flair delta 0
+encoded ixi IXI512-Guys-1054 T2 delta 0
+verified msd-task01 BRATS_735 delta -3395
+encoded msd-task01 BRATS_656 t1 delta 0
+encoded msd-task01 BRATS_656 t1ce delta -5976
+verified brats BraTS2021_00529 delta 0
+encoded ixi IXI512-Guys-1054 PD delta -139049
+encoded msd-task01 BRATS_656 t2 delta -2440
+encoded brats BraTS2021_00545 t1 delta 0
+encoded msd-task01 BRATS_656 flair delta -1114
+encoded brats BraTS2021_00545 t1ce delta -4702
+verified ixi IXI512-Guys-1054 delta -139049
+encoded brats BraTS2021_00545 t2 delta 0
+encoded brats BraTS2021_00545 flair delta 0
+verified msd-task01 BRATS_656 delta -9530
+encoded ixi IXI060-Guys-0709 T2 delta 0
+encoded msd-task01 BRATS_727 t1 delta 0
+encoded msd-task01 BRATS_727 t1ce delta -2357
+verified brats BraTS2021_00545 delta -4702
+encoded msd-task01 BRATS_727 t2 delta 0
+encoded ixi IXI060-Guys-0709 PD delta -104713
+encoded msd-task01 BRATS_727 flair delta -1007
+encoded brats BraTS2021_00556 t1 delta 0
+encoded brats BraTS2021_00556 t1ce delta -13029
+verified ixi IXI060-Guys-0709 delta -104713
+encoded brats BraTS2021_00556 t2 delta 0
+verified msd-task01 BRATS_727 delta -3364
+encoded brats BraTS2021_00556 flair delta 0
+encoded ixi IXI229-Guys-0980 T2 delta 0
+encoded msd-task01 BRATS_590 t1 delta 0
+encoded msd-task01 BRATS_590 t1ce delta -7338
+verified brats BraTS2021_00556 delta -13029
+encoded msd-task01 BRATS_590 t2 delta -2599
+encoded ixi IXI229-Guys-0980 PD delta -127995
+encoded msd-task01 BRATS_590 flair delta -1617
+encoded brats BraTS2021_00567 t1 delta 0
+encoded brats BraTS2021_00567 t1ce delta -1041
+verified ixi IXI229-Guys-0980 delta -127995
+encoded brats BraTS2021_00567 t2 delta 0
+encoded brats BraTS2021_00567 flair delta 0
+verified msd-task01 BRATS_590 delta -11554
+encoded ixi IXI298-Guys-0861 T2 delta 0
+encoded msd-task01 BRATS_627 t1 delta 0
+encoded msd-task01 BRATS_627 t1ce delta -5454
+verified brats BraTS2021_00567 delta -1041
+encoded msd-task01 BRATS_627 t2 delta -862
+encoded ixi IXI298-Guys-0861 PD delta -98325
+encoded brats BraTS2021_00594 t1 delta 0
+encoded msd-task01 BRATS_627 flair delta -11
+encoded brats BraTS2021_00594 t1ce delta 0
+verified ixi IXI298-Guys-0861 delta -98325
+encoded brats BraTS2021_00594 t2 delta 0
+encoded brats BraTS2021_00594 flair delta 0
+verified msd-task01 BRATS_627 delta -6327
+encoded ixi IXI496-Guys-1045 T2 delta 0
+encoded msd-task01 BRATS_490 t1 delta 0
+encoded msd-task01 BRATS_490 t1ce delta -4559
+verified brats BraTS2021_00594 delta 0
+encoded msd-task01 BRATS_490 t2 delta -5384
+encoded ixi IXI496-Guys-1045 PD delta -113958
+encoded msd-task01 BRATS_490 flair delta -3246
+encoded brats BraTS2021_00596 t1 delta 0
+encoded brats BraTS2021_00596 t1ce delta -258
+verified ixi IXI496-Guys-1045 delta -113958
+encoded brats BraTS2021_00596 t2 delta -617
+encoded brats BraTS2021_00596 flair delta 0
+verified msd-task01 BRATS_490 delta -13189
+encoded ixi IXI031-Guys-0797 T2 delta 0
+encoded msd-task01 BRATS_744 t1 delta 0
+encoded msd-task01 BRATS_744 t1ce delta -3127
+verified brats BraTS2021_00596 delta -875
+encoded ixi IXI031-Guys-0797 PD delta -85208
+encoded msd-task01 BRATS_744 t2 delta -1342
+encoded brats BraTS2021_00608 t1 delta 0
+encoded msd-task01 BRATS_744 flair delta 0
+encoded brats BraTS2021_00608 t1ce delta 0
+verified ixi IXI031-Guys-0797 delta -85208
+encoded brats BraTS2021_00608 t2 delta -1218
+verified msd-task01 BRATS_744 delta -4469
+encoded brats BraTS2021_00608 flair delta 0
+encoded ixi IXI413-Guys-0955 T2 delta 0
+encoded msd-task01 BRATS_644 t1 delta 0
+encoded msd-task01 BRATS_644 t1ce delta -10128
+verified brats BraTS2021_00608 delta -1218
+encoded msd-task01 BRATS_644 t2 delta -2780
+encoded ixi IXI413-Guys-0955 PD delta -78382
+encoded msd-task01 BRATS_644 flair delta -1625
+encoded brats BraTS2021_00628 t1 delta 0
+encoded brats BraTS2021_00628 t1ce delta -3239
+verified ixi IXI413-Guys-0955 delta -78382
+encoded brats BraTS2021_00628 t2 delta 0
+encoded brats BraTS2021_00628 flair delta 0
+verified msd-task01 BRATS_644 delta -14533
+encoded ixi IXI046-Guys-0824 T2 delta 0
+encoded msd-task01 BRATS_739 t1 delta 0
+encoded msd-task01 BRATS_739 t1ce delta 0
+verified brats BraTS2021_00628 delta -3239
+encoded ixi IXI046-Guys-0824 PD delta -77775
+encoded msd-task01 BRATS_739 t2 delta 0

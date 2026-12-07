@@ -1,0 +1,1745 @@
+{
+  "selected": {
+    "lowest_rate": {
+      "name": "expanded-rans",
+      "interval": 0,
+      "bytes": 16862023,
+      "bpv": 2.0936833230689764,
+      "bpv_including_checkpoint": 2.1958454187857597
+    },
+    "independent": {
+      "name": "expanded-rans",
+      "interval": 1,
+      "bytes": 16903587,
+      "bpv": 2.0988441423633186,
+      "bpv_including_checkpoint": 2.201006238080102
+    }
+  },
+  "results": {
+    "expanded-rans": {
+      "profile": {
+        "checkpoint": "trabit-m2-rate.pt",
+        "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.67,
+                0.8,
+                4,
+                7
+              ],
+              [
+                0.65,
+                0.525,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.65,
+                0.8250000000000001,
+                0,
+                8
+              ],
+              [
+                0.63,
+                0.6749999999999999,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.35,
+                0,
+                9
+              ],
+              [
+                0.7799999999999999,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.7,
+                0,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ]
+      },
+      "rates": [
+        {
+          "interval": 0,
+          "bytes": 50098628,
+          "bpv": 2.073508853835558,
+          "bpv_including_checkpoint": 2.1075628857411526,
+          "full_exact_cases": 30,
+          "full_decode_ms_per_slice_parallel": 458.14063214014766
+        },
+        {
+          "interval": 1,
+          "bytes": 50223577,
+          "bpv": 2.078680309983577,
+          "bpv_including_checkpoint": 2.1127343418891713,
+          "full_exact_cases": 30,
+          "full_decode_ms_per_slice_parallel": 428.01141488633937
+        }
+      ],
+      "partial": [
+        {
+          "interval": 0,
+          "threads": 2,
+          "queries": 6,
+          "p50_ms": 15772.518199999467,
+          "p95_ms": 20625.34610000148,
+          "mean_payload_bytes": 994448.1666666666,
+          "p95_payload_bytes": 1610766.75,
+          "mean_open_header_bytes": 2863.0,
+          "mean_decoded_slices": 86.33333333333333,
+          "max_decoded_slices": 141,
+          "cases": [
+            {
+              "scan_id": 273,
+              "layer": 45,
+              "ms": 5851.953399978811,
+              "header_bytes": 2863,
+              "bytes_read": 196707,
+              "decoded_slices": 39
+            },
+            {
+              "scan_id": 99700,
+              "layer": 122,
+              "ms": 17794.069099996705,
+              "header_bytes": 2863,
+              "bytes_read": 1483473,
+              "decoded_slices": 116
+            },
+            {
+              "scan_id": 300760,
+              "layer": 100,
+              "ms": 14495.143500011181,
+              "header_bytes": 2863,
+              "bytes_read": 1179861,
+              "decoded_slices": 94
+            },
+            {
+              "scan_id": 463457,
+              "layer": 19,
+              "ms": 1819.4565000012517,
+              "header_bytes": 2863,
+              "bytes_read": 18600,
+              "decoded_slices": 13
+            },
+            {
+              "scan_id": 599436,
+              "layer": 147,
+              "ms": 21569.10510000307,
+              "header_bytes": 2863,
+              "bytes_read": 1653198,
+              "decoded_slices": 141
+            },
+            {
+              "scan_id": 903585,
+              "layer": 121,
+              "ms": 17049.892899987753,
+              "header_bytes": 2863,
+              "bytes_read": 1434850,
+              "decoded_slices": 115
+            }
+          ]
+        },
+        {
+          "interval": 1,
+          "threads": 2,
+          "queries": 90,
+          "p50_ms": 136.26049998856615,
+          "p95_ms": 144.54457499668933,
+          "mean_payload_bytes": 11924.255555555555,
+          "p95_payload_bytes": 18356.3,
+          "mean_open_header_bytes": 2863.0,
+          "mean_decoded_slices": 1.0,
+          "max_decoded_slices": 1,
+          "cases": [
+            {
+              "scan_id": 273,
+              "layer": 19,
+              "ms": 212.77260000351816,
+              "header_bytes": 2863,
+              "bytes_read": 3209,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 273,
+              "layer": 69,
+              "ms": 158.73359999386594,
+              "header_bytes": 2863,
+              "bytes_read": 17712,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 273,
+              "layer": 143,
+              "ms": 136.21969998348504,
+              "header_bytes": 2863,
+              "bytes_read": 4641,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 41615,
+              "layer": 13,
+              "ms": 142.11319998139516,
+              "header_bytes": 2863,
+              "bytes_read": 1145,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 41615,
+              "layer": 102,
+              "ms": 137.6356999971904,
+              "header_bytes": 2863,
+              "bytes_read": 16482,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 41615,
+              "layer": 128,
+              "ms": 131.93040000624023,
+              "header_bytes": 2863,
+              "bytes_read": 10478,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 62974,
+              "layer": 28,
+              "ms": 131.05329999234527,
+              "header_bytes": 2863,
+              "bytes_read": 5113,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 62974,
+              "layer": 89,
+              "ms": 140.31319998321123,
+              "header_bytes": 2863,
+              "bytes_read": 17836,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 62974,
+              "layer": 120,
+              "ms": 133.3040000172332,
+              "header_bytes": 2863,
+              "bytes_read": 12869,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 78322,
+              "layer": 40,
+              "ms": 137.38160001230426,
+              "header_bytes": 2863,
+              "bytes_read": 9939,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 78322,
+              "layer": 57,
+              "ms": 136.9622999918647,
+              "header_bytes": 2863,
+              "bytes_read": 16428,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 78322,
+              "layer": 119,
+              "ms": 138.8468999939505,
+              "header_bytes": 2863,
+              "bytes_read": 13737,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 87269,
+              "layer": 10,
+              "ms": 124.13000001106411,
+              "header_bytes": 2863,
+              "bytes_read": 708,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 87269,
+              "layer": 59,
+              "ms": 137.45080001535825,
+              "header_bytes": 2863,
+              "bytes_read": 16364,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 87269,
+              "layer": 110,
+              "ms": 136.30129999364726,
+              "header_bytes": 2863,
+              "bytes_read": 15093,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 99700,
+              "layer": 46,
+              "ms": 134.15410000015981,
+              "header_bytes": 2863,
+              "bytes_read": 11782,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 99700,
+              "layer": 82,
+              "ms": 138.60439998097718,
+              "header_bytes": 2863,
+              "bytes_read": 18712,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 99700,
+              "layer": 117,
+              "ms": 134.91069999872707,
+              "header_bytes": 2863,
+              "bytes_read": 13989,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 105756,
+              "layer": 49,
+              "ms": 135.23709998116829,
+              "header_bytes": 2863,
+              "bytes_read": 12848,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 105756,
+              "layer": 98,
+              "ms": 136.55999998445623,
+              "header_bytes": 2863,
+              "bytes_read": 16664,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 105756,
+              "layer": 107,
+              "ms": 136.1198999802582,
+              "header_bytes": 2863,
+              "bytes_read": 15194,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 135829,
+              "layer": 45,
+              "ms": 133.61640000948682,
+              "header_bytes": 2863,
+              "bytes_read": 11259,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 135829,
+              "layer": 92,
+              "ms": 145.35750000504777,
+              "header_bytes": 2863,
+              "bytes_read": 17814,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 135829,
+              "layer": 121,
+              "ms": 135.0119000126142,
+              "header_bytes": 2863,
+              "bytes_read": 12613,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 142010,
+              "layer": 31,
+              "ms": 134.31049999780953,
+              "header_bytes": 2863,
+              "bytes_read": 6272,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 142010,
+              "layer": 75,
+              "ms": 147.0129000081215,
+              "header_bytes": 2863,
+              "bytes_read": 17991,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 142010,
+              "layer": 134,
+              "ms": 135.92060000519268,
+              "header_bytes": 2863,
+              "bytes_read": 8256,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 165362,
+              "layer": 33,
+              "ms": 133.79689998691902,
+              "header_bytes": 2863,
+              "bytes_read": 7005,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 165362,
+              "layer": 87,
+              "ms": 141.4941999828443,
+              "header_bytes": 2863,
+              "bytes_read": 18241,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 165362,
+              "layer": 123,
+              "ms": 135.27880000765435,
+              "header_bytes": 2863,
+              "bytes_read": 12183,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 300760,
+              "layer": 38,
+              "ms": 137.92529999045655,
+              "header_bytes": 2863,
+              "bytes_read": 9255,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 300760,
+              "layer": 91,
+              "ms": 141.617999994196,
+              "header_bytes": 2863,
+              "bytes_read": 18562,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 300760,
+              "layer": 140,
+              "ms": 133.64799998817034,
+              "header_bytes": 2863,
+              "bytes_read": 6059,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 355280,
+              "layer": 32,
+              "ms": 131.987200002186,
+              "header_bytes": 2863,
+              "bytes_read": 6603,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 355280,
+              "layer": 62,
+              "ms": 136.31620001979172,
+              "header_bytes": 2863,
+              "bytes_read": 17726,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 355280,
+              "layer": 107,
+              "ms": 137.40589999360964,
+              "header_bytes": 2863,
+              "bytes_read": 15512,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 378216,
+              "layer": 40,
+              "ms": 131.55360001837835,
+              "header_bytes": 2863,
+              "bytes_read": 9463,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 378216,
+              "layer": 95,
+              "ms": 137.36710001830943,
+              "header_bytes": 2863,
+              "bytes_read": 17063,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 378216,
+              "layer": 134,
+              "ms": 133.85789998574182,
+              "header_bytes": 2863,
+              "bytes_read": 8216,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 448143,
+              "layer": 10,
+              "ms": 132.20079999882728,
+              "header_bytes": 2863,
+              "bytes_read": 717,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 448143,
+              "layer": 91,
+              "ms": 136.41720000305213,
+              "header_bytes": 2863,
+              "bytes_read": 18489,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 448143,
+              "layer": 106,
+              "ms": 136.01739998557605,
+              "header_bytes": 2863,
+              "bytes_read": 16527,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 459453,
+              "layer": 25,
+              "ms": 124.72439999692142,
+              "header_bytes": 2863,
+              "bytes_read": 4483,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 459453,
+              "layer": 65,
+              "ms": 136.919200012926,
+              "header_bytes": 2863,
+              "bytes_read": 18063,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 459453,
+              "layer": 110,
+              "ms": 137.11939999484457,
+              "header_bytes": 2863,
+              "bytes_read": 15338,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 463457,
+              "layer": 11,
+              "ms": 123.27710000681691,
+              "header_bytes": 2863,
+              "bytes_read": 795,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 463457,
+              "layer": 74,
+              "ms": 139.38790000975132,
+              "header_bytes": 2863,
+              "bytes_read": 18211,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 463457,
+              "layer": 128,
+              "ms": 133.11370002338663,
+              "header_bytes": 2863,
+              "bytes_read": 10355,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 474960,
+              "layer": 34,
+              "ms": 131.97880002553575,
+              "header_bytes": 2863,
+              "bytes_read": 7348,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 474960,
+              "layer": 85,
+              "ms": 137.58749997941777,
+              "header_bytes": 2863,
+              "bytes_read": 18368,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 474960,
+              "layer": 113,
+              "ms": 137.71879998967052,
+              "header_bytes": 2863,
+              "bytes_read": 14518,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 490864,
+              "layer": 37,
+              "ms": 129.77820000378415,
+              "header_bytes": 2863,
+              "bytes_read": 8643,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 490864,
+              "layer": 58,
+              "ms": 135.36680000834167,
+              "header_bytes": 2863,
+              "bytes_read": 16637,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 490864,
+              "layer": 125,
+              "ms": 134.4737999897916,
+              "header_bytes": 2863,
+              "bytes_read": 11504,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 539274,
+              "layer": 9,
+              "ms": 127.2152999881655,
+              "header_bytes": 2863,
+              "bytes_read": 599,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 539274,
+              "layer": 93,
+              "ms": 138.137599977199,
+              "header_bytes": 2863,
+              "bytes_read": 17400,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 539274,
+              "layer": 105,
+              "ms": 138.423900003545,
+              "header_bytes": 2863,
+              "bytes_read": 15625,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 592344,
+              "layer": 8,
+              "ms": 128.60970001202077,
+              "header_bytes": 2863,
+              "bytes_read": 410,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 592344,
+              "layer": 85,
+              "ms": 142.5325000018347,
+              "header_bytes": 2863,
+              "bytes_read": 18359,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 592344,
+              "layer": 132,
+              "ms": 135.82820000010543,
+              "header_bytes": 2863,
+              "bytes_read": 8970,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 599436,
+              "layer": 54,
+              "ms": 141.22830002452247,
+              "header_bytes": 2863,
+              "bytes_read": 15115,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 599436,
+              "layer": 58,
+              "ms": 136.2195999827236,
+              "header_bytes": 2863,
+              "bytes_read": 16503,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 599436,
+              "layer": 119,
+              "ms": 139.13669998873957,
+              "header_bytes": 2863,
+              "bytes_read": 13127,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 790224,
+              "layer": 28,
+              "ms": 134.57520000520162,
+              "header_bytes": 2863,
+              "bytes_read": 5534,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 790224,
+              "layer": 60,
+              "ms": 136.02490001358092,
+              "header_bytes": 2863,
+              "bytes_read": 18043,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 790224,
+              "layer": 111,
+              "ms": 138.79290001932532,
+              "header_bytes": 2863,
+              "bytes_read": 15753,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 809576,
+              "layer": 24,
+              "ms": 130.39419997949153,
+              "header_bytes": 2863,
+              "bytes_read": 4585,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 809576,
+              "layer": 61,
+              "ms": 142.14340000762604,
+              "header_bytes": 2863,
+              "bytes_read": 17637,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 809576,
+              "layer": 146,
+              "ms": 135.3001000243239,
+              "header_bytes": 2863,
+              "bytes_read": 3272,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 827216,
+              "layer": 7,
+              "ms": 138.19180001155473,
+              "header_bytes": 2863,
+              "bytes_read": 379,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 827216,
+              "layer": 60,
+              "ms": 139.91680002072826,
+              "header_bytes": 2863,
+              "bytes_read": 17828,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 827216,
+              "layer": 120,
+              "ms": 135.26849998743273,
+              "header_bytes": 2863,
+              "bytes_read": 13813,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 864608,
+              "layer": 16,
+              "ms": 130.38700001197867,
+              "header_bytes": 2863,
+              "bytes_read": 1989,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 864608,
+              "layer": 103,
+              "ms": 142.18899997649714,
+              "header_bytes": 2863,
+              "bytes_read": 16213,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 864608,
+              "layer": 112,
+              "ms": 143.55099998647347,
+              "header_bytes": 2863,
+              "bytes_read": 14993,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 903585,
+              "layer": 45,
+              "ms": 135.9150999924168,
+              "header_bytes": 2863,
+              "bytes_read": 11087,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 903585,
+              "layer": 72,
+              "ms": 142.21280001220293,
+              "header_bytes": 2863,
+              "bytes_read": 18151,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 903585,
+              "layer": 105,
+              "ms": 140.78250000602566,
+              "header_bytes": 2863,
+              "bytes_read": 15575,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 938957,
+              "layer": 7,
+              "ms": 124.92370000109076,
+              "header_bytes": 2863,
+              "bytes_read": 354,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 938957,
+              "layer": 99,
+              "ms": 139.42959997802973,
+              "header_bytes": 2863,
+              "bytes_read": 16564,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 938957,
+              "layer": 120,
+              "ms": 135.26280000223778,
+              "header_bytes": 2863,
+              "bytes_read": 12926,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 940715,
+              "layer": 41,
+              "ms": 137.7525000134483,
+              "header_bytes": 2863,
+              "bytes_read": 9520,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 940715,
+              "layer": 79,
+              "ms": 140.62530000228435,
+              "header_bytes": 2863,
+              "bytes_read": 18204,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 940715,
+              "layer": 111,
+              "ms": 142.50809999066405,
+              "header_bytes": 2863,
+              "bytes_read": 14624,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 957886,
+              "layer": 42,
+              "ms": 134.64039997779764,
+              "header_bytes": 2863,
+              "bytes_read": 10025,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 957886,
+              "layer": 71,
+              "ms": 138.55549998697825,
+              "header_bytes": 2863,
+              "bytes_read": 18130,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 957886,
+              "layer": 134,
+              "ms": 134.82969999313354,
+              "header_bytes": 2863,
+              "bytes_read": 8293,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 971022,
+              "layer": 33,
+              "ms": 135.49889999558218,
+              "header_bytes": 2863,
+              "bytes_read": 7049,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 971022,
+              "layer": 86,
+              "ms": 155.2001000090968,
+              "header_bytes": 2863,
+              "bytes_read": 18353,
+              "decoded_slices": 1
+            },
+            {
+              "scan_id": 971022,
+              "layer": 137,
+              "ms": 132.64739999431185,
+              "header_bytes": 2863,
+              "bytes_read": 7149,
+              "decoded_slices": 1
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "scan_id": 273,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1615223,
+              "volume_decode_seconds": 98.13303779999842,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1619640,
+              "volume_decode_seconds": 95.95556050000596,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 102.43409890000476
+        },
+        {
+          "scan_id": 41615,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1655881,
+              "volume_decode_seconds": 97.89078560000053,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1660071,
+              "volume_decode_seconds": 96.42352250000113,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 102.28547139998409
+        },
+        {
+          "scan_id": 62974,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1641577,
+              "volume_decode_seconds": 97.88816340002813,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1645489,
+              "volume_decode_seconds": 95.84870269999374,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 102.40658079998684
+        },
+        {
+          "scan_id": 78322,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1723997,
+              "volume_decode_seconds": 98.29482539999299,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1727229,
+              "volume_decode_seconds": 96.32723250001436,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 102.52851329999976
+        },
+        {
+          "scan_id": 87269,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1639614,
+              "volume_decode_seconds": 98.27073039999232,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1643539,
+              "volume_decode_seconds": 96.61819559999276,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 103.10902659999556
+        },
+        {
+          "scan_id": 99700,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1691730,
+              "volume_decode_seconds": 98.173280899995,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1695474,
+              "volume_decode_seconds": 95.6035308999999,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 103.21544480000739
+        },
+        {
+          "scan_id": 105756,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1641432,
+              "volume_decode_seconds": 98.09704390002298,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1646027,
+              "volume_decode_seconds": 95.81467990000965,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 102.94270640000468
+        },
+        {
+          "scan_id": 135829,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1663669,
+              "volume_decode_seconds": 95.7039788000111,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1668063,
+              "volume_decode_seconds": 92.396757599985,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 98.5252781000163
+        },
+        {
+          "scan_id": 142010,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1635469,
+              "volume_decode_seconds": 96.11770449997857,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1639833,
+              "volume_decode_seconds": 91.66876100000809,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 98.34805999998935
+        },
+        {
+          "scan_id": 165362,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1675720,
+              "volume_decode_seconds": 95.64660330000333,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1680404,
+              "volume_decode_seconds": 91.02019009998185,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 98.02483430001303
+        },
+        {
+          "scan_id": 300760,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1722611,
+              "volume_decode_seconds": 95.77818679998745,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1727712,
+              "volume_decode_seconds": 91.24076309998054,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 98.03835390001768
+        },
+        {
+          "scan_id": 355280,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1658967,
+              "volume_decode_seconds": 95.71729329999653,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1663559,
+              "volume_decode_seconds": 91.12485249998281,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 98.46801149999374
+        },
+        {
+          "scan_id": 378216,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1639950,
+              "volume_decode_seconds": 95.95515100000193,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1644222,
+              "volume_decode_seconds": 91.9014615000051,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 98.88463660000707
+        },
+        {
+          "scan_id": 448143,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1729223,
+              "volume_decode_seconds": 96.50346799998078,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1732821,
+              "volume_decode_seconds": 92.21717349998653,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 99.09235120000085
+        },
+        {
+          "scan_id": 459453,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1663142,
+              "volume_decode_seconds": 78.87837930000387,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1667538,
+              "volume_decode_seconds": 64.4490048000007,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 96.1683068999846
+        },
+        {
+          "scan_id": 463457,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1650259,
+              "volume_decode_seconds": 78.46456449999823,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1654323,
+              "volume_decode_seconds": 64.30795309998211,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 96.43460989999585
+        },
+        {
+          "scan_id": 474960,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1660355,
+              "volume_decode_seconds": 78.60122270000284,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1664449,
+              "volume_decode_seconds": 64.92978310000035,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 96.22433369999635
+        },
+        {
+          "scan_id": 490864,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1688172,
+              "volume_decode_seconds": 79.00148229999468,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1692350,
+              "volume_decode_seconds": 64.34569970000302,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 96.0706790999975
+        },
+        {
+          "scan_id": 539274,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1647341,
+              "volume_decode_seconds": 78.5095787999744,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1651578,
+              "volume_decode_seconds": 64.62331819999963,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 96.17005929999868
+        },
+        {
+          "scan_id": 592344,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1666297,
+              "volume_decode_seconds": 78.41927129999385,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1669908,
+              "volume_decode_seconds": 64.95534879999468,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 95.67218560000765
+        },
+        {
+          "scan_id": 599436,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1662660,
+              "volume_decode_seconds": 78.31993669999065,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1666370,
+              "volume_decode_seconds": 64.58984879998025,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 95.0500738999981
+        },
+        {
+          "scan_id": 790224,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1756533,
+              "volume_decode_seconds": 65.56167229998391,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1760678,
+              "volume_decode_seconds": 63.78427160001593,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 63.74418070001411
+        },
+        {
+          "scan_id": 809576,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1705155,
+              "volume_decode_seconds": 65.42360760000884,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1708817,
+              "volume_decode_seconds": 63.55689489998622,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 63.95110299999942
+        },
+        {
+          "scan_id": 827216,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1750056,
+              "volume_decode_seconds": 65.87310040000011,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1755919,
+              "volume_decode_seconds": 63.41886509998585,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 63.68690770000103
+        },
+        {
+          "scan_id": 864608,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1672661,
+              "volume_decode_seconds": 65.85310489998665,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1676762,
+              "volume_decode_seconds": 63.451808999991044,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 64.06512879999354
+        },
+        {
+          "scan_id": 903585,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1648032,
+              "volume_decode_seconds": 65.89105470001232,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1652362,
+              "volume_decode_seconds": 63.71432870000717,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 64.03805119998287
+        },
+        {
+          "scan_id": 938957,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1650429,
+              "volume_decode_seconds": 66.05790520002483,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1654405,
+              "volume_decode_seconds": 63.24040919999243,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 63.952578399999766
+        },
+        {
+          "scan_id": 940715,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1638735,
+              "volume_decode_seconds": 65.97806670001592,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1642846,
+              "volume_decode_seconds": 62.92053149998537,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 63.8087644999905
+        },
+        {
+          "scan_id": 957886,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1639667,
+              "volume_decode_seconds": 24.99450319999596,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1644002,
+              "volume_decode_seconds": 24.73927389999153,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 26.852144800010137
+        },
+        {
+          "scan_id": 971022,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1664071,
+              "volume_decode_seconds": 24.984834000002593,
+              "full_exact": true
+            },
+            "1": {
+              "bytes": 1667187,
+              "volume_decode_seconds": 24.711546300008195,
+              "full_exact": true
+            }
+          },
+          "input_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+          "config_sha256": "b45941ad73419b9e06f9992fc6852863574f5d96407c83b722d022faca867be3",
+          "shared_encoding_seconds": 26.72889640001813
+        }
+      ]
+    }
+  },
+  "full_volume_processes": 7,
+  "torch_threads_per_process": 2,
+  "decoded_slices_verified": true
+}

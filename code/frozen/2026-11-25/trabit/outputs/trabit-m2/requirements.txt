@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+numpy==1.26.4
+nibabel==5.4.2
+imagecodecs==2025.3.30
+zstandard==0.25.0
+scipy==1.15.3
+compressai==1.2.8

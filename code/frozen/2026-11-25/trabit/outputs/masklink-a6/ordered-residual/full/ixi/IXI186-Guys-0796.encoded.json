@@ -1,0 +1,59 @@
+{
+  "dataset": "ixi",
+  "case": "IXI186-Guys-0796",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\ixi\\IXI186-Guys-0796.stream",
+  "bytes": 6870099,
+  "off_bytes": 6976610,
+  "sha256": "b06c9be1abde6fd5f0f214f256706984646315721a39ccc0ff2e37c0d9bdee7d",
+  "source": [
+    {
+      "sha256": "cfd82ca506766f16b0f0dc260ff4c34a5a514d77afda00bb3c6487de7d7da1fe",
+      "shape": [
+        130,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 8519680,
+      "independent_bytes": 3535183,
+      "independent_sha256": "3186c1a73693d85da131a2cbc38d1bad475ff43fb325aa77d72b74d23b81dc46",
+      "original_bytes": 3526249,
+      "jpegxl_bytes": 3620615
+    },
+    {
+      "sha256": "00e0cfc577af82622208db0a337342aab84ad4b6636c5474252712021250330b",
+      "shape": [
+        130,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 8519680,
+      "independent_bytes": 3592126,
+      "independent_sha256": "53281b93e158ef756a91cbc884d6d06b16c05b214b63da4ba948861bda512a89",
+      "original_bytes": 3561114,
+      "jpegxl_bytes": 3726604
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "T2",
+      "off_bytes": 3338108,
+      "on_bytes": null,
+      "bytes": 3338108,
+      "sha256": "60ae3450772dd1f9f9f70b7a941a5c39b3faf6fda78fb52cae0de43fcd8c7311",
+      "active": false
+    },
+    {
+      "mode": "PD",
+      "off_bytes": 3396509,
+      "on_bytes": 3289998,
+      "bytes": 3289998,
+      "sha256": "d388397fb4236c5570ff9b9ffe0d91638e2d1e4852787aad87a31dce6378936d",
+      "active": true
+    }
+  ],
+  "encode_seconds": 137.0743163999996,
+  "protocol_sha256": "7c441156a74b5424797ba3d1c0912d0635531012128114a241fc5f7f5b3c0b99"
+}

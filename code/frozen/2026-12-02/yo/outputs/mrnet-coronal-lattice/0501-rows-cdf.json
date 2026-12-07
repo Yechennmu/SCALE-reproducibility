@@ -1,0 +1,15 @@
+{
+  "case": "0501",
+  "order": "rows-cdf",
+  "bytes": 1062562,
+  "voxels": 2293760,
+  "shape": [
+    35,
+    256,
+    256
+  ],
+  "bpv": 3.7059221540178573,
+  "voxel_sha256": "8966f9e65f25cb378583c7dbd50a18e2dc8eac89c8e352cc846db13c77236117",
+  "stream_sha256": "2cffaa513583cce2056117bac436f5793790fe3bfad865460ed69984e41ae699",
+  "exact": true
+}

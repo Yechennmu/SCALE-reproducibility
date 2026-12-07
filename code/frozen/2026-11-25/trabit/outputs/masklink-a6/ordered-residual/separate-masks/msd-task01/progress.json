@@ -1,0 +1,16 @@
+{
+  "dataset": "msd-task01",
+  "cases_verified": 0,
+  "cases_expected": 266,
+  "volumes_verified": 0,
+  "complete": false,
+  "paired_cases": 0,
+  "paired_totals": {
+    "separate_bytes": 0,
+    "shared_bytes": 0,
+    "separate_mask_bytes": 0,
+    "shared_mask_bytes": 0,
+    "voxels": 0
+  },
+  "per_case": []
+}

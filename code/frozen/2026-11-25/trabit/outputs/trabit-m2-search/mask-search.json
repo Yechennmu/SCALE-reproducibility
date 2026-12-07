@@ -1,0 +1,332 @@
+[
+  {
+    "scan_id": 192500,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.003184400004101917
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.001535199990030378
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0013102999946568161
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.011316899996018037
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0029322000045794994
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.009917299990775064
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.07147860000259243
+    }
+  },
+  {
+    "scan_id": 308293,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.0028596000047400594
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.001504300016677007
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0012431999784894288
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.009573600022122264
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0018520000157877803
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.012169700028607622
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.07874409999931231
+    }
+  },
+  {
+    "scan_id": 334309,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.00293810002040118
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0013329999928828329
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0012769000022672117
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.009293100010836497
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0017309999966528267
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.009619799995562062
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.07097880000947043
+    }
+  },
+  {
+    "scan_id": 436960,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.003065900004003197
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0014491000038105994
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0014643000031355768
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.009135800006333739
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.001741299987770617
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.009812200005399063
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.08231009999872185
+    }
+  },
+  {
+    "scan_id": 543149,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.003338400012580678
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0015491000085603446
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0012941999884787947
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.00940520002041012
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0023318000021390617
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.010034700011601672
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.07123929998488165
+    }
+  },
+  {
+    "scan_id": 607235,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.004337100021075457
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0018408999894745648
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0017016000056173652
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.011940500000491738
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0018031999934464693
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.010510299995075911
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.08697880001273006
+    }
+  },
+  {
+    "scan_id": 809737,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.0030199000029824674
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.001377399981720373
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0014146000030450523
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.012707999994745478
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0017927000008057803
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.009724399977130815
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.0726188000116963
+    }
+  },
+  {
+    "scan_id": 818904,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.004197100002784282
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0015333000046666712
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0012384000001475215
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.009296400006860495
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0017881999956443906
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.011792699981015176
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.07128160001593642
+    }
+  },
+  {
+    "scan_id": 997388,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.0029842000221833587
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0013867999950889498
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0016169000009540468
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.009324300015578046
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.001756099984049797
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.010111100011272356
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.07745829998748377
+    }
+  },
+  {
+    "scan_id": 998530,
+    "active_slices": 145,
+    "original_rle_bytes": 78611,
+    "rle": {
+      "bytes": 80715,
+      "encode_seconds": 0.003162299981340766
+    },
+    "pack-zstd-1": {
+      "bytes": 50392,
+      "encode_seconds": 0.0017216999840456992
+    },
+    "pack-zstd-3": {
+      "bytes": 42387,
+      "encode_seconds": 0.0012654999736696482
+    },
+    "pack-zstd-9": {
+      "bytes": 42120,
+      "encode_seconds": 0.009417599998414516
+    },
+    "delta-zstd-3": {
+      "bytes": 53174,
+      "encode_seconds": 0.0024012000067159534
+    },
+    "delta-zstd-9": {
+      "bytes": 46481,
+      "encode_seconds": 0.009746200026711449
+    },
+    "delta-zstd-15": {
+      "bytes": 43996,
+      "encode_seconds": 0.08069020000402816
+    }
+  }
+]

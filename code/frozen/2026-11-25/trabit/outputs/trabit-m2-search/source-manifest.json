@@ -1,0 +1,42 @@
+{
+  "codec_archive_sha256": "db975634cda2a765dacd7db8c4e3636bb9c37bfb6365e94a1a80f3f332e8ce15",
+  "codec_files": {
+    "medlossless/__init__.py": "89d4f91ae0ec304821d8fd248748a69441f27e4cd92cdcd839bc8801ed954f2b",
+    "medlossless/bitstream.py": "d18ec71d57b90acff371a016c03876d064f6c085ee1a815e95c57eb7653a0981",
+    "medlossless/bitstream_mri.py": "22844097cf541081a4f4c7c865f0de54bbe65a2c8e77345ae4fa813cf983c02e",
+    "medlossless/bitstream_p1.py": "024bfe89b50daea8378e86c7d062ecb74dd9824519abc692c5a57a71641c1b48",
+    "medlossless/brain_mask.py": "0a7c2cec2e56b8f1fdc8413432f1abcb616b97635d8a95bdd2ed41eb17c79663",
+    "medlossless/codec_g0.py": "7440814a857a99555cbe654f53e32ad93d377817595fd3dd739b255b627c432e",
+    "medlossless/codec_mri.py": "1a13675dfe2a9c9a2526ff3922643958ca1632eb8a30bb86a161799a836b36f2",
+    "medlossless/codec_mri_flat.py": "0c171a9330eb098e21af748ecaed724f5521e7d09c5b14e2a807f991927cc72d",
+    "medlossless/codec_mri_flatfinal.py": "aa5eb03eb1151bff711d72fb4d72c8978946252d141995f2881a0f062e37ae1c",
+    "medlossless/codec_mri_v2.py": "0d59719b3369635e50cb9929d77743601a77a9419e05b25c23cd6478af4eb1ac",
+    "medlossless/entropy.py": "a0ba2a35e4632c3729b5d7bc3ceec4a1c598b8e1089393d104838d2fd5191b46",
+    "medlossless/flat_detector.py": "0c17bcca2f929c583d8d099a4f131cef2fda597e95cd99ecb5adc76747d732f1",
+    "medlossless/flatfinal_ggd_cdf.npz": "a37e1d49280f43515cbc655edb67cba6466cb46eda77d5cfe2c88aca7c4a5ec0",
+    "medlossless/flatfinal_rans.py": "dc7f9a4248912c8d273fb84bfee6e51c22c7bde72c6d08774600f3ba66f3d4f8",
+    "medlossless/g0_cdf.npz": "6f80134631ccce40158e48d3848789660d7c3b859c70cf6b480baee6b92d2734",
+    "medlossless/lap_cdf.npz": "7b85bfcc73574e52229324a8e91472bc4b9b0b3cd3af86d4b95404f4cfc0ccbe",
+    "medlossless/laplace_rans.py": "43100364cdebdf5ac3b48fdec37927d05634c04d58cb51e0cfc94aab8f8cc1bf",
+    "medlossless/learned_model_mri.py": "f40fd0055c923e30e278efae22b5693112130366fcb7ec3ab144b5bb74afa91b",
+    "medlossless/learned_model_mri_conv.py": "1b95e44f5dd35650db6cdc59f2090d6d40f4e3e795009f4768ce649616e98b2b",
+    "medlossless/learned_model_mri_v2.py": "6fbf274036b730902b4650dfbc81dbb47e41ca47bf392d22bcae1d7f5d5b739b",
+    "medlossless/local_contrast.py": "9ac6230bd82eb717e54361f9ba9bf9d6fe5272606d96df1c7a7188779ed0a0da",
+    "medlossless/no_anchor_rice.py": "511af58f726862a4c84844f04869a56e9e42f5cd5b2a8d81d7b62280827e0fbf",
+    "medlossless/polyphase.py": "f04148dcfeb2f86b5ef4e8873e5b3ed7491efea17a5a326da0fb23c1ba8939b8",
+    "medlossless/predictor.py": "c4ca79ef6c65a1551e2949b5a5d455a9a3ca6963beac0f0253e1303a0c282f83",
+    "medlossless/rice_codec.py": "715602dee052798d19dd9ede13aad7ffdc212c8836cc0ed093dea213f60a941e"
+  },
+  "scripts": {
+    "benchmark_slices.py": "e980cb94455d0a11c0d71401f491576eb73939ed1e21b6599172cb183171b488",
+    "entropy_geometry.py": "bd676fe03778c86357417c82da2e3dd28e2428b4475182dcaa201b0884e2a19d",
+    "residual_coding.py": "3a099a714b39049c44f5553d759ec8139c1015a7e6540559cc54bf1bfdfbfdcb",
+    "run_rate_study.py": "7f5eaf7caf22cabdae58bb0750adc5d9c2a4e8f9f089377c2bbf26eae36ef396",
+    "search_masks.py": "225d03a473a3441103c49023c35a0bfa54469d10d730202c36c343e4bccf5ec2",
+    "search_profiles.py": "dd15a4cf89b9cba2a9dbdfa88bde3ed74c69624d562fc4dee38d6b312a5d1ae3",
+    "search_rate_geometry.py": "b436bab5fc4751c062a9217b0c15a054edfe5de90b57574f11c766d6f3af3b48",
+    "search_residual.py": "fb7f55a4bab8a2a10d09f56b87f2562a4429f4ab271ea56126a85a47a7b5c076",
+    "search_weights.py": "ea8aba6ae2c391741b45f21e31393b44714fca22beeab76999d0e9d4349b31f4",
+    "slice_codec.py": "3d8872a75c56b484fa2d53f5656b1890d8905b477fd9788230b420a7baf54a3e"
+  }
+}

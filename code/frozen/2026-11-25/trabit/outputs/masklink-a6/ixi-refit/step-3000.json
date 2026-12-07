@@ -1,0 +1,36 @@
+{
+  "sha256": "ae9bd9b9febf7cf361e87710728beec4ca5cf1c9f4c09bdadbe8c05d72627ff5",
+  "init_sha256": "852315e72722c510ccb0b5f8e803ae6a3846ac5ccbc458008ad22de471571356",
+  "log": [
+    {
+      "step": 600,
+      "loss": -0.8358506560325623,
+      "train_volumes": 808,
+      "seconds": 26.807708100008313
+    },
+    {
+      "step": 1200,
+      "loss": -0.8213253021240234,
+      "train_volumes": 808,
+      "seconds": 37.65943180001341
+    },
+    {
+      "step": 1800,
+      "loss": -0.8143993616104126,
+      "train_volumes": 808,
+      "seconds": 54.51932740001939
+    },
+    {
+      "step": 2400,
+      "loss": -0.8175915479660034,
+      "train_volumes": 808,
+      "seconds": 73.6474814999965
+    },
+    {
+      "step": 3000,
+      "loss": -0.7956334352493286,
+      "train_volumes": 808,
+      "seconds": 82.21640839998145
+    }
+  ]
+}

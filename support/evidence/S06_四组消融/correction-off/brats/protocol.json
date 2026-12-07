@@ -1,0 +1,11 @@
+{
+  "dataset": "brats",
+  "cases": [
+    "BraTS2021_00094",
+    "BraTS2021_01499",
+    "BraTS2021_01587"
+  ],
+  "dense_protocol_sha256": "8dbd948d2cf45c584607e4dd04ea5c539fcf0bdbacd21d261f75b95ebebb6bc7",
+  "implementation_sha256": "c568420ef72d713a209a41bff6c048c56b483de9b4b2ab9299e2b9b5db330b1d",
+  "rule": "Full grid, no mask payload, no cross-sequence correction. Standard A6 prediction residuals."
+}

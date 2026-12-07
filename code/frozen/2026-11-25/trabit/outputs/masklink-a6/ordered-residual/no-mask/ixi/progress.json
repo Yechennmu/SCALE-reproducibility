@@ -1,0 +1,15 @@
+{
+  "dataset": "ixi",
+  "cases_verified": 0,
+  "cases_expected": 117,
+  "volumes_verified": 0,
+  "cases_matched": 0,
+  "complete": false,
+  "comparison_complete": false,
+  "matched_voxels": 0,
+  "matched_totals": {
+    "no_mask_bytes": 0,
+    "shared_bytes": 0
+  },
+  "per_case": []
+}

@@ -1,0 +1,59 @@
+{
+  "dataset": "ixi",
+  "scope": "pilot",
+  "complete": true,
+  "cases_verified": 3,
+  "cases_expected": 3,
+  "volumes_verified": 6,
+  "voxels": 51904512,
+  "active_volumes": 3,
+  "encode_seconds": 362.8641466000008,
+  "decode_seconds": 152.69238270000096,
+  "bytes": {
+    "final": 26062688,
+    "shared_a6": 26361322,
+    "independent": 26658181,
+    "original": 26572719,
+    "jpegxl": 27974129
+  },
+  "bpv": {
+    "final": 4.017020793876263,
+    "shared_a6": 4.063049008147885,
+    "independent": 4.10880364312066,
+    "original": 4.095631454930161,
+    "jpegxl": 4.311629632506707
+  },
+  "delta_to_shared": -298634,
+  "archive_delta_to_shared": -298517,
+  "shared_resource_bytes": 568881,
+  "incremental_weight_bytes": 117,
+  "final_archive_bpv": 4.1047199904316605,
+  "per_case": [
+    {
+      "case": "IXI417-Guys-0939",
+      "bytes": 8300397,
+      "off_bytes": 8402268,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI481-HH-2175",
+      "bytes": 8667141,
+      "off_bytes": 8823440,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI596-IOP-1160",
+      "bytes": 9095150,
+      "off_bytes": 9135614,
+      "voxels": 17825792
+    }
+  ],
+  "groups": {
+    "paired": {
+      "cases": 3,
+      "voxels": 51904512,
+      "bytes": 26062688,
+      "bpv": 4.017020793876263
+    }
+  }
+}

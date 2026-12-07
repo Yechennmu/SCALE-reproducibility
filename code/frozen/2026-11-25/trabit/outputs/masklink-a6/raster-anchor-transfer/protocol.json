@@ -1,0 +1,321 @@
+{
+  "grid": [
+    [
+      3.0,
+      36
+    ],
+    [
+      1.5,
+      36
+    ],
+    [
+      6.0,
+      36
+    ],
+    [
+      3.0,
+      128
+    ]
+  ],
+  "jobs": [
+    {
+      "split": "selection",
+      "dataset": "trabit",
+      "case": 607235,
+      "mode": "T1",
+      "start": 84,
+      "volume_shape": [
+        176,
+        208,
+        176
+      ],
+      "shape": [
+        8,
+        208,
+        176
+      ],
+      "dtype": "<i2",
+      "voxels": 292864,
+      "source_sha256": "401d6ed6f27f4979773671f05036b087097608459348546ced83f3d942103d6c"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "t1",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "0b7a468f0fb922edb4d57c94779d29afa8b04b29668de47684bf7657e2b46225"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "t1ce",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "318e6b19209f403063cf847f9007c35a020bc5976bf008ee83faa246e4ed49e9"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "t2",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "82daa676058271c4e8105f4a7dce9541a2ee9ad978823b31324e5cfdd41043ba"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "flair",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "fb89b8633f6a37d9eb21f8e9f62a0d0cd733c0b9d54e45640dbb4f3826a87ffc"
+    },
+    {
+      "split": "selection",
+      "dataset": "ixi",
+      "case": "IXI154-Guys-0821",
+      "mode": "T2",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "d8e6733bd77dc03212ec9d830e1adaca932f7da4e4f7a8957238a7d7c031225a"
+    },
+    {
+      "split": "selection",
+      "dataset": "ixi",
+      "case": "IXI154-Guys-0821",
+      "mode": "PD",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "e1e1064b2762b91004af55d24bf5bda3899293ca4d9358dfa7243c39aecf4d7e"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "trabit",
+      "case": 308293,
+      "mode": "T1",
+      "start": 84,
+      "volume_shape": [
+        176,
+        208,
+        176
+      ],
+      "shape": [
+        8,
+        208,
+        176
+      ],
+      "dtype": "<i2",
+      "voxels": 292864,
+      "source_sha256": "649dde54cb08af8eeff5e47179432cc25e8992c6b03a6b175c283d7f5a72458f"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "t1",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "f4747d919943fa3f41505695893fa35fa573a86d85b98d3d1abb4343402ec87c"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "t1ce",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "144edfaf1443636ae867d9e73cecacade040a15f972a9c27d19e1841af0b3db8"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "t2",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "9afd80df0b3943a501050a0958fe410b9f05efa6944f4806ba718e9c97c2cb54"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "flair",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "b9fb28647a55b6f3778e875a8e5975b2840b3ced908c552084342d583723cec4"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "ixi",
+      "case": "IXI061-Guys-0715",
+      "mode": "T2",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "b18a2ca38e8931416a9a71ad621c4b5a8bb8be433ff86d1d27353b4f07a13ea5"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "ixi",
+      "case": "IXI061-Guys-0715",
+      "mode": "PD",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "4220804ca7dff9522942556b75ea4949afd8094e605a8463ce33e8494ea0b45d"
+    }
+  ],
+  "source_hashes": {
+    "mrnet_anchor_study.py": "f0cd4b21b0289d9e436980e5ade657ab2bd74279481e06ca8858779069a4b53a",
+    "mrnet_anchor_raster.c": "4fe9c15ea94ca05fda8e1d16ff4c4a09430f27ed5c751f60b7b4631b9e6038a2",
+    "mrnet_anchor_raster.dll": "e3d8f38f27305b925126dfa07cccb98ba6555096b2c465e98020b00c3c66c6fc",
+    "raster-anchor-transfer.py": "1a792dc07587a49ce90b87e0cdfe26524ba2d9e4540007ca1e92b289c7f86fc3",
+    "mrnet_final_tuning.py": "2e108ad5e4412c8fdc8703b1ab9774ef6920e011de69460628bb606d2148ec57",
+    "mrnet_lattice.py": "99885634e8e9ce73adbb1569ab1bb1d0306f9196c4e640876ef679bd8a4765a2",
+    "mrnet_uint8.py": "41fee0981b7ce16dde05a28836df828f5dab8cb467043414c1f5d7e99799c663",
+    "mrnet_refinement.py": "4bb384afa16e7d1d298ae157684198bd82f5ae41956686a7fff776c1ce49f41b",
+    "mrnet_texture_scale.py": "87b7dc146a9274d563ca5a05a7e67f27471caf773bead9a272f7ec0be507804c",
+    "mrnet_cdf_fit.py": "765f8ab04df920552a6ade753903ae2c30692809ae399dd8ee0e0c0fad0a2d15",
+    "mrnet_mask_order.py": "232f51835bb7d7af928a577d2e795197998e87d9482d4ac18626763d047154f4",
+    "mrnet_lattice.dll": "faaa8eb5b09cb731c4f4fca4e8dd250d40dd95571514347e59d5597705ea2466",
+    "mrnet_ans.dll": "d42ab09fef1e5d6345a1be9511d6ef9a32cb275bfc3fae06a0f59cb2617202a3"
+  },
+  "measurement": "Physical stream bytes over the original voxels in eight centered slices.",
+  "representation": "Unsigned low and high bytes of the int16 proxy, zero padded to 256x256. Float32 uses the existing bit-exact XOR restoration packet.",
+  "selection": "Minimum pooled physical bytes per dataset, with baseline first on ties.",
+  "confirmation": "Compare the selected configuration with the original on a separate subject."
+}

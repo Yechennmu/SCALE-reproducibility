@@ -1,0 +1,49 @@
+{
+  "dataset": "msd-task01",
+  "subjects": 3,
+  "volumes": 12,
+  "voxels": 107136000,
+  "exact_decodes_per_variant": 12,
+  "bytes": {
+    "shared": 11984394,
+    "reference": 11985551,
+    "independent": 12160191
+  },
+  "bpv": {
+    "shared": 0.8948920250896057,
+    "reference": 0.8949784199522103,
+    "independent": 0.908019041218638
+  },
+  "archive_bpv": {
+    "independent": 0.9505183691756273,
+    "shared": 0.9373913530465949,
+    "reference": 0.9379309289127837
+  },
+  "gate_bytes_delta": 1157,
+  "gate_percent_delta": 0.009654221982358102,
+  "cases_improved": 1,
+  "gate_parameters": 1587,
+  "gate_weight_bytes": 6069,
+  "base_resources": 569151,
+  "timings": {
+    "shared": {
+      "encode_seconds": 175.49156780005433,
+      "decode_seconds": 195.51866889999974
+    },
+    "reference": {
+      "encode_seconds": 322.6155584999781,
+      "decode_seconds": 212.04629389999968
+    }
+  },
+  "standalone_check": {
+    "mode": "t2",
+    "standalone_bytes": 5820,
+    "exact": true,
+    "bitstream_identical": true
+  },
+  "cases": [
+    "BRATS_557",
+    "BRATS_549",
+    "BRATS_683"
+  ]
+}

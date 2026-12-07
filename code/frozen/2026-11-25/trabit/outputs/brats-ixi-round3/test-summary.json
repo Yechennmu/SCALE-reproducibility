@@ -1,0 +1,266 @@
+{
+  "brats": {
+    "summary": {
+      "subjects": 125,
+      "volumes": 500,
+      "bytes": 792898638,
+      "voxels": 4464000000,
+      "stored_bpv": 1.4209653010752687,
+      "joint_bpv": 5.683861204301075,
+      "jpegxl_bytes": 930765599,
+      "jpegxl_stored_bpv": 1.6680387078853047,
+      "jpegxl_joint_bpv": 6.672154831541219,
+      "saved_percent": 14.812210630487643,
+      "inclusive_bpv": 1.4231530788530466,
+      "resources": 1220780,
+      "exact": 500,
+      "encode_seconds": 17481.796404200024,
+      "decode_seconds": 14442.975990600273
+    },
+    "resources": {
+      "19734e75da820d89cf43906f3f4baf9cab138d6ba113213b971e37d96c02d1c6": {
+        "path": "D:\\chenye\\medlossless_mri_frozen\\output\\t1_flatfinal\\self-mask.pt",
+        "kind": "weights",
+        "bytes": 218001,
+        "parameters": 52066
+      },
+      "756ebfb921779766eb9e17450c212add1ea89ca80e4e98cbba4389c730300d15": {
+        "path": "D:\\chenye\\medlossless_mri_frozen\\output\\t2_flatfinal\\t1.pt",
+        "kind": "weights",
+        "bytes": 215765,
+        "parameters": 52066
+      },
+      "efbf543150f6163ab6775611d321a9cbbe46ab8b14f987d6f12ad79bb5bdb3b2": {
+        "path": "D:\\chenye\\medlossless_mri_frozen\\runs_flat\\frozen_m2_training_r2\\m2flat_best.pt",
+        "kind": "weights",
+        "bytes": 218073,
+        "parameters": 52066
+      },
+      "0763585611871df4cd38dfbaf5a8a665f1f1780e440a8451d487f94be0d5a884": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\brats-ixi-round3\\brats-cal10800.pt",
+        "kind": "weights",
+        "bytes": 434797,
+        "parameters": 213602
+      },
+      "f51dfabb28612ffdd1879c5ec8ba8df6dff4919fd7e8375e26afcc48436b0778": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-masklink-round3\\stencil.dll",
+        "kind": "library",
+        "bytes": 28160,
+        "parameters": 0
+      },
+      "adbcdd92248f15c1b009814ea7bb23424103ac71ac39bb8a5b5b897fb1d65a8a": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-masklink-tuning\\range.dll",
+        "kind": "library",
+        "bytes": 105984,
+        "parameters": 0
+      }
+    },
+    "weights_bytes": 1086636,
+    "parameters": 369800,
+    "modalities": {
+      "t1": {
+        "subjects": 125,
+        "volumes": 125,
+        "bytes": 191798546,
+        "voxels": 1116000000,
+        "stored_bpv": 1.374899971326165,
+        "joint_bpv": 1.374899971326165,
+        "jpegxl_bytes": 223810608,
+        "jpegxl_stored_bpv": 1.6043771182795699,
+        "jpegxl_joint_bpv": 1.6043771182795699,
+        "saved_percent": 14.30319245636471,
+        "inclusive_bpv": 1.374899971326165,
+        "resources": 0,
+        "exact": 125,
+        "encode_seconds": 4455.821579600073,
+        "decode_seconds": 3357.2102931999834
+      },
+      "t1ce": {
+        "subjects": 125,
+        "volumes": 125,
+        "bytes": 212090241,
+        "voxels": 1116000000,
+        "stored_bpv": 1.5203601505376345,
+        "joint_bpv": 1.5203601505376345,
+        "jpegxl_bytes": 238563583,
+        "jpegxl_stored_bpv": 1.710133211469534,
+        "jpegxl_joint_bpv": 1.710133211469534,
+        "saved_percent": 11.09697535017321,
+        "inclusive_bpv": 1.5203601505376345,
+        "resources": 0,
+        "exact": 125,
+        "encode_seconds": 4730.594948299986,
+        "decode_seconds": 3504.3177466001653
+      },
+      "t2": {
+        "subjects": 125,
+        "volumes": 125,
+        "bytes": 199081121,
+        "voxels": 1116000000,
+        "stored_bpv": 1.4271048100358423,
+        "joint_bpv": 1.4271048100358423,
+        "jpegxl_bytes": 239790329,
+        "jpegxl_stored_bpv": 1.7189270896057347,
+        "jpegxl_joint_bpv": 1.7189270896057347,
+        "saved_percent": 16.977001603763597,
+        "inclusive_bpv": 1.4271048100358423,
+        "resources": 0,
+        "exact": 125,
+        "encode_seconds": 4911.849296099972,
+        "decode_seconds": 3755.1568121001765
+      },
+      "flair": {
+        "subjects": 125,
+        "volumes": 125,
+        "bytes": 189928730,
+        "voxels": 1116000000,
+        "stored_bpv": 1.3614962724014337,
+        "joint_bpv": 1.3614962724014337,
+        "jpegxl_bytes": 228601079,
+        "jpegxl_stored_bpv": 1.63871741218638,
+        "jpegxl_joint_bpv": 1.63871741218638,
+        "saved_percent": 16.916958209108014,
+        "inclusive_bpv": 1.3614962724014337,
+        "resources": 0,
+        "exact": 125,
+        "encode_seconds": 3383.530580199993,
+        "decode_seconds": 3826.2911386999476
+      }
+    }
+  },
+  "ixi": {
+    "summary": {
+      "subjects": 117,
+      "volumes": 234,
+      "bytes": 906001839,
+      "voxels": 1990787072,
+      "stored_bpv": 3.640778470958445,
+      "joint_bpv": null,
+      "jpegxl_bytes": 939041758,
+      "jpegxl_stored_bpv": 3.773549753089817,
+      "jpegxl_joint_bpv": null,
+      "saved_percent": 3.5184717525628906,
+      "inclusive_bpv": 3.6465799191205517,
+      "resources": 1443681,
+      "exact": 234,
+      "encode_seconds": 16659.09176659977,
+      "decode_seconds": 10585.837948200147
+    },
+    "resources": {
+      "eacd9b34ce4b483d4a89530ac93bd1e420ad058d31880d791f6b35c4028c72cd": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\brats-ixi-round3\\ixi-joint-cal10800-T2.pt",
+        "kind": "weights",
+        "bytes": 218497,
+        "parameters": 52066
+      },
+      "66e51ff0dafd6faf65b485f979fe2fe7d5422fc8c15613cf7dafcac0366b4ac8": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\brats-ixi-round3\\ixi-joint-cal10800-T2-single.pt",
+        "kind": "weights",
+        "bytes": 218813,
+        "parameters": 52066
+      },
+      "34e8e4fe24bdbce20d94bfdc0db70ee81d41fb486f46b581f8d1411acdb705e7": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\brats-ixi-round3\\ixi-joint-cal10800-PD.pt",
+        "kind": "weights",
+        "bytes": 218497,
+        "parameters": 52066
+      },
+      "4bc722f79a6d61730cd665f32ce2781d36cc22f1935b5d13cf46bd19824edaf2": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\brats-ixi-round3\\ixi-joint-cal10800-PD-single.pt",
+        "kind": "weights",
+        "bytes": 218813,
+        "parameters": 52066
+      },
+      "950217419128ec86375762ff00c3b89dd4c7a12e876da8ad5a17aa98fa754ca7": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\brats-ixi-round3\\ixi-joint-cal10800.pt",
+        "kind": "weights",
+        "bytes": 434917,
+        "parameters": 213602
+      },
+      "f51dfabb28612ffdd1879c5ec8ba8df6dff4919fd7e8375e26afcc48436b0778": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-masklink-round3\\stencil.dll",
+        "kind": "library",
+        "bytes": 28160,
+        "parameters": 0
+      },
+      "adbcdd92248f15c1b009814ea7bb23424103ac71ac39bb8a5b5b897fb1d65a8a": {
+        "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-masklink-tuning\\range.dll",
+        "kind": "library",
+        "bytes": 105984,
+        "parameters": 0
+      }
+    },
+    "weights_bytes": 1309537,
+    "parameters": 421866,
+    "modalities": {
+      "T2": {
+        "subjects": 117,
+        "volumes": 117,
+        "bytes": 448844657,
+        "voxels": 995360768,
+        "stored_bpv": 3.6074932541444107,
+        "joint_bpv": 3.6074932541444107,
+        "jpegxl_bytes": 460984844,
+        "jpegxl_stored_bpv": 3.7050674193339312,
+        "jpegxl_joint_bpv": 3.7050674193339312,
+        "saved_percent": 2.6335327848652668,
+        "inclusive_bpv": 3.6074932541444107,
+        "resources": 0,
+        "exact": 117,
+        "encode_seconds": 8413.529457299883,
+        "decode_seconds": 5197.650775800226
+      },
+      "PD": {
+        "subjects": 117,
+        "volumes": 117,
+        "bytes": 457157182,
+        "voxels": 995426304,
+        "stored_bpv": 3.6740614963697,
+        "joint_bpv": 3.6740614963697,
+        "jpegxl_bytes": 478056914,
+        "jpegxl_stored_bpv": 3.842027578166148,
+        "jpegxl_joint_bpv": 3.842027578166148,
+        "saved_percent": 4.371808332427962,
+        "inclusive_bpv": 3.6740614963697,
+        "resources": 0,
+        "exact": 117,
+        "encode_seconds": 8245.562309299887,
+        "decode_seconds": 5388.187172399921
+      }
+    },
+    "paired": {
+      "subjects": 116,
+      "volumes": 232,
+      "bytes": 903731239,
+      "voxels": 1987051520,
+      "stored_bpv": 3.6384813575442676,
+      "joint_bpv": 7.276962715088535,
+      "jpegxl_bytes": 936867078,
+      "jpegxl_stored_bpv": 3.7718884229030962,
+      "jpegxl_joint_bpv": 7.5437768458061925,
+      "saved_percent": 3.5368772986171693,
+      "inclusive_bpv": 3.642531801087875,
+      "resources": 1006055,
+      "exact": 232,
+      "encode_seconds": 16621.032008199778,
+      "decode_seconds": 10561.255368900165
+    },
+    "standalone": {
+      "subjects": 1,
+      "volumes": 2,
+      "bytes": 2270600,
+      "voxels": 3735552,
+      "stored_bpv": 4.862681606359649,
+      "joint_bpv": null,
+      "jpegxl_bytes": 2174680,
+      "jpegxl_stored_bpv": 4.657260827850878,
+      "jpegxl_joint_bpv": null,
+      "saved_percent": -4.4107638825022555,
+      "inclusive_bpv": 7.018586811266448,
+      "resources": 1006687,
+      "exact": 2,
+      "encode_seconds": 38.05975839999155,
+      "decode_seconds": 24.58257929998217
+    }
+  }
+}

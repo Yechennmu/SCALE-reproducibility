@@ -1,0 +1,238 @@
+{
+  "sampling": "MRNet and CT intensity statistics cover all training volumes. Codec measurements use SHA-256-ranked 12 training cases each, with all MRNet views. TRABIT uses its 12 sampled training volumes. Mask bits use full volumes. MED measurements use two slices per volume across all coded polyphase levels.",
+  "group_edges": [
+    650,
+    1050,
+    1350
+  ],
+  "domains": {
+    "mrnet": {
+      "volumes": 3390,
+      "voxels": 6999048192,
+      "zero_pct": 3.2719647403165073,
+      "negative_pct": 0.0,
+      "dominant_values_and_pct": [
+        [
+          0,
+          3.2719647403165073
+        ],
+        [
+          14,
+          1.903432728928408
+        ],
+        [
+          13,
+          1.9006808404613424
+        ],
+        [
+          15,
+          1.8648244506901088
+        ]
+      ],
+      "raw_nonzero_quantiles_1_5_50_95_99": [
+        2,
+        5,
+        44,
+        183,
+        255
+      ],
+      "network_nonzero_quantiles_1_5_50_95_99": [
+        -1.75390625,
+        -1.748046875,
+        -1.671875,
+        -1.400390625,
+        -1.259765625
+      ],
+      "sample_mask_bpv": 0.020983168658088237,
+      "sample_volumes": [
+        "axial/0058.npy",
+        "coronal/0058.npy",
+        "sagittal/0058.npy",
+        "axial/0118.npy",
+        "coronal/0118.npy",
+        "sagittal/0118.npy",
+        "axial/0201.npy",
+        "coronal/0201.npy",
+        "sagittal/0201.npy",
+        "axial/0321.npy",
+        "coronal/0321.npy",
+        "sagittal/0321.npy",
+        "axial/0456.npy",
+        "coronal/0456.npy",
+        "sagittal/0456.npy",
+        "axial/0472.npy",
+        "coronal/0472.npy",
+        "sagittal/0472.npy",
+        "axial/0537.npy",
+        "coronal/0537.npy",
+        "sagittal/0537.npy",
+        "axial/0559.npy",
+        "coronal/0559.npy",
+        "sagittal/0559.npy",
+        "axial/0638.npy",
+        "coronal/0638.npy",
+        "sagittal/0638.npy",
+        "axial/0660.npy",
+        "coronal/0660.npy",
+        "sagittal/0660.npy",
+        "axial/0678.npy",
+        "coronal/0678.npy",
+        "sagittal/0678.npy",
+        "axial/0765.npy",
+        "coronal/0765.npy",
+        "sagittal/0765.npy"
+      ],
+      "sample_actual_med_n": 4549682,
+      "sample_med_abs_error_mean": 10.243069955218848,
+      "sample_med_abs_error_quantiles_1_5_50_95_99": [
+        0,
+        0,
+        5,
+        39,
+        80
+      ],
+      "sample_med_group_pct": [
+        100.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ct": {
+      "volumes": 125,
+      "voxels": 1357643776,
+      "zero_pct": 0.14579251457489834,
+      "negative_pct": 80.51267315646723,
+      "dominant_values_and_pct": [
+        [
+          -2048,
+          21.696656457842444
+        ],
+        [
+          -998,
+          0.6029203790199529
+        ],
+        [
+          -999,
+          0.5999906708959862
+        ],
+        [
+          -997,
+          0.5974128223749909
+        ]
+      ],
+      "raw_nonzero_quantiles_1_5_50_95_99": [
+        -2048,
+        -2048,
+        -867,
+        69,
+        421
+      ],
+      "network_nonzero_quantiles_1_5_50_95_99": [
+        -5.7578125,
+        -5.7578125,
+        -3.451171875,
+        -1.623046875,
+        -0.935546875
+      ],
+      "sample_mask_bpv": 0.02124546595982143,
+      "sample_volumes": [
+        "CT-2/study_0945.nii",
+        "CT-2/study_0959.nii",
+        "CT-2/study_0960.nii",
+        "CT-2/study_0963.nii",
+        "CT-2/study_0964.nii",
+        "CT-2/study_0967.nii",
+        "CT-2/study_0979.nii",
+        "CT-2/study_0984.nii",
+        "CT-2/study_0989.nii",
+        "CT-2/study_0994.nii",
+        "CT-2/study_1019.nii",
+        "CT-2/study_1062.nii"
+      ],
+      "sample_actual_med_n": 6260356,
+      "sample_med_abs_error_mean": 35.00113683630771,
+      "sample_med_abs_error_quantiles_1_5_50_95_99": [
+        0,
+        0,
+        7,
+        158,
+        536
+      ],
+      "sample_med_group_pct": [
+        99.6902252843129,
+        0.2584996763762316,
+        0.04522107049503255,
+        0.006053968815830921
+      ]
+    },
+    "trabit": {
+      "volumes": 12,
+      "voxels": 77316096,
+      "zero_pct": 74.12289415130324,
+      "negative_pct": 0.0,
+      "dominant_values_and_pct": [
+        [
+          0,
+          74.12289415130324
+        ],
+        [
+          767,
+          0.03258700491033588
+        ],
+        [
+          746,
+          0.032552083333333336
+        ],
+        [
+          760,
+          0.032505521230663276
+        ]
+      ],
+      "raw_nonzero_quantiles_1_5_50_95_99": [
+        202,
+        302,
+        883,
+        1433,
+        1520
+      ],
+      "network_nonzero_quantiles_1_5_50_95_99": [
+        -1.36328125,
+        -1.16796875,
+        -0.033203125,
+        1.041015625,
+        1.2109375
+      ],
+      "sample_mask_bpv": 0.021284468372536555,
+      "sample_volumes": [
+        "00004519.npy",
+        "00768258.npy",
+        "00311534.npy",
+        "00255860.npy",
+        "00051473.npy",
+        "00724728.npy",
+        "00069265.npy",
+        "00249592.npy",
+        "00200058.npy",
+        "00922826.npy",
+        "00952270.npy",
+        "00855385.npy"
+      ],
+      "sample_actual_med_n": 358224,
+      "sample_med_abs_error_mean": 108.22933695118138,
+      "sample_med_abs_error_quantiles_1_5_50_95_99": [
+        1,
+        6,
+        70,
+        340,
+        598
+      ],
+      "sample_med_group_pct": [
+        23.782605297244185,
+        45.53910402429765,
+        21.991547188351426,
+        8.68674349010675
+      ]
+    }
+  }
+}

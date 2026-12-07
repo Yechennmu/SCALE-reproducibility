@@ -1,0 +1,491 @@
+{
+  "variant": "m2flat",
+  "group": 0,
+  "levels": 4,
+  "uniform_rice": true,
+  "bits_stored": 16,
+  "checkpoint": "trabit-m2flat.pt",
+  "checkpoint_sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+  "rice": {
+    "phases": [
+      [
+        [
+          0.7,
+          0.6,
+          0,
+          7
+        ],
+        [
+          0.85,
+          0.45,
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          0.85,
+          0.9,
+          0,
+          8
+        ],
+        [
+          0.55,
+          0.6,
+          0,
+          7
+        ]
+      ],
+      [
+        [
+          0.85,
+          0.9,
+          0,
+          9
+        ],
+        [
+          0.7,
+          0.75,
+          0,
+          8
+        ]
+      ],
+      [
+        [
+          0.45,
+          1.05,
+          0,
+          9
+        ],
+        [
+          0.55,
+          0.9,
+          0,
+          10
+        ]
+      ]
+    ]
+  },
+  "mask": "nonzero support stored in the stream",
+  "reference_channels": "both zero",
+  "sequence_id": "T1",
+  "source_sequence": "TRABIT single MRI",
+  "tuning": {
+    "sampled_slices": [
+      [
+        192500,
+        7
+      ],
+      [
+        192500,
+        35
+      ],
+      [
+        192500,
+        64
+      ],
+      [
+        192500,
+        93
+      ],
+      [
+        192500,
+        122
+      ],
+      [
+        192500,
+        151
+      ],
+      [
+        308293,
+        7
+      ],
+      [
+        308293,
+        35
+      ],
+      [
+        308293,
+        64
+      ],
+      [
+        308293,
+        93
+      ],
+      [
+        308293,
+        122
+      ],
+      [
+        308293,
+        151
+      ],
+      [
+        334309,
+        7
+      ],
+      [
+        334309,
+        35
+      ],
+      [
+        334309,
+        64
+      ],
+      [
+        334309,
+        93
+      ],
+      [
+        334309,
+        122
+      ],
+      [
+        334309,
+        151
+      ],
+      [
+        436960,
+        7
+      ],
+      [
+        436960,
+        35
+      ],
+      [
+        436960,
+        64
+      ],
+      [
+        436960,
+        93
+      ],
+      [
+        436960,
+        122
+      ],
+      [
+        436960,
+        151
+      ],
+      [
+        543149,
+        7
+      ],
+      [
+        543149,
+        35
+      ],
+      [
+        543149,
+        64
+      ],
+      [
+        543149,
+        93
+      ],
+      [
+        543149,
+        122
+      ],
+      [
+        543149,
+        151
+      ],
+      [
+        607235,
+        7
+      ],
+      [
+        607235,
+        35
+      ],
+      [
+        607235,
+        64
+      ],
+      [
+        607235,
+        93
+      ],
+      [
+        607235,
+        122
+      ],
+      [
+        607235,
+        151
+      ],
+      [
+        809737,
+        7
+      ],
+      [
+        809737,
+        35
+      ],
+      [
+        809737,
+        64
+      ],
+      [
+        809737,
+        93
+      ],
+      [
+        809737,
+        122
+      ],
+      [
+        809737,
+        151
+      ],
+      [
+        818904,
+        7
+      ],
+      [
+        818904,
+        35
+      ],
+      [
+        818904,
+        64
+      ],
+      [
+        818904,
+        93
+      ],
+      [
+        818904,
+        122
+      ],
+      [
+        818904,
+        151
+      ],
+      [
+        997388,
+        7
+      ],
+      [
+        997388,
+        35
+      ],
+      [
+        997388,
+        64
+      ],
+      [
+        997388,
+        93
+      ],
+      [
+        997388,
+        122
+      ],
+      [
+        997388,
+        151
+      ],
+      [
+        998530,
+        7
+      ],
+      [
+        998530,
+        35
+      ],
+      [
+        998530,
+        64
+      ],
+      [
+        998530,
+        93
+      ],
+      [
+        998530,
+        122
+      ],
+      [
+        998530,
+        151
+      ]
+    ],
+    "phases": [
+      {
+        "level": 0,
+        "stage": "A",
+        "frames": 60,
+        "symbols": 142690,
+        "best_rice_bytes": 147565,
+        "default_rice_bytes": 147826,
+        "parameters": [
+          0.7,
+          0.6,
+          0,
+          7
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 0,
+        "stage": "B",
+        "frames": 60,
+        "symbols": 285020,
+        "best_rice_bytes": 262359,
+        "default_rice_bytes": 270743,
+        "parameters": [
+          0.85,
+          0.45,
+          3,
+          7
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 1,
+        "stage": "A",
+        "frames": 60,
+        "symbols": 35960,
+        "best_rice_bytes": 41921,
+        "default_rice_bytes": 42034,
+        "parameters": [
+          0.85,
+          0.9,
+          0,
+          8
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 1,
+        "stage": "B",
+        "frames": 60,
+        "symbols": 72090,
+        "best_rice_bytes": 77980,
+        "default_rice_bytes": 78437,
+        "parameters": [
+          0.55,
+          0.6,
+          0,
+          7
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 2,
+        "stage": "A",
+        "frames": 60,
+        "symbols": 8940,
+        "best_rice_bytes": 11321,
+        "default_rice_bytes": 11403,
+        "parameters": [
+          0.85,
+          0.9,
+          0,
+          9
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 2,
+        "stage": "B",
+        "frames": 60,
+        "symbols": 18030,
+        "best_rice_bytes": 22027,
+        "default_rice_bytes": 22111,
+        "parameters": [
+          0.7,
+          0.75,
+          0,
+          8
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 3,
+        "stage": "A",
+        "frames": 60,
+        "symbols": 2310,
+        "best_rice_bytes": 3116,
+        "default_rice_bytes": 3191,
+        "parameters": [
+          0.45,
+          1.05,
+          0,
+          9
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 3,
+        "stage": "B",
+        "frames": 60,
+        "symbols": 4510,
+        "best_rice_bytes": 5896,
+        "default_rice_bytes": 5934,
+        "parameters": [
+          0.55,
+          0.9,
+          0,
+          10
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 4,
+        "stage": "A",
+        "frames": 60,
+        "symbols": 560,
+        "best_rice_bytes": 1056,
+        "default_rice_bytes": 1068,
+        "parameters": [
+          0.7,
+          0.9,
+          3,
+          10
+        ],
+        "framing_bytes": 960
+      },
+      {
+        "level": 4,
+        "stage": "B",
+        "frames": 50,
+        "symbols": 1090,
+        "best_rice_bytes": 1477,
+        "default_rice_bytes": 1497,
+        "parameters": [
+          0.7,
+          1.05,
+          0,
+          9
+        ],
+        "framing_bytes": 800
+      }
+    ],
+    "depth_trials": [
+      {
+        "levels": 3,
+        "coarse_bytes": 22976,
+        "default_frame_bytes": 601290,
+        "tuned_frame_bytes": 591909
+      },
+      {
+        "levels": 4,
+        "coarse_bytes": 11427,
+        "default_frame_bytes": 600786,
+        "tuned_frame_bytes": 591292
+      },
+      {
+        "levels": 5,
+        "coarse_bytes": 8280,
+        "default_frame_bytes": 601964,
+        "tuned_frame_bytes": 592438
+      }
+    ],
+    "grid_size": 400,
+    "selection_metric": "exact coarse and refinement frame bytes on fixed validation slices"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "target": 1.9,
+  "selection_cases": [
+    607235,
+    818904,
+    192500
+  ],
+  "official": [
+    273,
+    41615,
+    62974,
+    78322,
+    87269,
+    99700,
+    105756,
+    135829,
+    142010,
+    165362,
+    300760,
+    355280,
+    378216,
+    448143,
+    459453,
+    463457,
+    474960,
+    490864,
+    539274,
+    592344,
+    599436,
+    790224,
+    809576,
+    827216,
+    864608,
+    903585,
+    938957,
+    940715,
+    957886,
+    971022
+  ],
+  "protected_validation": [
+    308293,
+    334309,
+    436960,
+    543149,
+    809737,
+    997388,
+    998530
+  ],
+  "selection": {
+    "original_neighborhood": {
+      "label": "flat",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 32,
+        "spread": 0.02,
+        "iterations": 4,
+        "huber": 1,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9143414587306633,
+      "search": "validation-finalists.json"
+    },
+    "extended": {
+      "label": "deep-coarse",
+      "config": {
+        "edges": [
+          650,
+          1050,
+          1350
+        ],
+        "floor": 32,
+        "spread": 0.02,
+        "iterations": 3,
+        "huber": 1,
+        "ridge": 24,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2
+            ]
+          ]
+        ],
+        "extension": "deep",
+        "fit_stride": 2
+      },
+      "bpv": 1.871476593955287,
+      "search": "validation-neighborhood-refine.json"
+    }
+  },
+  "inputs": {
+    "prediction.py": "5cd7dd979c0bc251eb45f2da9da0c4542e41d30828ef2e53f8966dd2f4467759",
+    "tuned_codec.py": "0c651e80e83109616264866184a26759c34dd35e421c0b4f57e774cc2f81e337",
+    "range_tuned.py": "845b03020166c6ce8f047da0e2d02713b56559e16f6791879e983dea371c6764",
+    "range.dll": "adbcdd92248f15c1b009814ea7bb23424103ac71ac39bb8a5b5b897fb1d65a8a",
+    "validation-search.json": "f29e1a81557fb2449beaa20921978c13a307ec55992a1c31e9fc230453f8cef3",
+    "validation-groups.json": "04e33134d9e8b23cf59be56b620b847200b7968c428f34fd494cb6d3638a483b",
+    "validation-finalists.json": "6d53f4c43ee5c71f45251b7ed603dff6cb93b3447b5fd9a265e248b801e6f48b",
+    "validation-neighborhood.json": "b9d18d019b46d2162a6aa23bbb43d3a6a9d7c395ee639fb8005beba8fab70961",
+    "validation-neighborhood-refine.json": "4134293d5cf6a210553054f8c56db6e763526d723711c82e8f40bcaf6c7df7f0"
+  },
+  "split_sha256": "079903d2e743c6fb9a859a1536f9253230f4e0a2561d7f94c986a99e09c2df16",
+  "baseline_sha256": "bd62d92e31ec8cd98c2bfddbf19936a845c94dc2c801884bbf27840d248888d2",
+  "profile_sha256": "1ee5d355136ccf627213780f7fb1cfc695a56a6a669a99676f9db00f421518eb",
+  "jobs": 6
+}

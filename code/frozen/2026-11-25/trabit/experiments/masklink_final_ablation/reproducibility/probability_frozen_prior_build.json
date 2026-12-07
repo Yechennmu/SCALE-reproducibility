@@ -1,0 +1,6 @@
+{
+  "parent_source": "8c798ec0b04bd9fab9b2c87a9e9fedf22de1ce2dc622f31242d0e49b89a1a904",
+  "source": "559cbab4cebec0785d5c19ff021130c13b63eac2a6f9202afbe9a5240a13ba3a",
+  "dll": "10229626b22e4e306352491377040ce3efb00b27035e519cd6741d1a5879846f",
+  "initialization": "Fixed priors for G0 and G1 specified in probability.c. Full, reset, and grouped context variants use the frozen neutral hierarchical prior."
+}

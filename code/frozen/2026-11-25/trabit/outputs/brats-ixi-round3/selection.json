@@ -1,0 +1,36 @@
+{
+  "brats": {
+    "arm": "cal10800",
+    "scores": {
+      "zero": 14316585,
+      "cal3600": 14192728,
+      "cal10800": 14105611
+    },
+    "zero_shot": 14316585,
+    "source_zero": 14324504,
+    "joint_trigger": false,
+    "t1ce_trigger": false,
+    "joint_requested": false,
+    "confirmation_arms": [
+      "cal10800"
+    ]
+  },
+  "ixi": {
+    "arm": "joint-cal10800",
+    "scores": {
+      "zero": 25759708,
+      "cal3600": 25430713,
+      "cal10800": 25330939,
+      "joint-cal10800": 25215092
+    },
+    "zero_shot": 25759708,
+    "source_zero": 27166931,
+    "joint_trigger": false,
+    "t1ce_trigger": false,
+    "joint_requested": true,
+    "confirmation_arms": [
+      "cal10800",
+      "joint-cal10800"
+    ]
+  }
+}

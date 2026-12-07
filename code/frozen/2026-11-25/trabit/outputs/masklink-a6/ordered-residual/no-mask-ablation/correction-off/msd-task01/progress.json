@@ -1,0 +1,54 @@
+{
+  "dataset": "msd-task01",
+  "cases_expected": 3,
+  "cases_verified": 3,
+  "volumes_verified": 12,
+  "cases_matched": 3,
+  "complete": true,
+  "voxels": 107136000,
+  "bytes": {
+    "dense_off": 13866802,
+    "dense_on": 13818962,
+    "shared_off": 11984394,
+    "shared_on": 11955104
+  },
+  "bpv": {
+    "dense_off": 1.0354541517323776,
+    "dense_on": 1.0318818697729988,
+    "shared_off": 0.8948920250896057,
+    "shared_on": 0.892704898446834
+  },
+  "savings_bytes": {
+    "mask_off": 1882408,
+    "mask_on": 1863858,
+    "correction_dense": 47840,
+    "correction_shared": 29290,
+    "correction_gain_shared_minus_dense": -18550
+  },
+  "per_case": [
+    {
+      "case": "BRATS_557",
+      "voxels": 35712000,
+      "dense_off": 5615032,
+      "dense_on": 5585553,
+      "shared_off": 4956256,
+      "shared_on": 4933941
+    },
+    {
+      "case": "BRATS_549",
+      "voxels": 35712000,
+      "dense_off": 4180229,
+      "dense_on": 4172837,
+      "shared_off": 3517661,
+      "shared_on": 3517068
+    },
+    {
+      "case": "BRATS_683",
+      "voxels": 35712000,
+      "dense_off": 4071541,
+      "dense_on": 4060572,
+      "shared_off": 3510477,
+      "shared_on": 3504095
+    }
+  ]
+}

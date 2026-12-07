@@ -1,0 +1,24 @@
+encoded no mask correction off brats BraTS2021_00094 5981187
+verified no mask correction off brats BraTS2021_00094 5981187
+encoded no mask correction off ixi IXI417-Guys-0939 8512899
+verified no mask correction off ixi IXI417-Guys-0939 8512899
+encoded no mask correction off msd-task01 BRATS_557 5615032
+verified no mask correction off msd-task01 BRATS_557 5615032
+encoded no mask correction off brats BraTS2021_01499 4556129
+verified no mask correction off brats BraTS2021_01499 4556129
+encoded no mask correction off ixi IXI481-HH-2175 8913112
+verified no mask correction off ixi IXI481-HH-2175 8913112
+encoded no mask correction off msd-task01 BRATS_549 4180229
+verified no mask correction off msd-task01 BRATS_549 4180229
+encoded no mask correction off brats BraTS2021_01587 22262235
+verified no mask correction off brats BraTS2021_01587 22262235
+factorial complete brats {'dense_off': 2.4491898894862603, 'dense_on': 2.447120295698925, 'shared_off': 2.2859418309438473, 'shared_on': 2.2855427867383513} {'mask_off': 2186218, 'mask_on': 2163846, 'correction_dense': 27716, 'correction_shared': 5344, 'correction_gain_shared_minus_dense': -22372}
+encoded no mask correction off ixi IXI596-IOP-1160 9402344
+verified no mask correction off ixi IXI596-IOP-1160 9402344
+factorial complete ixi {'dense_off': 4.13503242261482, 'dense_on': 4.0888348203716856, 'shared_off': 4.063049008147885, 'shared_on': 4.017020793876263} {'mask_off': 467033, 'mask_on': 465934, 'correction_dense': 299733, 'correction_shared': 298634, 'correction_gain_shared_minus_dense': -1099}
+encoded no mask correction off msd-task01 BRATS_683 4071541
+verified no mask correction off msd-task01 BRATS_683 4071541
+factorial complete msd-task01 {'dense_off': 1.0354541517323776, 'dense_on': 1.0318818697729988, 'shared_off': 0.8948920250896057, 'shared_on': 0.892704898446834} {'mask_off': 1882408, 'mask_on': 1863858, 'correction_dense': 47840, 'correction_shared': 29290, 'correction_gain_shared_minus_dense': -18550}
+factorial complete msd-task01 {'dense_off': 1.0354541517323776, 'dense_on': 1.0318818697729988, 'shared_off': 0.8948920250896057, 'shared_on': 0.892704898446834} {'mask_off': 1882408, 'mask_on': 1863858, 'correction_dense': 47840, 'correction_shared': 29290, 'correction_gain_shared_minus_dense': -18550}
+factorial complete brats {'dense_off': 2.4491898894862603, 'dense_on': 2.447120295698925, 'shared_off': 2.2859418309438473, 'shared_on': 2.2855427867383513} {'mask_off': 2186218, 'mask_on': 2163846, 'correction_dense': 27716, 'correction_shared': 5344, 'correction_gain_shared_minus_dense': -22372}
+factorial complete ixi {'dense_off': 4.13503242261482, 'dense_on': 4.0888348203716856, 'shared_off': 4.063049008147885, 'shared_on': 4.017020793876263} {'mask_off': 467033, 'mask_on': 465934, 'correction_dense': 299733, 'correction_shared': 298634, 'correction_gain_shared_minus_dense': -1099}

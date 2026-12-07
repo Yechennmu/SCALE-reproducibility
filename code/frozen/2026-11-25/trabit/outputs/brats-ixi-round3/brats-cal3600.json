@@ -1,0 +1,47 @@
+{
+  "initial_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+  "seed": 42,
+  "step": 3600,
+  "train_volumes_seen": 4004,
+  "sha256": "e20a64c29a6e19e85f33cb4aed0bfe45b0432413af02b7ba66634cb98d96b755",
+  "log": [
+    {
+      "step": 600,
+      "loss": -0.23066772520542145,
+      "train_volumes_seen": 3887,
+      "seconds": 7.429632000013953
+    },
+    {
+      "step": 1200,
+      "loss": -0.3459126949310303,
+      "train_volumes_seen": 3999,
+      "seconds": 13.966128100000788
+    },
+    {
+      "step": 1800,
+      "loss": -0.3618265688419342,
+      "train_volumes_seen": 4004,
+      "seconds": 20.68002269999124
+    },
+    {
+      "step": 2400,
+      "loss": -0.4587348401546478,
+      "train_volumes_seen": 4004,
+      "seconds": 27.375375300005544
+    },
+    {
+      "step": 3000,
+      "loss": -0.4487740099430084,
+      "train_volumes_seen": 4004,
+      "seconds": 34.12271470000269
+    },
+    {
+      "step": 3600,
+      "loss": -0.529864490032196,
+      "train_volumes_seen": 4004,
+      "seconds": 40.81723889999557
+    }
+  ],
+  "compatible": true,
+  "features": "5 target intensity planes, 5 validity maps, local mean, pyramid level, phase; no cross-modality input slots"
+}

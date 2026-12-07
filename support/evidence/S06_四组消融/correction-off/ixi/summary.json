@@ -1,0 +1,54 @@
+{
+  "dataset": "ixi",
+  "cases_expected": 3,
+  "cases_verified": 3,
+  "volumes_verified": 6,
+  "cases_matched": 3,
+  "complete": true,
+  "voxels": 51904512,
+  "bytes": {
+    "dense_off": 26828355,
+    "dense_on": 26528622,
+    "shared_off": 26361322,
+    "shared_on": 26062688
+  },
+  "bpv": {
+    "dense_off": 4.13503242261482,
+    "dense_on": 4.0888348203716856,
+    "shared_off": 4.063049008147885,
+    "shared_on": 4.017020793876263
+  },
+  "savings_bytes": {
+    "mask_off": 467033,
+    "mask_on": 465934,
+    "correction_dense": 299733,
+    "correction_shared": 298634,
+    "correction_gain_shared_minus_dense": -1099
+  },
+  "per_case": [
+    {
+      "case": "IXI417-Guys-0939",
+      "voxels": 17039360,
+      "dense_off": 8512899,
+      "dense_on": 8407444,
+      "shared_off": 8402268,
+      "shared_on": 8300397
+    },
+    {
+      "case": "IXI481-HH-2175",
+      "voxels": 17039360,
+      "dense_off": 8913112,
+      "dense_on": 8759476,
+      "shared_off": 8823440,
+      "shared_on": 8667141
+    },
+    {
+      "case": "IXI596-IOP-1160",
+      "voxels": 17825792,
+      "dense_off": 9402344,
+      "dense_on": 9361702,
+      "shared_off": 9135614,
+      "shared_on": 9095150
+    }
+  ]
+}

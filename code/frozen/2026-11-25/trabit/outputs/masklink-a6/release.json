@@ -1,0 +1,227 @@
+{
+  "version": "masklink-a6-v1",
+  "container": "MLAB0001",
+  "architecture": "MED, context-only neural intensity and scale, per-volume fit, adaptive arithmetic",
+  "code": {
+    "path": "experiments\\masklink_final_ablation\\scripts\\ablation_codec.py",
+    "sha256": "0bf730d38b26fd2104abd3d5b85d0e9c7e1fd9088d1c4e0f17c2ab0f8ddbcb98",
+    "bytes": 21519
+  },
+  "entrypoint": {
+    "path": "outputs\\masklink-a6\\codec_a6.py",
+    "sha256": "a726df6c5f5a22ed7eb0a71c22387fbd763badabaec2af7e65a7533d74f84821",
+    "bytes": 5616
+  },
+  "libraries": {
+    "stencil.dll": {
+      "path": "outputs\\trabit-masklink-round3\\stencil.dll",
+      "sha256": "f51dfabb28612ffdd1879c5ec8ba8df6dff4919fd7e8375e26afcc48436b0778",
+      "bytes": 28160
+    },
+    "range.dll": {
+      "path": "outputs\\trabit-masklink-tuning\\range.dll",
+      "sha256": "adbcdd92248f15c1b009814ea7bb23424103ac71ac39bb8a5b5b897fb1d65a8a",
+      "bytes": 105984
+    }
+  },
+  "datasets": {
+    "trabit": {
+      "config": {
+        "dataset": "trabit",
+        "m2": false,
+        "intensity": true,
+        "scale": true,
+        "adapt": "volume",
+        "entropy": "arithmetic",
+        "history": null,
+        "references": true,
+        "arm": "final",
+        "support": "independent",
+        "probability": "full"
+      },
+      "settings": {
+        "levels": 4,
+        "spacing": 1,
+        "quant_step": 8,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "edges": [
+          650,
+          1050,
+          1350
+        ],
+        "fit_stride": 2,
+        "floor": 32,
+        "spread": 0.02,
+        "huber": 1,
+        "ridge": 24,
+        "iterations": 3,
+        "native": true,
+        "raster": true,
+        "radius": 1,
+        "local_scale": 0,
+        "scale_bins": 2.4,
+        "block_guard": true,
+        "calibrator": "trabit-calibrator.pt",
+        "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+      },
+      "modalities": [
+        "T1"
+      ],
+      "assets": {
+        "calibrator": {
+          "path": "outputs\\masklink-a6\\assets\\trabit-calibrator.pt",
+          "sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+          "bytes": 435007
+        },
+        "template": {
+          "path": "outputs\\masklink-a6\\assets\\trabit-mask.packbits",
+          "sha256": "bb6778a0ff52d879260cfda03dda0ce7f64d6a45d86af734562109c7350dc2dd",
+          "bytes": 17142
+        }
+      },
+      "parameters": 213602,
+      "source_checkpoint": {
+        "path": "outputs\\trabit-masklink-round3\\calibrator-final.pt",
+        "sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+        "bytes": 435007
+      }
+    },
+    "brats": {
+      "config": {
+        "dataset": "brats",
+        "m2": false,
+        "intensity": true,
+        "scale": true,
+        "adapt": "volume",
+        "entropy": "arithmetic",
+        "history": null,
+        "references": true,
+        "arm": "cal10800",
+        "support": "independent",
+        "probability": "full"
+      },
+      "settings": {
+        "levels": 4,
+        "spacing": 1,
+        "quant_step": 8,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "edges": [
+          650,
+          1050,
+          1350
+        ],
+        "fit_stride": 2,
+        "floor": 32,
+        "spread": 0.02,
+        "huber": 1,
+        "ridge": 24,
+        "iterations": 3,
+        "native": true,
+        "raster": true,
+        "radius": 1,
+        "local_scale": 0,
+        "scale_bins": 2.4,
+        "block_guard": true,
+        "calibrator": "brats-calibrator.pt",
+        "calibrator_sha256": "0763585611871df4cd38dfbaf5a8a665f1f1780e440a8451d487f94be0d5a884"
+      },
+      "modalities": [
+        "t1",
+        "t1ce",
+        "t2",
+        "flair"
+      ],
+      "assets": {
+        "calibrator": {
+          "path": "outputs\\masklink-a6\\assets\\brats-calibrator.pt",
+          "sha256": "0763585611871df4cd38dfbaf5a8a665f1f1780e440a8451d487f94be0d5a884",
+          "bytes": 434797
+        }
+      },
+      "parameters": 213602,
+      "source_checkpoint": {
+        "path": "outputs\\brats-ixi-round3\\brats-cal10800.pt",
+        "sha256": "0763585611871df4cd38dfbaf5a8a665f1f1780e440a8451d487f94be0d5a884",
+        "bytes": 434797
+      }
+    },
+    "ixi": {
+      "config": {
+        "dataset": "ixi",
+        "m2": false,
+        "intensity": true,
+        "scale": true,
+        "adapt": "volume",
+        "entropy": "arithmetic",
+        "history": null,
+        "references": true,
+        "arm": "cal10800",
+        "support": "independent",
+        "probability": "full"
+      },
+      "settings": {
+        "levels": 4,
+        "spacing": 1,
+        "quant_step": 8,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "edges": [
+          650,
+          1050,
+          1350
+        ],
+        "fit_stride": 2,
+        "floor": 32,
+        "spread": 0.02,
+        "huber": 1,
+        "ridge": 24,
+        "iterations": 3,
+        "native": true,
+        "raster": true,
+        "radius": 1,
+        "local_scale": 0,
+        "scale_bins": 2.4,
+        "block_guard": true,
+        "calibrator": "ixi-calibrator.pt",
+        "calibrator_sha256": "852315e72722c510ccb0b5f8e803ae6a3846ac5ccbc458008ad22de471571356"
+      },
+      "modalities": [
+        "T2",
+        "PD"
+      ],
+      "assets": {
+        "calibrator": {
+          "path": "outputs\\masklink-a6\\assets\\ixi-calibrator.pt",
+          "sha256": "852315e72722c510ccb0b5f8e803ae6a3846ac5ccbc458008ad22de471571356",
+          "bytes": 434737
+        }
+      },
+      "parameters": 213602,
+      "source_checkpoint": {
+        "path": "outputs\\brats-ixi-round3\\ixi-cal10800.pt",
+        "sha256": "852315e72722c510ccb0b5f8e803ae6a3846ac5ccbc458008ad22de471571356",
+        "bytes": 434737
+      }
+    }
+  }
+}

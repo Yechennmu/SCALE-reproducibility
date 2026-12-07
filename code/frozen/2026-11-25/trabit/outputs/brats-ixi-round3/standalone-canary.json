@@ -1,0 +1,50 @@
+{
+  "case": "IXI061-Guys-0715",
+  "arm": "joint-cal10800",
+  "records": {
+    "cuda-cpu": {
+      "T2": {
+        "hash": "482a7aa2fc47a2ec7f3bc8e7660a635a54262e381953eb9b760f8dd00ed3f2bb",
+        "shape": [
+          130,
+          256,
+          256
+        ],
+        "dtype": "<i2",
+        "stream": "8732bfc71575c3d8e88357ed64848b0a8bb89aa39a89056ef3113da56da39fbf"
+      },
+      "PD": {
+        "hash": "2fb5613bfd6ad81c00e0646869abdabf6083b1cd73510a18374a1d8397d266af",
+        "shape": [
+          130,
+          256,
+          256
+        ],
+        "dtype": "<i2",
+        "stream": "8534d5511acee0d704c7722bbce480e524b3db42c7655ecdb8383817ae5753a2"
+      }
+    },
+    "cpu-cuda": {
+      "T2": {
+        "hash": "482a7aa2fc47a2ec7f3bc8e7660a635a54262e381953eb9b760f8dd00ed3f2bb",
+        "shape": [
+          130,
+          256,
+          256
+        ],
+        "dtype": "<i2",
+        "stream": "91107125aeca471c1bce18301a5d1f7c833492019ffc16d4ad1a280a63dde50a"
+      },
+      "PD": {
+        "hash": "2fb5613bfd6ad81c00e0646869abdabf6083b1cd73510a18374a1d8397d266af",
+        "shape": [
+          130,
+          256,
+          256
+        ],
+        "dtype": "<i2",
+        "stream": "acabd7e1c3806f7c77211e776820e80c4479ebcd3c0a1eb39eb2b4a89fc8cc20"
+      }
+    }
+  }
+}

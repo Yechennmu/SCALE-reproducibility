@@ -1,0 +1,113 @@
+{
+  "config": {
+    "levels": 4,
+    "spacing": 1,
+    "quant_step": 8,
+    "entropy": {
+      "history": 1023,
+      "strength": 64,
+      "mag_step": 8,
+      "scale_weight": 0,
+      "activity_bins": 8,
+      "smooth": 2
+    },
+    "edges": [
+      650,
+      1050,
+      1350
+    ],
+    "fit_stride": 2,
+    "floor": 32,
+    "spread": 0.02,
+    "huber": 1,
+    "ridge": 24,
+    "iterations": 3,
+    "native": true,
+    "raster": true,
+    "radius": 1,
+    "local_scale": 0,
+    "scale_bins": 2.4,
+    "block_guard": true,
+    "calibrator": "calibrator-final.pt",
+    "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+  },
+  "selection": "phase-final",
+  "validation_bpv": {
+    "phase-final": 1.8107521621371052,
+    "phase-fine": 1.816732391661369,
+    "phase": 1.8211547567016317,
+    "split1": 1.8393205989086672,
+    "split2": 1.8552324214611147,
+    "unsplit1": 1.8250502456823479
+  },
+  "selection_cases": [
+    607235,
+    818904,
+    192500
+  ],
+  "official": [
+    273,
+    41615,
+    62974,
+    78322,
+    87269,
+    99700,
+    105756,
+    135829,
+    142010,
+    165362,
+    300760,
+    355280,
+    378216,
+    448143,
+    459453,
+    463457,
+    474960,
+    490864,
+    539274,
+    592344,
+    599436,
+    790224,
+    809576,
+    827216,
+    864608,
+    903585,
+    938957,
+    940715,
+    957886,
+    971022
+  ],
+  "protected_validation": [
+    308293,
+    334309,
+    436960,
+    543149,
+    809737,
+    997388,
+    998530
+  ],
+  "timing_cases": [
+    809576,
+    474960,
+    105756
+  ],
+  "timing_rule": "first three official IDs by SHA-256 of TRABIT-gpu-timing-v1:<scan>",
+  "timing": "one codec process at a time, 2 torch CPU threads, warmed models, file I/O excluded",
+  "target": 1.85,
+  "split_sha256": "079903d2e743c6fb9a859a1536f9253230f4e0a2561d7f94c986a99e09c2df16",
+  "files": {
+    "volume_codec.py": "5f7df829b494f6bb63807a9cc186b2db4c0fe5ae658019f8bb9f29d90d12adda",
+    "native.py": "6c530c10b6014a8f150f72fc06dd082060c334306ecf9196e4ffd2140712b7a7",
+    "calibrator.py": "5fe1cf66c7162d78ba3e5aef2aa7f500b729fc8a9ff38dd45292ab19cd581e4f",
+    "run_codec.py": "f40fcea7fb081525635c939f7415f158b5aa37abf5f172d75220390857e3928a",
+    "slices.py": "e6a64d3223fa7b1b8857891416b6def93fbfb3ce4d758eb114ef946d1dec51a8",
+    "stencil.dll": "f51dfabb28612ffdd1879c5ec8ba8df6dff4919fd7e8375e26afcc48436b0778",
+    "stencil.cpp": "1372674ea2314173e49ac552b3ff3c3de937f4b94f4f9fb5705a1daea56f9068",
+    "calibrator-final.pt": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+  },
+  "previous_results_sha256": "4202eea5814a2c96c101aead76f5507fa477c0227a1ad1387937ecf10797003c",
+  "m2_sha256": "1c264cb1c645d23b612726e87cf748fe54e1c01fd506608c14ea220ad3cfdb94",
+  "range_sha256": "adbcdd92248f15c1b009814ea7bb23424103ac71ac39bb8a5b5b897fb1d65a8a",
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

@@ -1,0 +1,18 @@
+{
+  "settings": {
+    "split_sha256": "36c09a22a3c127d603e5ab3e8281a3e81d577d0e2ec4a0473f46fca1621a73ea",
+    "shape": [
+      20,
+      4,
+      64,
+      5,
+      32,
+      32
+    ],
+    "seed": 42,
+    "input": "CHAOS-v1.03 CT official train, raw DICOM 16-bit words",
+    "loader_sha256": "a577a4f54666f82398bf3a4ae90afd2c8ebe43fce19acfc114a8573ad457ffe3",
+    "sampler_sha256": "0b9cf7cdf7f9574d5f6692f4209dea8088d32cb691b4b875055b7c9491bfada5"
+  },
+  "bank_sha256": "914a37a4856a43b33508405971263d6cb05cf6262ca09ebc9e98dbe55c650dcf"
+}

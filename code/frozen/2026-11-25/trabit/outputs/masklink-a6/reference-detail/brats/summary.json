@@ -1,0 +1,38 @@
+{
+  "dataset": "brats",
+  "cases": [
+    "BraTS2021_00094",
+    "BraTS2021_01499",
+    "BraTS2021_01587"
+  ],
+  "voxels": 107136000,
+  "bytes": {
+    "independent": 30854877,
+    "shared": 30613333,
+    "reference": 30631471,
+    "detail": 30675185
+  },
+  "bpv": {
+    "independent": 2.303978270609319,
+    "shared": 2.2859418309438473,
+    "reference": 2.2872962216248505,
+    "detail": 2.290560409199522
+  },
+  "archive_delta_to_shared": 67865,
+  "delta_to_shared": 61852,
+  "percent_to_shared": 0.2020426851267714,
+  "archive_bpv_detail": 2.3334930555555555,
+  "parameters_added": 1700,
+  "weights_added_bytes": 6013,
+  "exactly_decoded_volumes": 12,
+  "standalone_check": {
+    "byte_identical": true,
+    "exact": true,
+    "mode": "flair"
+  },
+  "case_deltas": {
+    "BraTS2021_00094": 21487,
+    "BraTS2021_01499": 17192,
+    "BraTS2021_01587": 23173
+  }
+}

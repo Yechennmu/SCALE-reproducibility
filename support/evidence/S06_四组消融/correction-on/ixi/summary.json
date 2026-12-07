@@ -1,0 +1,40 @@
+{
+  "dataset": "ixi",
+  "cases_verified": 3,
+  "cases_expected": 3,
+  "volumes_verified": 6,
+  "cases_matched": 3,
+  "complete": true,
+  "comparison_complete": true,
+  "matched_voxels": 51904512,
+  "matched_totals": {
+    "no_mask_bytes": 26528622,
+    "shared_bytes": 26062688,
+    "no_mask_bpv": 4.0888348203716856,
+    "shared_bpv": 4.017020793876263,
+    "delta_bytes": 465934
+  },
+  "per_case": [
+    {
+      "case": "IXI417-Guys-0939",
+      "no_mask_bytes": 8407444,
+      "shared_bytes": 8300397,
+      "standalone": false,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI481-HH-2175",
+      "no_mask_bytes": 8759476,
+      "shared_bytes": 8667141,
+      "standalone": false,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI596-IOP-1160",
+      "no_mask_bytes": 9361702,
+      "shared_bytes": 9095150,
+      "standalone": false,
+      "voxels": 17825792
+    }
+  ]
+}

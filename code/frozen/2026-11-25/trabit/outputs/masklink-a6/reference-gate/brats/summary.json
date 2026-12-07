@@ -1,0 +1,53 @@
+{
+  "dataset": "brats",
+  "subjects": 3,
+  "volumes": 12,
+  "voxels": 107136000,
+  "exact_decodes_per_variant": 12,
+  "bytes": {
+    "shared": 30613333,
+    "reference": 30631471,
+    "independent": 30854877,
+    "old_model": 30896808,
+    "jpegxl": 35820454
+  },
+  "bpv": {
+    "shared": 2.2859418309438473,
+    "reference": 2.2872962216248505,
+    "independent": 2.303978270609319,
+    "old_model": 2.3071093189964156,
+    "jpegxl": 2.674765083632019
+  },
+  "archive_bpv": {
+    "independent": 2.346461917562724,
+    "shared": 2.328425477897252,
+    "reference": 2.3302285692951017
+  },
+  "gate_bytes_delta": 18138,
+  "gate_percent_delta": 0.05924869402491595,
+  "cases_improved": 0,
+  "gate_parameters": 1587,
+  "gate_weight_bytes": 6009,
+  "base_resources": 568941,
+  "timings": {
+    "shared": {
+      "encode_seconds": 342.6473234,
+      "decode_seconds": 181.9502080000002
+    },
+    "reference": {
+      "encode_seconds": 384.5699992000002,
+      "decode_seconds": 202.55929870000023
+    }
+  },
+  "standalone_check": {
+    "mode": "flair",
+    "standalone_bytes": 5803,
+    "exact": true,
+    "bitstream_identical": true
+  },
+  "cases": [
+    "BraTS2021_00094",
+    "BraTS2021_01499",
+    "BraTS2021_01587"
+  ]
+}

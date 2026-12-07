@@ -1,0 +1,63 @@
+{
+  "job": {
+    "scope": "full",
+    "dataset": "brats",
+    "case": "BraTS2021_00646",
+    "modality": "flair",
+    "sha256": "2051ec3ac531e06eb8bc5abd0006302fca5fe82f956b1ec939c0688b26b5dfc3",
+    "voxels": 8928000,
+    "original_bytes": 1544678,
+    "jpegxl_bytes": 1724713
+  },
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\full\\brats\\BraTS2021_00646\\flair.stream",
+  "stream_sha256": "477a2d3ac3b187c94da1e1dbdb973060453d3618edf1ec53ed8a69a6c08691bb",
+  "bytes": 1539325,
+  "shape": [
+    155,
+    240,
+    240
+  ],
+  "dtype": "<i2",
+  "encode_seconds": 37.47549350000918,
+  "ledger": {
+    "header_bytes": 379,
+    "mask_bytes": 25011,
+    "float_bytes": 0,
+    "coefficient_raw_bytes": 29088,
+    "coefficient_count": 14544,
+    "coefficient_bits": 16,
+    "coefficient_divisor": 128,
+    "coarse_bytes": 17642,
+    "entropy_bytes": 1484327,
+    "rounding_bytes": 43480,
+    "frames": 1117,
+    "inner_bytes": 1584480,
+    "brotli_bytes": 1514298,
+    "physical_bytes": 1539325,
+    "coarse_seconds": 0.03607259999262169,
+    "fit_seconds": 4.6820622000377625,
+    "entropy_seconds": 1.5357348999823444,
+    "brotli_seconds": 4.873215200030245,
+    "codec_seconds": 37.41114410001319,
+    "timings": {
+      "m2": 0.5768111987272277,
+      "calibrator": 20.151651099673472,
+      "features": 3.050084099289961,
+      "scale": 1.4532482994836755
+    },
+    "probability_events": null
+  },
+  "decode": {
+    "decode_seconds": 34.32318750000559,
+    "sha256": "2051ec3ac531e06eb8bc5abd0006302fca5fe82f956b1ec939c0688b26b5dfc3",
+    "dtype": "<i2",
+    "shape": [
+      155,
+      240,
+      240
+    ],
+    "stream_sha256": "477a2d3ac3b187c94da1e1dbdb973060453d3618edf1ec53ed8a69a6c08691bb"
+  },
+  "exact": true,
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec"
+}

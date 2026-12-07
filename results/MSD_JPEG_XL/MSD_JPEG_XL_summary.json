@@ -1,0 +1,44 @@
+{
+  "bytes": 1375030196,
+  "voxels": 9499392000,
+  "bpv": 1.1579942766863396,
+  "scale_saving_percent": 14.754790446798305,
+  "scale_wins": 906,
+  "verified_volumes": 1064,
+  "libjxl": "0.11.1",
+  "cases": 266,
+  "per_sequence": {
+    "flair": {
+      "bytes": 327385642,
+      "voxels": 2374848000,
+      "bpv": 1.1028432708114373,
+      "scale_saving_percent": 11.997906432316906,
+      "scale_wins": 204,
+      "verified_volumes": 266
+    },
+    "t1": {
+      "bytes": 340171282,
+      "voxels": 2374848000,
+      "bpv": 1.1459134462500338,
+      "scale_saving_percent": 17.840116203577704,
+      "scale_wins": 246,
+      "verified_volumes": 266
+    },
+    "t1ce": {
+      "bytes": 354742713,
+      "voxels": 2374848000,
+      "bpv": 1.1949993026922143,
+      "scale_saving_percent": 9.803457188985298,
+      "scale_wins": 221,
+      "verified_volumes": 266
+    },
+    "t2": {
+      "bytes": 352730559,
+      "voxels": 2374848000,
+      "bpv": 1.1882210869916727,
+      "scale_saving_percent": 19.31769087236924,
+      "scale_wins": 235,
+      "verified_volumes": 266
+    }
+  }
+}

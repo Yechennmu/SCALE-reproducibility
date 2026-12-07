@@ -1,0 +1,12 @@
+{
+  "cpu": "",
+  "os": "Windows-10-10.0.26200-SP0",
+  "ram_bytes": 33752997888,
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "threads": 2,
+  "process_concurrency": 1,
+  "core_seconds": "Warmed codec call. File I/O, model load, process start and discarded output I/O are outside this timer.",
+  "wall_seconds": "Single child from launch to process exit, including runtime startup and stream read/write.",
+  "peak_gpu_mib": "PyTorch allocator peak, excluding driver and other process resources."
+}

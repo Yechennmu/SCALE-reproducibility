@@ -1,0 +1,50 @@
+{
+  "dataset": "msd-task01",
+  "cases": [
+    "BRATS_557",
+    "BRATS_549",
+    "BRATS_683"
+  ],
+  "modalities": [
+    "t1",
+    "t1ce",
+    "t2",
+    "flair"
+  ],
+  "weights": {
+    "dataset": "msd-task01",
+    "train_cases": [
+      "BRATS_457",
+      "BRATS_306",
+      "BRATS_206",
+      "BRATS_449",
+      "BRATS_318",
+      "BRATS_218"
+    ],
+    "modalities": [
+      "t1",
+      "t1ce",
+      "t2",
+      "flair"
+    ],
+    "seed": 42,
+    "slices_per_subject": 32,
+    "sample_voxels": 946977,
+    "sha256": "9f4cfc5c0235ea6ad79cf2c25121bd609b7a69240646b4a37cc343c8a4c6e39b",
+    "stored_parameters": 432,
+    "nonzero_parameters": 277,
+    "bytes": 473,
+    "source_sha256": "68deac11cf98c82443d7a8f98ce296d0523d37a7df7736cab0ef37028ab7df90"
+  },
+  "case_selection_sha256": "cc271bc9d0ed6a64ea440c7ff112879cf002db0e321c654af0440025be6e32f4",
+  "standalone_cases": [],
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "baseline_manifest_sha256": "4a527ab28ef8e562fd7b04dd654ea0da0508a693f4581d51f8d789c106a22dd5",
+  "code": {
+    "evaluate_no_mask.py": "6af019803c7b596481e1e54b7417e8d3140c9fc4bbe6f4368c872841e8e8df30",
+    "ordered_residual.py": "be231e8d5ec7accb14013c1157e5e77c353e75dbe3b4f6869ccb08efacebf34e",
+    "reference_residual.py": "83365c684b37ef28231e1af2a69deb8930d524943ab492dba8b717aa9bcfd4e0",
+    "evaluate_ordered_residual.py": "d06740023b7de6948864ddd42b7126f8756d44f455366c0a0becc2be45c88d5a"
+  },
+  "rule": "Encode the full grid including all background zeros. No mask payload. Use the frozen residual weights and select the shorter whole-volume packet. Standalone volumes are dense and have no cross-sequence references."
+}

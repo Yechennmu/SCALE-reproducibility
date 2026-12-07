@@ -1,0 +1,78 @@
+{
+  "jpegxl": {
+    "axial/0017.npy": {
+      "bytes": 1024200,
+      "encode_seconds": 0.9919647999922745,
+      "decode_seconds": 0.1662528000306338,
+      "stream_sha256": "c01078ea1d57e838c2521cc47d6c3c561e246ba72dac3ee317b0c6f7e26e65b8",
+      "exact": true
+    },
+    "coronal/0017.npy": {
+      "bytes": 859940,
+      "encode_seconds": 0.7480328000383452,
+      "decode_seconds": 0.16200169996591285,
+      "stream_sha256": "7a1996b9590799f4621e4f7b4fc1a57d0b60377c75266315b0cb4a656dc221cb",
+      "exact": true
+    },
+    "sagittal/0017.npy": {
+      "bytes": 1280164,
+      "encode_seconds": 0.9441260999883525,
+      "decode_seconds": 0.19402319996152073,
+      "stream_sha256": "78e362b6d7621e66b02615427c8270d0ce6b92adc1e3bb9e5a5e31de2a74aa93",
+      "exact": true
+    },
+    "axial/0685.npy": {
+      "bytes": 1045828,
+      "encode_seconds": 1.0976534999790601,
+      "decode_seconds": 0.20696969999698922,
+      "stream_sha256": "a44c6cff9bbeb8035a51144b4325cda9adf875a61fe0a8ee6f52ddde235d9f63",
+      "exact": true
+    },
+    "coronal/0685.npy": {
+      "bytes": 682492,
+      "encode_seconds": 0.7516632999759167,
+      "decode_seconds": 0.13586969999596477,
+      "stream_sha256": "87e6b1b9ae85fd6d3aada69cfc2ba361d6406fd15e19560f3faf9710e8b7a8b9",
+      "exact": true
+    },
+    "sagittal/0685.npy": {
+      "bytes": 1044100,
+      "encode_seconds": 0.6788767000543885,
+      "decode_seconds": 0.14686519996030256,
+      "stream_sha256": "e2682d81e2e33ebb97a9dd509fcad52afdbe32ffb9be9f315e673aa001778424",
+      "exact": true
+    },
+    "CT-2/study_1033.nii": {
+      "bytes": 6217510,
+      "encode_seconds": 6.520387800002936,
+      "decode_seconds": 0.951902600005269,
+      "stream_sha256": "705d0b23d0c45c2fc5c4415bc256cbde89c4acb93981df9863a71458f9db37bc",
+      "exact": true
+    },
+    "CT-2/study_1063.nii": {
+      "bytes": 5809503,
+      "encode_seconds": 4.662410099990666,
+      "decode_seconds": 0.6374109000316821,
+      "stream_sha256": "afe044c12f9574286f79249e8618c3d9f70c4ca0adf10f6e81b3013b654113c4",
+      "exact": true
+    }
+  },
+  "spatial": {
+    "study_1033": {
+      "constant_voxels": 2250080,
+      "constant_on_xy_perimeter": 76640,
+      "perimeter_connected_constant": 2250080,
+      "central_xy_voxels": 2621440,
+      "central_xy_constant_voxels": 0,
+      "xy_perimeter_voxels": 81760
+    },
+    "study_1063": {
+      "constant_voxels": 2137576,
+      "constant_on_xy_perimeter": 72808,
+      "perimeter_connected_constant": 2137576,
+      "central_xy_voxels": 2490368,
+      "central_xy_constant_voxels": 0,
+      "xy_perimeter_voxels": 77672
+    }
+  }
+}

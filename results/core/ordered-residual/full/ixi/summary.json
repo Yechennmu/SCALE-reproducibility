@@ -1,0 +1,749 @@
+{
+  "dataset": "ixi",
+  "scope": "full",
+  "complete": true,
+  "cases_verified": 117,
+  "cases_expected": 117,
+  "volumes_verified": 234,
+  "voxels": 1990787072,
+  "active_volumes": 116,
+  "encode_seconds": 18291.484881400036,
+  "decode_seconds": 7837.880385200023,
+  "bytes": {
+    "final": 882493611,
+    "shared_a6": 894925921,
+    "independent": 910286389,
+    "original": 906001839,
+    "jpegxl": 939041758
+  },
+  "bpv": {
+    "final": 3.546310395168168,
+    "shared_a6": 3.5962697712354843,
+    "independent": 3.657995982806945,
+    "original": 3.640778470958445,
+    "jpegxl": 3.773549753089817
+  },
+  "delta_to_shared": -12432310,
+  "archive_delta_to_shared": -12432193,
+  "shared_resource_bytes": 568881,
+  "incremental_weight_bytes": 117,
+  "final_archive_bpv": 3.5485969199623173,
+  "per_case": [
+    {
+      "case": "IXI064-Guys-0743",
+      "bytes": 7382661,
+      "off_bytes": 7499698,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI081-Guys-0855",
+      "bytes": 6319403,
+      "off_bytes": 6424301,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI410-Guys-0958",
+      "bytes": 6846696,
+      "off_bytes": 6943646,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI450-Guys-1093",
+      "bytes": 7526940,
+      "off_bytes": 7669413,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI244-Guys-0841",
+      "bytes": 6806710,
+      "off_bytes": 6882677,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI156-Guys-0837",
+      "bytes": 6915059,
+      "off_bytes": 7032659,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI040-Guys-0724",
+      "bytes": 6376223,
+      "off_bytes": 6476265,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI360-Guys-0912",
+      "bytes": 6999914,
+      "off_bytes": 7101061,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI651-Guys-1118",
+      "bytes": 7200685,
+      "off_bytes": 7315533,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI550-Guys-1069",
+      "bytes": 7440564,
+      "off_bytes": 7555901,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI480-Guys-1033",
+      "bytes": 6836356,
+      "off_bytes": 6931071,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI394-Guys-0940",
+      "bytes": 7367513,
+      "off_bytes": 7502570,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI196-Guys-0805",
+      "bytes": 6777012,
+      "off_bytes": 6869056,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI185-Guys-0795",
+      "bytes": 7178771,
+      "off_bytes": 7306166,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI151-Guys-0793",
+      "bytes": 7344847,
+      "off_bytes": 7471013,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI050-Guys-0711",
+      "bytes": 6559102,
+      "off_bytes": 6713513,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI139-Guys-0815",
+      "bytes": 7098852,
+      "off_bytes": 7200600,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI560-Guys-1070",
+      "bytes": 7741398,
+      "off_bytes": 7879850,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI025-Guys-0852",
+      "bytes": 7120222,
+      "off_bytes": 7221970,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI264-Guys-0854",
+      "bytes": 7776822,
+      "off_bytes": 7845193,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI207-Guys-0809",
+      "bytes": 7449142,
+      "off_bytes": 7550808,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI186-Guys-0796",
+      "bytes": 6870099,
+      "off_bytes": 6976610,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI044-Guys-0712",
+      "bytes": 6298495,
+      "off_bytes": 6427133,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI350-Guys-0908",
+      "bytes": 7163070,
+      "off_bytes": 7291921,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI311-Guys-0885",
+      "bytes": 7445738,
+      "off_bytes": 7561855,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI403-Guys-0965",
+      "bytes": 7741914,
+      "off_bytes": 7851352,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI055-Guys-0730",
+      "bytes": 6806958,
+      "off_bytes": 6917992,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI562-Guys-1131",
+      "bytes": 7185608,
+      "off_bytes": 7265866,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI045-Guys-0713",
+      "bytes": 6671318,
+      "off_bytes": 6766712,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI100-Guys-0747",
+      "bytes": 7119263,
+      "off_bytes": 7230719,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI417-Guys-0939",
+      "bytes": 8300397,
+      "off_bytes": 8402268,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI084-Guys-0741",
+      "bytes": 6221704,
+      "off_bytes": 6330896,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI037-Guys-0704",
+      "bytes": 6411166,
+      "off_bytes": 6545009,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI029-Guys-0829",
+      "bytes": 6726453,
+      "off_bytes": 6831595,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI592-Guys-1085",
+      "bytes": 7350643,
+      "off_bytes": 7467640,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI042-Guys-0725",
+      "bytes": 6194563,
+      "off_bytes": 6312444,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI348-Guys-0910",
+      "bytes": 7067763,
+      "off_bytes": 7142917,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI549-Guys-1046",
+      "bytes": 7267644,
+      "off_bytes": 7344765,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI533-Guys-1066",
+      "bytes": 5400693,
+      "off_bytes": 5442683,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI058-Guys-0726",
+      "bytes": 7147724,
+      "off_bytes": 7279859,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI085-Guys-0759",
+      "bytes": 6150933,
+      "off_bytes": 6264027,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI512-Guys-1054",
+      "bytes": 7164695,
+      "off_bytes": 7303744,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI060-Guys-0709",
+      "bytes": 6805403,
+      "off_bytes": 6910116,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI229-Guys-0980",
+      "bytes": 7374356,
+      "off_bytes": 7502351,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI298-Guys-0861",
+      "bytes": 6730891,
+      "off_bytes": 6829216,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI496-Guys-1045",
+      "bytes": 7017420,
+      "off_bytes": 7131378,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI031-Guys-0797",
+      "bytes": 6677655,
+      "off_bytes": 6762863,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI413-Guys-0955",
+      "bytes": 7050654,
+      "off_bytes": 7129036,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI046-Guys-0824",
+      "bytes": 6515953,
+      "off_bytes": 6593728,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI370-Guys-0921",
+      "bytes": 8058527,
+      "off_bytes": 8193519,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI068-Guys-0756",
+      "bytes": 6579750,
+      "off_bytes": 6694816,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI144-Guys-0788",
+      "bytes": 5947017,
+      "off_bytes": 6038683,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI555-Guys-1074",
+      "bytes": 7675176,
+      "off_bytes": 7801456,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI622-Guys-1102",
+      "bytes": 6776917,
+      "off_bytes": 6916242,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI075-Guys-0754",
+      "bytes": 5649918,
+      "off_bytes": 5743975,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI629-Guys-1095",
+      "bytes": 7850634,
+      "off_bytes": 7977102,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI134-Guys-0780",
+      "bytes": 6809451,
+      "off_bytes": 6932205,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI287-Guys-0863",
+      "bytes": 6459738,
+      "off_bytes": 6544662,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI490-Guys-1018",
+      "bytes": 7061576,
+      "off_bytes": 7164037,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI408-Guys-0962",
+      "bytes": 7194386,
+      "off_bytes": 7280717,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI023-Guys-0699",
+      "bytes": 6143176,
+      "off_bytes": 6228700,
+      "voxels": 15728640
+    },
+    {
+      "case": "IXI375-Guys-0925",
+      "bytes": 6818133,
+      "off_bytes": 6932913,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI459-Guys-0992",
+      "bytes": 6814154,
+      "off_bytes": 6894223,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI138-Guys-0746",
+      "bytes": 5938233,
+      "off_bytes": 6032265,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI262-HH-1861",
+      "bytes": 7924698,
+      "off_bytes": 8038770,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI253-HH-1694",
+      "bytes": 8006918,
+      "off_bytes": 8126311,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI481-HH-2175",
+      "bytes": 8667141,
+      "off_bytes": 8823440,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI094-HH-1355",
+      "bytes": 8592381,
+      "off_bytes": 8752111,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI586-HH-2451",
+      "bytes": 7960847,
+      "off_bytes": 8086907,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI605-HH-2598",
+      "bytes": 6975383,
+      "off_bytes": 7101411,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI202-HH-1526",
+      "bytes": 7192036,
+      "off_bytes": 7296804,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI059-HH-1284",
+      "bytes": 7814352,
+      "off_bytes": 7942442,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI148-HH-1453",
+      "bytes": 7735445,
+      "off_bytes": 7867459,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI168-HH-1607",
+      "bytes": 7820812,
+      "off_bytes": 7965423,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI146-HH-1389",
+      "bytes": 7552029,
+      "off_bytes": 7694886,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI387-HH-2101",
+      "bytes": 8853226,
+      "off_bytes": 8915496,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI440-HH-2127",
+      "bytes": 8046524,
+      "off_bytes": 8177137,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI385-HH-2078",
+      "bytes": 8851676,
+      "off_bytes": 9002586,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI537-HH-2378",
+      "bytes": 8974307,
+      "off_bytes": 9103385,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI354-HH-2024",
+      "bytes": 8438602,
+      "off_bytes": 8585299,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI546-HH-2450",
+      "bytes": 7913160,
+      "off_bytes": 8040667,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI599-HH-2659",
+      "bytes": 8236738,
+      "off_bytes": 8384925,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI633-HH-2689",
+      "bytes": 7799225,
+      "off_bytes": 7925735,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI559-HH-2394",
+      "bytes": 9115624,
+      "off_bytes": 9235222,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI296-HH-1970",
+      "bytes": 6715158,
+      "off_bytes": 6834716,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI525-HH-2413",
+      "bytes": 8677424,
+      "off_bytes": 8815825,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI313-HH-2241",
+      "bytes": 8490593,
+      "off_bytes": 8671944,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI242-HH-1722",
+      "bytes": 8128972,
+      "off_bytes": 8251876,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI451-HH-2212",
+      "bytes": 7811536,
+      "off_bytes": 7947163,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI226-HH-1618",
+      "bytes": 7499104,
+      "off_bytes": 7615386,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI173-HH-1590",
+      "bytes": 8063247,
+      "off_bytes": 8180061,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI072-HH-2324",
+      "bytes": 8242225,
+      "off_bytes": 8353734,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI067-HH-1356",
+      "bytes": 7996741,
+      "off_bytes": 8158755,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI280-HH-1860",
+      "bytes": 8186722,
+      "off_bytes": 8304266,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI567-HH-2536",
+      "bytes": 7989505,
+      "off_bytes": 8088097,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI444-HH-2270",
+      "bytes": 7820129,
+      "off_bytes": 7957728,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI638-HH-2786",
+      "bytes": 8558080,
+      "off_bytes": 8701229,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI515-HH-2377",
+      "bytes": 8760706,
+      "off_bytes": 8888190,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI631-HH-2651",
+      "bytes": 8408647,
+      "off_bytes": 8510401,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI105-HH-1471",
+      "bytes": 7689196,
+      "off_bytes": 7815589,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI083-HH-1357",
+      "bytes": 7650471,
+      "off_bytes": 7793159,
+      "voxels": 17039360
+    },
+    {
+      "case": "IXI232-IOP-0898",
+      "bytes": 8689059,
+      "off_bytes": 8715723,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI464-IOP-1029",
+      "bytes": 9469976,
+      "off_bytes": 9510130,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI314-IOP-0889",
+      "bytes": 9355921,
+      "off_bytes": 9393545,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI231-IOP-0866",
+      "bytes": 9090718,
+      "off_bytes": 9154601,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI463-IOP-1043",
+      "bytes": 9537516,
+      "off_bytes": 9618267,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI469-IOP-1136",
+      "bytes": 9308695,
+      "off_bytes": 9339191,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI574-IOP-1156",
+      "bytes": 9447528,
+      "off_bytes": 9513811,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI434-IOP-1010",
+      "bytes": 8375519,
+      "off_bytes": 8429847,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI307-IOP-0872",
+      "bytes": 9622214,
+      "off_bytes": 9687628,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI541-IOP-1146",
+      "bytes": 8870829,
+      "off_bytes": 8934796,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI596-IOP-1160",
+      "bytes": 9095150,
+      "off_bytes": 9135614,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI345-IOP-0928",
+      "bytes": 10378308,
+      "off_bytes": 10447284,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI474-IOP-1138",
+      "bytes": 8284385,
+      "off_bytes": 8335356,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI478-IOP-1142",
+      "bytes": 9581356,
+      "off_bytes": 9634172,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI425-IOP-0988",
+      "bytes": 8251430,
+      "off_bytes": 8281671,
+      "voxels": 17825792
+    },
+    {
+      "case": "IXI014-HH-1236",
+      "bytes": 2254576,
+      "off_bytes": 2254576,
+      "voxels": 3735552
+    }
+  ],
+  "groups": {
+    "paired": {
+      "cases": 116,
+      "voxels": 1987051520,
+      "bytes": 880239035,
+      "bpv": 3.5439002004336557
+    },
+    "standalone": {
+      "cases": 1,
+      "voxels": 3735552,
+      "bytes": 2254576,
+      "bpv": 4.82836485745614
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "dataset": "ixi",
+  "case": "IXI596-IOP-1160",
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\no-mask-ablation\\correction-off\\ixi\\IXI596-IOP-1160.stream",
+  "bytes": 9402344,
+  "sha256": "eea430aa312120dcaf21a7fe6938a2b820ef60cf10f46bb66e4a84d56db6e993",
+  "source": [
+    {
+      "sha256": "2e608a7265a61cd73e2de575b18ec88affba10ea61975b4b4f210de159bdfa6b",
+      "shape": [
+        136,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 8912896,
+      "independent_bytes": 4538565,
+      "independent_sha256": "aace4f30b18af85f297439ab7914d5c4e8332563e52570b55acded828fd1818f",
+      "original_bytes": 4541551,
+      "jpegxl_bytes": 4834663
+    },
+    {
+      "sha256": "6fa3d3cdd7348d59304e7abbec060d8a0de22d6beb6037346c04eb32f67bcb2d",
+      "shape": [
+        136,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 8912896,
+      "independent_bytes": 4675763,
+      "independent_sha256": "504585ed8370ec5d513e6b883fb3ff614026412fd4c4b1d236b62e3341ee3a52",
+      "original_bytes": 4669922,
+      "jpegxl_bytes": 5016500
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "T2",
+      "active": false,
+      "reused": true,
+      "mask_bytes": 0,
+      "bytes": 4626960,
+      "sha256": "7f550656aaf4ea93891889168618ba00ba902f6dcef8dda85cbee7706dabcdc6"
+    },
+    {
+      "mode": "PD",
+      "active": false,
+      "reused": false,
+      "mask_bytes": 0,
+      "bytes": 4775368,
+      "sha256": "05106329d0026e969691319de1345ce4576d783fddd5b6fc70d4025bcc61b166"
+    }
+  ],
+  "protocol_sha256": "084452831185b3b704ca094393e29b69a906532c4685d236cc4438ef8b563187",
+  "encode_seconds": 64.30529259999821
+}

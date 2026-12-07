@@ -1,0 +1,126 @@
+{
+  "split_sha256": "20d2193caa0eaab82767ea7e6ae80455c0f5477fdbb3bc8bca4199e7c54cd93c",
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "initialization": "Calibrator() with fresh seeded parameters",
+  "pretrained_checkpoint": null,
+  "steps": 4200,
+  "seed": 42,
+  "batch_size": 24,
+  "expected_train_volumes": 3384,
+  "patches_per_level_per_volume": 2,
+  "sampling_level_probabilities": [
+    0.73,
+    0.2,
+    0.055,
+    0.015
+  ],
+  "optimizer": "AdamW, 1e-3 to 8e-5 cosine decay, weight decay 1e-4",
+  "loss": "Quantized Laplace proxy with auxiliary L1, inherited from MaskLink A6 IXI refit",
+  "checkpoint_selection": "Fixed final training step, chosen before evaluation.",
+  "diagnostic_profile": {
+    "arm": "M1",
+    "fit_cases": 1128,
+    "parameters": 213602,
+    "normalization": [
+      44,
+      89.0
+    ],
+    "normalization_sha256": "0525b9b23a1da6ff1add726eafe83eb3f52af707f40a3ab6dc298aa58e7336fd"
+  },
+  "sha256": "ef017316433d71adac32379b813ddd7d5383b8c9472f83f3936682818cd1cb47",
+  "history": [
+    {
+      "step": 1,
+      "loss": 0.31661832332611084,
+      "train_volumes_seen": 24,
+      "seconds": 0.04237670003203675
+    },
+    {
+      "step": 300,
+      "loss": 1.6043237447738647,
+      "train_volumes_seen": 3384,
+      "seconds": 8.901509299990721
+    },
+    {
+      "step": 600,
+      "loss": -0.5509912371635437,
+      "train_volumes_seen": 3384,
+      "seconds": 16.11666180001339
+    },
+    {
+      "step": 900,
+      "loss": -0.8822163939476013,
+      "train_volumes_seen": 3384,
+      "seconds": 22.474199299991596
+    },
+    {
+      "step": 1200,
+      "loss": -0.9456235766410828,
+      "train_volumes_seen": 3384,
+      "seconds": 32.066962100041565
+    },
+    {
+      "step": 1500,
+      "loss": -0.9592711329460144,
+      "train_volumes_seen": 3384,
+      "seconds": 47.74735379999038
+    },
+    {
+      "step": 1800,
+      "loss": -1.0576833486557007,
+      "train_volumes_seen": 3384,
+      "seconds": 59.88498770003207
+    },
+    {
+      "step": 2100,
+      "loss": -1.0620712041854858,
+      "train_volumes_seen": 3384,
+      "seconds": 74.39552740001818
+    },
+    {
+      "step": 2400,
+      "loss": -1.0985785722732544,
+      "train_volumes_seen": 3384,
+      "seconds": 87.31596919998992
+    },
+    {
+      "step": 2700,
+      "loss": -1.1253741979599,
+      "train_volumes_seen": 3384,
+      "seconds": 98.12402029999066
+    },
+    {
+      "step": 3000,
+      "loss": -1.128695011138916,
+      "train_volumes_seen": 3384,
+      "seconds": 107.1428979000193
+    },
+    {
+      "step": 3300,
+      "loss": -1.1532707214355469,
+      "train_volumes_seen": 3384,
+      "seconds": 114.63095399999293
+    },
+    {
+      "step": 3600,
+      "loss": -1.1487239599227905,
+      "train_volumes_seen": 3384,
+      "seconds": 124.4662996000261
+    },
+    {
+      "step": 3900,
+      "loss": -1.1639292240142822,
+      "train_volumes_seen": 3384,
+      "seconds": 135.50548649998382
+    },
+    {
+      "step": 4200,
+      "loss": -1.1751198768615723,
+      "train_volumes_seen": 3384,
+      "seconds": 150.10039310000138
+    }
+  ],
+  "initial_parameter_sha256": "7b76e5de9c631fdc2adcd39d6bbd859844361b86d030dd865ae53d6055a93bd0",
+  "final_parameter_sha256": "e5f8aa030e9bf97474728fcd2555c37fc8b1da0a37b03042947680446e1b5344",
+  "train_volumes_seen": 3384
+}

@@ -1,0 +1,6601 @@
+{
+  "choices": [
+    {
+      "levels": 2,
+      "coarse_mode": "minimum",
+      "mixed_bytes": 808468,
+      "reset_bytes": 810037,
+      "default_geometry_mixed_bytes": 808503,
+      "coarse_bytes": {
+        "jpeg-ls": 84102,
+        "zstd-1": 88937,
+        "zstd-9": 87582,
+        "zstd-19": 87300,
+        "minimum": 82450
+      }
+    },
+    {
+      "levels": 3,
+      "coarse_mode": "minimum",
+      "mixed_bytes": 800315,
+      "reset_bytes": 802106,
+      "default_geometry_mixed_bytes": 800357,
+      "coarse_bytes": {
+        "jpeg-ls": 30017,
+        "zstd-1": 27812,
+        "zstd-9": 26971,
+        "zstd-19": 26407,
+        "minimum": 26357
+      }
+    },
+    {
+      "levels": 4,
+      "coarse_mode": "minimum",
+      "mixed_bytes": 797594,
+      "reset_bytes": 799459,
+      "default_geometry_mixed_bytes": 797650,
+      "coarse_bytes": {
+        "jpeg-ls": 14164,
+        "zstd-1": 9577,
+        "zstd-9": 9313,
+        "zstd-19": 9118,
+        "minimum": 9107
+      }
+    },
+    {
+      "levels": 5,
+      "coarse_mode": "minimum",
+      "mixed_bytes": 797937,
+      "reset_bytes": 799810,
+      "default_geometry_mixed_bytes": 797995,
+      "coarse_bytes": {
+        "jpeg-ls": 9961,
+        "zstd-1": 4479,
+        "zstd-9": 4214,
+        "zstd-19": 4365,
+        "minimum": 4189
+      }
+    },
+    {
+      "levels": 6,
+      "coarse_mode": "minimum",
+      "mixed_bytes": 799579,
+      "reset_bytes": 801455,
+      "default_geometry_mixed_bytes": 799638,
+      "coarse_bytes": {
+        "jpeg-ls": 8490,
+        "zstd-1": 2979,
+        "zstd-9": 2972,
+        "zstd-19": 2983,
+        "minimum": 2943
+      }
+    }
+  ],
+  "best": {
+    "levels": 4,
+    "coarse_mode": "minimum",
+    "mixed_bytes": 797594,
+    "reset_bytes": 799459,
+    "default_geometry_mixed_bytes": 797650,
+    "coarse_bytes": {
+      "jpeg-ls": 14164,
+      "zstd-1": 9577,
+      "zstd-9": 9313,
+      "zstd-19": 9118,
+      "minimum": 9107
+    }
+  },
+  "geometry": {
+    "mixed": [
+      [
+        [
+          "pair",
+          4,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "mad",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "mad",
+          4,
+          1
+        ],
+        [
+          "pair",
+          4,
+          1
+        ]
+      ]
+    ],
+    "reset": [
+      [
+        [
+          "pair",
+          8,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          8,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "range",
+          20,
+          2
+        ],
+        [
+          "range",
+          12,
+          1
+        ]
+      ]
+    ]
+  },
+  "rice": {
+    "mixed": {
+      "phases": [
+        [
+          [
+            0.67,
+            0.8,
+            4,
+            7
+          ],
+          [
+            0.65,
+            0.525,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0.65,
+            0.8250000000000001,
+            0,
+            8
+          ],
+          [
+            0.63,
+            0.6749999999999999,
+            0,
+            7
+          ]
+        ],
+        [
+          [
+            0.8,
+            1.35,
+            0,
+            9
+          ],
+          [
+            0.7799999999999999,
+            0.825,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0.8,
+            1.7,
+            0,
+            9
+          ],
+          [
+            0.8,
+            0.8925,
+            0,
+            9
+          ]
+        ]
+      ]
+    },
+    "reset": {
+      "phases": [
+        [
+          [
+            0.0,
+            0.527,
+            4,
+            7
+          ],
+          [
+            0.0,
+            0.43124999999999997,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.62,
+            0,
+            9
+          ],
+          [
+            0.0,
+            0.8,
+            4,
+            7
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.9562499999999999,
+            0,
+            8
+          ],
+          [
+            0.0,
+            0.825,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.28,
+            0,
+            9
+          ],
+          [
+            0.0,
+            0.28,
+            0,
+            9
+          ]
+        ]
+      ]
+    }
+  },
+  "phases": [
+    {
+      "level": 0,
+      "stage": "A",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 204725,
+            "params": [
+              0.67,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 205557,
+            "params": [
+              0.0,
+              0.45,
+              4,
+              7
+            ],
+            "combinations": 68
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 204690,
+            "params": [
+              0.67,
+              0.8,
+              4,
+              7
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 205959,
+            "params": [
+              0.0,
+              0.8925,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 204713,
+            "params": [
+              0.67,
+              0.713,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205539,
+            "params": [
+              0.0,
+              0.527,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 204868,
+            "params": [
+              0.68,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205885,
+            "params": [
+              0.0,
+              0.3825,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 204924,
+            "params": [
+              0.68,
+              0.527,
+              0,
+              8
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 206376,
+            "params": [
+              0.0,
+              0.3825,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 205557,
+            "params": [
+              0.0,
+              0.45,
+              4,
+              7
+            ],
+            "combinations": 67
+          },
+          "reset": {
+            "bytes": 205557,
+            "params": [
+              0.0,
+              0.45,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 205300,
+            "params": [
+              0.55,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 205557,
+            "params": [
+              0.0,
+              0.45,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 205487,
+            "params": [
+              0.43000000000000005,
+              0.45,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205557,
+            "params": [
+              0.0,
+              0.45,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 205202,
+            "params": [
+              0.67,
+              0.45,
+              4,
+              8
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 205885,
+            "params": [
+              0.0,
+              0.3825,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 204693,
+            "params": [
+              0.55,
+              0.3825,
+              4,
+              7
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 205965,
+            "params": [
+              0.0,
+              0.527,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 204882,
+            "params": [
+              0.68,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 206494,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 206390,
+            "params": [
+              0.8,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 206737,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              6
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 204698,
+            "params": [
+              0.67,
+              1.35,
+              4,
+              7
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 205978,
+            "params": [
+              0.0,
+              1.4449999999999998,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 204699,
+            "params": [
+              0.67,
+              1.05,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205542,
+            "params": [
+              0.0,
+              0.8,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 204725,
+            "params": [
+              0.68,
+              0.8925,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205648,
+            "params": [
+              0.0,
+              0.68,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 205293,
+            "params": [
+              0.68,
+              0.68,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205987,
+            "params": [
+              0.0,
+              0.527,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 204690,
+            "params": [
+              0.67,
+              0.8,
+              4,
+              7
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 205959,
+            "params": [
+              0.0,
+              0.8925,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 204713,
+            "params": [
+              0.67,
+              0.713,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 205539,
+            "params": [
+              0.0,
+              0.527,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        }
+      }
+    },
+    {
+      "level": 0,
+      "stage": "B",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 352085,
+            "params": [
+              0.65,
+              0.525,
+              4,
+              5
+            ],
+            "combinations": 249
+          },
+          "reset": {
+            "bytes": 352199,
+            "params": [
+              0.0,
+              0.43124999999999997,
+              4,
+              5
+            ],
+            "combinations": 69
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 353263,
+            "params": [
+              0.55,
+              0.3825,
+              4,
+              6
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 354407,
+            "params": [
+              0.0,
+              0.3825,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 352784,
+            "params": [
+              0.55,
+              0.28,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 353805,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 352516,
+            "params": [
+              0.55,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 354906,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 352523,
+            "params": [
+              0.67,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 355985,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 353678,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 58
+          },
+          "reset": {
+            "bytes": 353678,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 353398,
+            "params": [
+              0.37,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 353678,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 353657,
+            "params": [
+              0.13,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 353678,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 354320,
+            "params": [
+              0.67,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 354906,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 354019,
+            "params": [
+              0.13,
+              0.23800000000000002,
+              4,
+              6
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 354443,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 356627,
+            "params": [
+              1.0,
+              0.23800000000000002,
+              4,
+              6
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 359312,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              6
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 360857,
+            "params": [
+              0.8,
+              0.23800000000000002,
+              0,
+              6
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 361180,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              6
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 353102,
+            "params": [
+              0.43000000000000005,
+              0.527,
+              4,
+              6
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 354417,
+            "params": [
+              0.0,
+              0.527,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 352880,
+            "params": [
+              0.55,
+              0.3825,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 354065,
+            "params": [
+              0.0,
+              0.3825,
+              4,
+              6
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 352807,
+            "params": [
+              0.55,
+              0.3825,
+              4,
+              8
+            ],
+            "combinations": 247
+          },
+          "reset": {
+            "bytes": 353384,
+            "params": [
+              0.0,
+              0.28,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 353329,
+            "params": [
+              0.37,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 220
+          },
+          "reset": {
+            "bytes": 353693,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 352085,
+            "params": [
+              0.65,
+              0.525,
+              4,
+              5
+            ],
+            "combinations": 249
+          },
+          "reset": {
+            "bytes": 352199,
+            "params": [
+              0.0,
+              0.43124999999999997,
+              4,
+              5
+            ],
+            "combinations": 69
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 352085,
+            "params": [
+              0.65,
+              0.525,
+              4,
+              5
+            ],
+            "combinations": 249
+          },
+          "reset": {
+            "bytes": 352199,
+            "params": [
+              0.0,
+              0.43124999999999997,
+              4,
+              5
+            ],
+            "combinations": 69
+          }
+        }
+      }
+    },
+    {
+      "level": 1,
+      "stage": "A",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 57781,
+            "params": [
+              0.65,
+              0.8250000000000001,
+              0,
+              8
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 57863,
+            "params": [
+              0.67,
+              0.9199999999999999,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58258,
+            "params": [
+              0.0,
+              1.4449999999999998,
+              4,
+              8
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 57821,
+            "params": [
+              0.67,
+              0.8,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58261,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              10
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 57853,
+            "params": [
+              0.68,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58255,
+            "params": [
+              0.0,
+              0.527,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 57872,
+            "params": [
+              0.68,
+              0.68,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58334,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 57931,
+            "params": [
+              0.55,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 58078,
+            "params": [
+              0.55,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 57966,
+            "params": [
+              0.67,
+              0.62,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58255,
+            "params": [
+              0.0,
+              0.527,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 57861,
+            "params": [
+              0.67,
+              0.3825,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58315,
+            "params": [
+              0.0,
+              0.8925,
+              4,
+              8
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 57879,
+            "params": [
+              0.67,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58248,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 58206,
+            "params": [
+              0.68,
+              0.23800000000000002,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58576,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              8
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 57878,
+            "params": [
+              0.67,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58264,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              4,
+              8
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 57858,
+            "params": [
+              0.55,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58342,
+            "params": [
+              0.0,
+              0.8925,
+              0,
+              10
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 57807,
+            "params": [
+              0.67,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58230,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 57991,
+            "params": [
+              0.67,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 58353,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 57781,
+            "params": [
+              0.65,
+              0.8250000000000001,
+              0,
+              8
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 57781,
+            "params": [
+              0.65,
+              0.8250000000000001,
+              0,
+              8
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 58147,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        }
+      }
+    },
+    {
+      "level": 1,
+      "stage": "B",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 106982,
+            "params": [
+              0.63,
+              0.6749999999999999,
+              0,
+              7
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 107239,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 60
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 106996,
+            "params": [
+              0.55,
+              0.9199999999999999,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107387,
+            "params": [
+              0.0,
+              1.1475,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 107035,
+            "params": [
+              0.55,
+              0.68,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107222,
+            "params": [
+              0.0,
+              0.8,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 107079,
+            "params": [
+              0.67,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107399,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 107106,
+            "params": [
+              0.55,
+              0.5175,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107485,
+            "params": [
+              0.0,
+              0.45,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 107239,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 59
+          },
+          "reset": {
+            "bytes": 107239,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 107201,
+            "params": [
+              0.37,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107239,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 107208,
+            "params": [
+              0.13,
+              0.5175,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107239,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 107295,
+            "params": [
+              0.55,
+              0.5175,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107399,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 107022,
+            "params": [
+              0.37,
+              0.3825,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107392,
+            "params": [
+              0.0,
+              0.68,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 107082,
+            "params": [
+              0.55,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107342,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 107575,
+            "params": [
+              0.55,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107644,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 107017,
+            "params": [
+              0.55,
+              1.35,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107384,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 107049,
+            "params": [
+              0.55,
+              1.05,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107240,
+            "params": [
+              0.0,
+              1.1475,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 106998,
+            "params": [
+              0.67,
+              1.05,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107259,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 107327,
+            "params": [
+              0.67,
+              0.8,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107440,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              7
+            ],
+            "combinations": 59
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 106982,
+            "params": [
+              0.63,
+              0.6749999999999999,
+              0,
+              7
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 107239,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              7
+            ],
+            "combinations": 60
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 107035,
+            "params": [
+              0.55,
+              0.68,
+              0,
+              7
+            ],
+            "combinations": 221
+          },
+          "reset": {
+            "bytes": 107222,
+            "params": [
+              0.0,
+              0.8,
+              4,
+              7
+            ],
+            "combinations": 67
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "stage": "A",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 15618,
+            "params": [
+              0.73,
+              0.9,
+              0,
+              9
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 15727,
+            "params": [
+              0.0,
+              0.9562499999999999,
+              0,
+              8
+            ],
+            "combinations": 60
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 15628,
+            "params": [
+              0.68,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15864,
+            "params": [
+              0.0,
+              1.2075,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 15640,
+            "params": [
+              0.67,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15781,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 15630,
+            "params": [
+              0.8,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15763,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 15635,
+            "params": [
+              0.8,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15774,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 15773,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 15773,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 15700,
+            "params": [
+              0.68,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15773,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 15736,
+            "params": [
+              0.43000000000000005,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15773,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 15699,
+            "params": [
+              0.55,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15763,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 15643,
+            "params": [
+              0.67,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15870,
+            "params": [
+              0.0,
+              0.713,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 15644,
+            "params": [
+              0.67,
+              0.322,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15773,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 15713,
+            "params": [
+              0.68,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15742,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 15625,
+            "params": [
+              0.8,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15872,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 15626,
+            "params": [
+              0.8,
+              1.35,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15809,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 15611,
+            "params": [
+              0.8,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15798,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 15715,
+            "params": [
+              0.68,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15803,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 15611,
+            "params": [
+              0.8,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 15798,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 15618,
+            "params": [
+              0.73,
+              0.9,
+              0,
+              9
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 15727,
+            "params": [
+              0.0,
+              0.9562499999999999,
+              0,
+              8
+            ],
+            "combinations": 60
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "stage": "B",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 30089,
+            "params": [
+              0.7799999999999999,
+              0.825,
+              0,
+              8
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 30195,
+            "params": [
+              0.0,
+              0.825,
+              0,
+              8
+            ],
+            "combinations": 60
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 30208,
+            "params": [
+              0.8,
+              0.8,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30745,
+            "params": [
+              0.0,
+              1.05,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 30152,
+            "params": [
+              0.8,
+              0.8,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30363,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 30115,
+            "params": [
+              0.68,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30288,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 30125,
+            "params": [
+              0.67,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30320,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 30279,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 30279,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 30237,
+            "params": [
+              0.55,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30279,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 30238,
+            "params": [
+              0.37,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30279,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 30233,
+            "params": [
+              0.55,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30288,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 30225,
+            "params": [
+              0.55,
+              0.3825,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30724,
+            "params": [
+              0.0,
+              0.527,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 30142,
+            "params": [
+              0.55,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30287,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 30263,
+            "params": [
+              0.68,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30300,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 30249,
+            "params": [
+              0.8,
+              1.1475,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30760,
+            "params": [
+              0.0,
+              1.7,
+              4,
+              9
+            ],
+            "combinations": 58
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 30191,
+            "params": [
+              0.68,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30413,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 30156,
+            "params": [
+              0.68,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30331,
+            "params": [
+              0.0,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 30301,
+            "params": [
+              0.55,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 30359,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 30089,
+            "params": [
+              0.7799999999999999,
+              0.825,
+              0,
+              8
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 30195,
+            "params": [
+              0.0,
+              0.825,
+              0,
+              8
+            ],
+            "combinations": 60
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 30089,
+            "params": [
+              0.7799999999999999,
+              0.825,
+              0,
+              8
+            ],
+            "combinations": 222
+          },
+          "reset": {
+            "bytes": 30195,
+            "params": [
+              0.0,
+              0.825,
+              0,
+              8
+            ],
+            "combinations": 60
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "stage": "A",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 4174,
+            "params": [
+              0.67,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 4201,
+            "params": [
+              0.0,
+              1.29375,
+              0,
+              9
+            ],
+            "combinations": 60
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 4172,
+            "params": [
+              0.67,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4244,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 4168,
+            "params": [
+              0.67,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4211,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 4174,
+            "params": [
+              0.68,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4206,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 4174,
+            "params": [
+              0.68,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4205,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 4210,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 4210,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 4181,
+            "params": [
+              0.8,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4210,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 4191,
+            "params": [
+              0.88,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 4210,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 4181,
+            "params": [
+              0.92,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4206,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 4173,
+            "params": [
+              0.68,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4275,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 4174,
+            "params": [
+              0.68,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4201,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 4189,
+            "params": [
+              0.67,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4200,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 4163,
+            "params": [
+              0.8,
+              1.7,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4279,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 4169,
+            "params": [
+              0.68,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4219,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 4171,
+            "params": [
+              0.67,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4206,
+            "params": [
+              0.0,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 4180,
+            "params": [
+              0.8,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4202,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 4163,
+            "params": [
+              0.8,
+              1.7,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4279,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        "reset": {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 4189,
+            "params": [
+              0.67,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 4200,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "stage": "B",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 8129,
+            "params": [
+              0.67,
+              0.8,
+              0,
+              10
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 8164,
+            "params": [
+              0.0,
+              0.765,
+              0,
+              9
+            ],
+            "combinations": 60
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 8126,
+            "params": [
+              0.8,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8222,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 8131,
+            "params": [
+              0.67,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8179,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 8129,
+            "params": [
+              0.8,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8172,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 8138,
+            "params": [
+              0.55,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8183,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 8171,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 8171,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 8154,
+            "params": [
+              0.43000000000000005,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8171,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 8158,
+            "params": [
+              0.25,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8171,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 8158,
+            "params": [
+              0.8,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8172,
+            "params": [
+              0.0,
+              0.68,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 8138,
+            "params": [
+              0.67,
+              0.3825,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8225,
+            "params": [
+              0.0,
+              0.713,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 8131,
+            "params": [
+              0.67,
+              0.322,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8163,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 8153,
+            "params": [
+              1.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 8166,
+            "params": [
+              0.0,
+              0.23800000000000002,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 8129,
+            "params": [
+              0.8,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8230,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 8130,
+            "params": [
+              0.8,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8185,
+            "params": [
+              0.0,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 8133,
+            "params": [
+              0.68,
+              1.1475,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8173,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 8164,
+            "params": [
+              0.68,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8173,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 8126,
+            "params": [
+              0.8,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8222,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        "reset": {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 8131,
+            "params": [
+              0.67,
+              0.322,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 8163,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      }
+    },
+    {
+      "level": 4,
+      "stage": "A",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              0.68,
+              0.9199999999999999,
+              0,
+              10
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 1025,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 1019,
+            "params": [
+              0.88,
+              0.8925,
+              0,
+              10
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 1033,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              0.68,
+              0.9199999999999999,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1020,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 1016,
+            "params": [
+              0.43000000000000005,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1029,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 1019,
+            "params": [
+              0.43000000000000005,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1030,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 1025,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 1025,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 1022,
+            "params": [
+              0.88,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 1025,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 1025,
+            "params": [
+              0.13,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1025,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 1022,
+            "params": [
+              1.0,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 1029,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              0.88,
+              0.3825,
+              0,
+              10
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 1036,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              0.88,
+              0.3825,
+              0,
+              10
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 1024,
+            "params": [
+              0.0,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 1019,
+            "params": [
+              0.8,
+              0.28,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1025,
+            "params": [
+              0.0,
+              0.3825,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              1.0,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 1031,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              0.55,
+              1.35,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1022,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 1019,
+            "params": [
+              0.55,
+              1.35,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1026,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 1021,
+            "params": [
+              0.92,
+              0.8925,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1029,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 1016,
+            "params": [
+              0.43000000000000005,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1029,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        "reset": {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 1018,
+            "params": [
+              0.68,
+              0.9199999999999999,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 1020,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      }
+    },
+    {
+      "level": 4,
+      "stage": "B",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 2005,
+            "params": [
+              0.13,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 2011,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 2006,
+            "params": [
+              0.67,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2020,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 2007,
+            "params": [
+              0.8,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2012,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 2008,
+            "params": [
+              0.68,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2014,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 2009,
+            "params": [
+              0.37,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2014,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 2011,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 2011,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 2009,
+            "params": [
+              0.25,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2011,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 2009,
+            "params": [
+              0.13,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2011,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 2011,
+            "params": [
+              0.68,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2014,
+            "params": [
+              0.0,
+              0.62,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 2006,
+            "params": [
+              0.68,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2024,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 2007,
+            "params": [
+              0.13,
+              0.28,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2009,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              10
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 2007,
+            "params": [
+              0.68,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2010,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 2007,
+            "params": [
+              0.55,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2016,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 2005,
+            "params": [
+              0.43000000000000005,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2014,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 2007,
+            "params": [
+              0.13,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2010,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 2010,
+            "params": [
+              0.55,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2013,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 2005,
+            "params": [
+              0.13,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 204
+          },
+          "reset": {
+            "bytes": 2011,
+            "params": [
+              0.0,
+              0.8,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        "reset": {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 2007,
+            "params": [
+              0.13,
+              0.28,
+              0,
+              10
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 2009,
+            "params": [
+              0.0,
+              0.28,
+              0,
+              10
+            ],
+            "combinations": 53
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "stage": "A",
+      "framing": 960,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.88,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 192
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.88,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 269,
+            "params": [
+              0.0,
+              1.9549999999999998,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.88,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 272,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.68,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.68,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 265,
+            "params": [
+              1.0,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 266,
+            "params": [
+              1.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 265,
+            "params": [
+              1.0,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.88,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 265,
+            "params": [
+              0.0,
+              1.7,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.55,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 268,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.55,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 268,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.68,
+              1.9549999999999998,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.92,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 272,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.92,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 272,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 266,
+            "params": [
+              0.55,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.88,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 192
+          },
+          "reset": {
+            "bytes": 275,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        "reset": {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 264,
+            "params": [
+              0.88,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 265,
+            "params": [
+              0.0,
+              1.7,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "stage": "B",
+      "framing": 1120,
+      "candidates": [
+        {
+          "geometry": [
+            "pair",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              0.88,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 192
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 54
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              1.0,
+              1.05,
+              0,
+              10
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 551,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              0.68,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 549,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              0.68,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            28,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              0.68,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            0
+          ],
+          "mixed": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            2
+          ],
+          "mixed": {
+            "bytes": 551,
+            "params": [
+              0.43000000000000005,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            12,
+            3
+          ],
+          "mixed": {
+            "bytes": 551,
+            "params": [
+              0.68,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              0.9199999999999999,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "pair",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 547,
+            "params": [
+              0.92,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 544,
+            "params": [
+              0.92,
+              0.3825,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 556,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 544,
+            "params": [
+              0.68,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 546,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "range",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 544,
+            "params": [
+              0.68,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 546,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 546,
+            "params": [
+              1.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 556,
+            "params": [
+              0.0,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            8,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              0.68,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 549,
+            "params": [
+              0.0,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 545,
+            "params": [
+              0.68,
+              1.5525,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              1.05,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        {
+          "geometry": [
+            "mad",
+            20,
+            2
+          ],
+          "mixed": {
+            "bytes": 548,
+            "params": [
+              0.88,
+              1.2075,
+              0,
+              9
+            ],
+            "combinations": 191
+          },
+          "reset": {
+            "bytes": 557,
+            "params": [
+              0.0,
+              1.35,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      ],
+      "winner": {
+        "mixed": {
+          "geometry": [
+            "range",
+            4,
+            1
+          ],
+          "mixed": {
+            "bytes": 544,
+            "params": [
+              0.92,
+              0.3825,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 556,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        },
+        "reset": {
+          "geometry": [
+            "range",
+            12,
+            1
+          ],
+          "mixed": {
+            "bytes": 544,
+            "params": [
+              0.68,
+              0.45,
+              0,
+              9
+            ],
+            "combinations": 203
+          },
+          "reset": {
+            "bytes": 546,
+            "params": [
+              0.0,
+              0.5175,
+              0,
+              9
+            ],
+            "combinations": 53
+          }
+        }
+      }
+    }
+  ],
+  "slices": [
+    [
+      192500,
+      15
+    ],
+    [
+      192500,
+      36
+    ],
+    [
+      192500,
+      57
+    ],
+    [
+      192500,
+      79
+    ],
+    [
+      192500,
+      100
+    ],
+    [
+      192500,
+      121
+    ],
+    [
+      192500,
+      142
+    ],
+    [
+      308293,
+      15
+    ],
+    [
+      308293,
+      36
+    ],
+    [
+      308293,
+      57
+    ],
+    [
+      308293,
+      79
+    ],
+    [
+      308293,
+      100
+    ],
+    [
+      308293,
+      121
+    ],
+    [
+      308293,
+      142
+    ],
+    [
+      334309,
+      15
+    ],
+    [
+      334309,
+      36
+    ],
+    [
+      334309,
+      57
+    ],
+    [
+      334309,
+      79
+    ],
+    [
+      334309,
+      100
+    ],
+    [
+      334309,
+      121
+    ],
+    [
+      334309,
+      142
+    ],
+    [
+      436960,
+      15
+    ],
+    [
+      436960,
+      36
+    ],
+    [
+      436960,
+      57
+    ],
+    [
+      436960,
+      79
+    ],
+    [
+      436960,
+      100
+    ],
+    [
+      436960,
+      121
+    ],
+    [
+      436960,
+      142
+    ],
+    [
+      543149,
+      15
+    ],
+    [
+      543149,
+      36
+    ],
+    [
+      543149,
+      57
+    ],
+    [
+      543149,
+      79
+    ],
+    [
+      543149,
+      100
+    ],
+    [
+      543149,
+      121
+    ],
+    [
+      543149,
+      142
+    ],
+    [
+      607235,
+      15
+    ],
+    [
+      607235,
+      36
+    ],
+    [
+      607235,
+      57
+    ],
+    [
+      607235,
+      79
+    ],
+    [
+      607235,
+      100
+    ],
+    [
+      607235,
+      121
+    ],
+    [
+      607235,
+      142
+    ],
+    [
+      809737,
+      15
+    ],
+    [
+      809737,
+      36
+    ],
+    [
+      809737,
+      57
+    ],
+    [
+      809737,
+      79
+    ],
+    [
+      809737,
+      100
+    ],
+    [
+      809737,
+      121
+    ],
+    [
+      809737,
+      142
+    ],
+    [
+      818904,
+      15
+    ],
+    [
+      818904,
+      36
+    ],
+    [
+      818904,
+      57
+    ],
+    [
+      818904,
+      79
+    ],
+    [
+      818904,
+      100
+    ],
+    [
+      818904,
+      121
+    ],
+    [
+      818904,
+      142
+    ],
+    [
+      997388,
+      15
+    ],
+    [
+      997388,
+      36
+    ],
+    [
+      997388,
+      57
+    ],
+    [
+      997388,
+      79
+    ],
+    [
+      997388,
+      100
+    ],
+    [
+      997388,
+      121
+    ],
+    [
+      997388,
+      142
+    ],
+    [
+      998530,
+      15
+    ],
+    [
+      998530,
+      36
+    ],
+    [
+      998530,
+      57
+    ],
+    [
+      998530,
+      79
+    ],
+    [
+      998530,
+      100
+    ],
+    [
+      998530,
+      121
+    ],
+    [
+      998530,
+      142
+    ]
+  ],
+  "initial": {
+    "name": "width-final-1",
+    "settings": {
+      "width": 64,
+      "lr": 0.0003,
+      "steps": 8000,
+      "smoothness": 0.5,
+      "initial_sha256": "7946263375bdd45738664b48d88e1e8c9c779d5e1c5af550dc51ef245c63ef59",
+      "schedule_sha256": "9528a7585862e79b7ec3990a7acc06f02a498b4ad0ad99dd564863a0507c6023"
+    },
+    "best": {
+      "step": 8000,
+      "updates": 8000,
+      "mixed_bytes": 919185,
+      "independent_bytes": 930438,
+      "objective": 3687993
+    },
+    "measurements": [
+      {
+        "step": 0,
+        "updates": 0,
+        "mixed_bytes": 921248,
+        "independent_bytes": 931732,
+        "objective": 3695476
+      },
+      {
+        "step": 1600,
+        "updates": 1600,
+        "mixed_bytes": 928097,
+        "independent_bytes": 936566,
+        "objective": 3720857
+      },
+      {
+        "step": 3200,
+        "updates": 3200,
+        "mixed_bytes": 921003,
+        "independent_bytes": 931708,
+        "objective": 3694717
+      },
+      {
+        "step": 4800,
+        "updates": 4800,
+        "mixed_bytes": 919971,
+        "independent_bytes": 930957,
+        "objective": 3690870
+      },
+      {
+        "step": 6400,
+        "updates": 6400,
+        "mixed_bytes": 919400,
+        "independent_bytes": 930577,
+        "objective": 3688777
+      },
+      {
+        "step": 8000,
+        "updates": 8000,
+        "mixed_bytes": 919185,
+        "independent_bytes": 930438,
+        "objective": 3687993
+      }
+    ],
+    "checkpoint": "width-final-1.pt",
+    "sha256": "a92a208721018400f7f8f94b9a7a5cf3c6e1241ee00b0b6f4088214497250b4f",
+    "seconds": 185.28857390000485
+  }
+}

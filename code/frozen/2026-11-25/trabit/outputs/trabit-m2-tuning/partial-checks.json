@@ -1,0 +1,44 @@
+[
+  {
+    "scan_id": 273,
+    "layer": 12,
+    "exact": true,
+    "bytes_read": 3726,
+    "decoded_slices": 6
+  },
+  {
+    "scan_id": 41615,
+    "layer": 17,
+    "exact": true,
+    "bytes_read": 12501,
+    "decoded_slices": 11
+  },
+  {
+    "scan_id": 62974,
+    "layer": 22,
+    "exact": true,
+    "bytes_read": 28882,
+    "decoded_slices": 16
+  },
+  {
+    "scan_id": 78322,
+    "layer": 27,
+    "exact": true,
+    "bytes_read": 53720,
+    "decoded_slices": 21
+  },
+  {
+    "scan_id": 87269,
+    "layer": 32,
+    "exact": true,
+    "bytes_read": 80240,
+    "decoded_slices": 26
+  },
+  {
+    "scan_id": 99700,
+    "layer": 37,
+    "exact": true,
+    "bytes_read": 121708,
+    "decoded_slices": 31
+  }
+]

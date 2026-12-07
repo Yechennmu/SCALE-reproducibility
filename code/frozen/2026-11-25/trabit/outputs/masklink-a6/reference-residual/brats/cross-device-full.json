@@ -1,0 +1,10 @@
+{
+  "dataset": "brats",
+  "case": "BraTS2021_00094",
+  "stream_sha256": "b32a3eb30577e277e2c3d69c9accd0ba21874e82351af2865d253b7e52cdc313",
+  "encode": "cuda",
+  "decode": "cpu",
+  "exact": true,
+  "volumes": 4,
+  "seconds": 199.51404659999935
+}

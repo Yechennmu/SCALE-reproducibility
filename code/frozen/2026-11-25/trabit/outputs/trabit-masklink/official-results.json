@@ -1,0 +1,1291 @@
+{
+  "volumes": 30,
+  "voxels": 193290240,
+  "slices": 5280,
+  "summary": {
+    "masklink": {
+      "bytes": 47091398,
+      "bpv": 1.9490440076022462,
+      "bytes_with_resources": 48019515,
+      "bpv_with_resources": 1.9874574111967578,
+      "verified_volumes": 30,
+      "encode_seconds": 1889.9900705000618,
+      "decode_seconds": 1732.9361066999263,
+      "encode_ms_per_slice": 357.95266486743594,
+      "decode_ms_per_slice": 328.2075959658951,
+      "saving_bytes_vs_jpegxl": 3831517,
+      "saving_percent_vs_jpegxl": 7.52415096425646,
+      "saving_with_resources_bytes_vs_jpegxl": 2903400,
+      "saving_with_resources_percent_vs_jpegxl": 5.70155891507782,
+      "volumes_smaller_than_jpegxl": 30,
+      "saving_bytes_vs_previous": 2719277,
+      "saving_percent_vs_previous": 5.45922535681358,
+      "saving_with_resources_bytes_vs_previous": 2613805,
+      "saving_with_resources_percent_vs_previous": 5.162223215858653,
+      "volumes_smaller_than_previous": 30,
+      "volumes_below_2_bpv": 25,
+      "below_2_bpv": true,
+      "below_2_bpv_with_resources": true
+    },
+    "jpegxl": {
+      "bytes": 50922915,
+      "bpv": 2.1076248857676414,
+      "bytes_with_resources": 50922915,
+      "bpv_with_resources": 2.1076248857676414,
+      "verified_volumes": 30,
+      "encode_seconds": 66.06578959999024,
+      "decode_seconds": 17.459040999936406,
+      "encode_ms_per_slice": 12.512460151513302,
+      "decode_ms_per_slice": 3.3066365530182584
+    },
+    "previous": {
+      "bytes": 49810675,
+      "bpv": 2.061590900813202,
+      "bytes_with_resources": 50633320,
+      "bpv_with_resources": 2.0956389727696547,
+      "verified_volumes": 30,
+      "encode_seconds": null,
+      "decode_seconds": 1726.099275000015,
+      "encode_ms_per_slice": null,
+      "decode_ms_per_slice": 326.9127414772756
+    },
+    "previous_brotli_bytes": 49448959
+  },
+  "shared_resources": {
+    "checkpoint_bytes": 822645,
+    "arithmetic_dll_bytes": 105472
+  },
+  "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+  "cases": [
+    {
+      "scan_id": 273,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1514609,
+          "bpv": 1.8806234603464718,
+          "sha256": "f2e519831d838e3124ab667ae9302dc186b58b2ebb73397dceb9841f9d28e1a3",
+          "decoded_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "encode_seconds": 75.17371799997636,
+          "decode_seconds": 61.2683793999895,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1640910,
+          "bpv": 2.0374458637952957,
+          "sha256": "7707eb76188ec6443ed36a87cd543570663ea8c6f202742cac0949da31d381f3",
+          "decoded_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "encode_seconds": 2.2396455999987666,
+          "decode_seconds": 0.4725261999992654,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1607460,
+          "bpv": 1.9959124682136047,
+          "sha256": "9fb2db84985571ef30a7a00ba430ab161e15378472a21c6cc5972e9fb92b8898",
+          "decoded_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "encode_seconds": null,
+          "decode_seconds": 59.75958909999463,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1595432
+    },
+    {
+      "scan_id": 41615,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1564982,
+          "bpv": 1.943169401621106,
+          "sha256": "b7e0543f5a9d3f361eda7692ab94fffd8041f000fef87c4d1f489f7280878e55",
+          "decoded_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+          "encode_seconds": 74.70612630000687,
+          "decode_seconds": 61.23841090002679,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1686303,
+          "bpv": 2.0938083578353464,
+          "sha256": "19615512efd8fc396112bf89aa0dde3a9d0951cffa39b3410b0968727c2721b5",
+          "decoded_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+          "encode_seconds": 2.2162001999968197,
+          "decode_seconds": 0.6141931999882217,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1645251,
+          "bpv": 2.0428358928003814,
+          "sha256": "055bd059847dfe172a559fbf78b6a6277473efbdff235cd7e3c342a6e383a569",
+          "decoded_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+          "encode_seconds": null,
+          "decode_seconds": 59.7106974000053,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1633262
+    },
+    {
+      "scan_id": 62974,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1539592,
+          "bpv": 1.9116437539732993,
+          "sha256": "ca06a17ab7223d9e3197a16530382f1f7e4998982ca234e943d82c0c3fcef14a",
+          "decoded_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+          "encode_seconds": 74.75998699999764,
+          "decode_seconds": 61.33791679999558,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1667332,
+          "bpv": 2.0702529005085823,
+          "sha256": "e27f18feb15237091c281e677898ec9f981d592a83aeabffe3b6f9ea1627cf1a",
+          "decoded_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+          "encode_seconds": 2.2578271999955177,
+          "decode_seconds": 0.4706194000027608,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1629968,
+          "bpv": 2.0238596630642087,
+          "sha256": "b33186575467bbaba0a01aa94eaba4395cd67b960ac208784d9072acaa89e29a",
+          "decoded_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+          "encode_seconds": null,
+          "decode_seconds": 59.76502170000458,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1617696
+    },
+    {
+      "scan_id": 78322,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1617986,
+          "bpv": 2.008982140019072,
+          "sha256": "66b98a575e2bedcfb5b57f2319137951701dfc1a5bdeea7f6044d715288c8791",
+          "decoded_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+          "encode_seconds": 74.72892930000671,
+          "decode_seconds": 61.31257010000991,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1750808,
+          "bpv": 2.173901382708201,
+          "sha256": "0926151f0e7843572e344d771cca9d738273d21eb44304055584a8e80317124f",
+          "decoded_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+          "encode_seconds": 2.2406978999788407,
+          "decode_seconds": 0.48475110001163557,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1714138,
+          "bpv": 2.128369854577241,
+          "sha256": "b96773201d507f4805a6079c662e62a2dc86914f364283bd370f102542631eda",
+          "decoded_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+          "encode_seconds": null,
+          "decode_seconds": 59.28692400001455,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1701651
+    },
+    {
+      "scan_id": 87269,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1544450,
+          "bpv": 1.9176757191671965,
+          "sha256": "c6707b8c2662486415dff67fee12f1ceeec9e676a8ff6e364860f12d3b3bfc0f",
+          "decoded_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+          "encode_seconds": 75.01987930000178,
+          "decode_seconds": 61.19883879998815,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1671178,
+          "bpv": 2.0750283097584235,
+          "sha256": "5f74f70245769fd00f4e73434fcca66cce4c8dbd83e28982bcbb5fe942c991b7",
+          "decoded_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+          "encode_seconds": 2.244263200002024,
+          "decode_seconds": 0.509680599992862,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1627362,
+          "bpv": 2.0206239073426575,
+          "sha256": "0468903880eb8f5fd378a2dd728b05b368c3ce521f38389a4b1ebde66b068ba1",
+          "decoded_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+          "encode_seconds": null,
+          "decode_seconds": 59.59649709999212,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1615326
+    },
+    {
+      "scan_id": 99700,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1583314,
+          "bpv": 1.9659314407183726,
+          "sha256": "97c7d217465c04324c3e48c9e7b40413ae968ad1f28aada3dd5bcb84a106c260",
+          "decoded_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+          "encode_seconds": 74.5594698000059,
+          "decode_seconds": 61.2925226999796,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1721230,
+          "bpv": 2.1371756794342023,
+          "sha256": "8cfd252e654958d3c83c23686d6a65f2fd422612dc9aa2542ef82a57f6833733",
+          "decoded_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+          "encode_seconds": 2.219776499987347,
+          "decode_seconds": 0.5280066999839619,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1682478,
+          "bpv": 2.0890590233630006,
+          "sha256": "52616f9e5fa98ccb73df7904d6d14aea578ea200e2836c5630ae5a84c5122f83",
+          "decoded_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+          "encode_seconds": null,
+          "decode_seconds": 59.981478600006085,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1670589
+    },
+    {
+      "scan_id": 105756,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1546330,
+          "bpv": 1.9200100325810554,
+          "sha256": "eebea98bd49367704cdf5cd913d2d13a24b0099ef4d3d57ab07101fe5cb3ea65",
+          "decoded_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+          "encode_seconds": 74.68934869999066,
+          "decode_seconds": 61.23052939999616,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1668110,
+          "bpv": 2.0712189089319772,
+          "sha256": "7e41dd309bfe50c84ae74d4afeff62184d3a54dd9ec3eb9179f89dc9854b271f",
+          "decoded_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+          "encode_seconds": 2.29153290000977,
+          "decode_seconds": 0.5133265000185929,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1632183,
+          "bpv": 2.0266099312619197,
+          "sha256": "ed82f460ed91a6119a621c26ccad57311171133ee6cbf7463a9b30831f84116d",
+          "decoded_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+          "encode_seconds": null,
+          "decode_seconds": 59.79249459999846,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1620317
+    },
+    {
+      "scan_id": 135829,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1571709,
+          "bpv": 1.9515220220120788,
+          "sha256": "2b8b0811770dcccd2df3dacc87874cc96ac28e24106c0ea2d75a3f9e99200244",
+          "decoded_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+          "encode_seconds": 63.30658299999777,
+          "decode_seconds": 61.09390569999232,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1689644,
+          "bpv": 2.097956730769231,
+          "sha256": "b64700b1a0832d52ad84bf8706ce3b412cb383372da4d1e8f0ef8ffe282a21f5",
+          "decoded_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+          "encode_seconds": 2.17358420000528,
+          "decode_seconds": 0.7159750999999233,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1654967,
+          "bpv": 2.0548998231881757,
+          "sha256": "42de029f631e5d2979148218f78566ffbcbe1ba0802f6ce08412d42eb8089e06",
+          "decoded_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+          "encode_seconds": null,
+          "decode_seconds": 58.94956460001413,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1642746
+    },
+    {
+      "scan_id": 142010,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1533914,
+          "bpv": 1.9045936308010172,
+          "sha256": "3b52ef270c73812194af3418e043ccc52b581d3dad2cbd1dcf941ba3303a841a",
+          "decoded_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+          "encode_seconds": 63.25925790000474,
+          "decode_seconds": 61.57736210001167,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1661211,
+          "bpv": 2.062652723696758,
+          "sha256": "d357e71013a2249b32fc38f79f109317fc93412c2f85a7cc7295800bac87c522",
+          "decoded_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+          "encode_seconds": 2.2349173999973573,
+          "decode_seconds": 0.5673137000121642,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1625715,
+          "bpv": 2.0185788997933884,
+          "sha256": "2a9820e61edea8c59155f34bdd4166ab45fee34612fce9f52f10f594befa3284",
+          "decoded_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+          "encode_seconds": null,
+          "decode_seconds": 59.08725940002478,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1613755
+    },
+    {
+      "scan_id": 165362,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1580967,
+          "bpv": 1.9630172739192626,
+          "sha256": "e86324b39fa16563d1635fddf4cd0aae815406935fad59ab5c22a0f5e1a28777",
+          "decoded_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+          "encode_seconds": 63.21536360000027,
+          "decode_seconds": 61.409999499999685,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1708327,
+          "bpv": 2.121154591147489,
+          "sha256": "699ef37773cd8f6c775cb00aa10cab3de1e7a9712fe5ccf0fb6a88772e480e06",
+          "decoded_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+          "encode_seconds": 2.2373282000189647,
+          "decode_seconds": 0.6487058999773581,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1665181,
+          "bpv": 2.067582098299428,
+          "sha256": "8c44f1ef4b704bb1d80becfdd654f123c9622554dcb7c2e4b7d1b522141b2699",
+          "decoded_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+          "encode_seconds": null,
+          "decode_seconds": 59.31328000000212,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1653204
+    },
+    {
+      "scan_id": 300760,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1630619,
+          "bpv": 2.024667981166561,
+          "sha256": "2217ccb99f99cf83b55c7ea888293ae06538d1ba69732c04599dc74b26746f55",
+          "decoded_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+          "encode_seconds": 63.29062289997819,
+          "decode_seconds": 61.90652050002245,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1747709,
+          "bpv": 2.1700534905435473,
+          "sha256": "aef0a7589ffffdb44bed2a1e5ea2b253146f2d3401da1199582cd172c757028e",
+          "decoded_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+          "encode_seconds": 2.232824500009883,
+          "decode_seconds": 0.5607263999991119,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1713754,
+          "bpv": 2.1278930586458995,
+          "sha256": "3d9abd38d0545b8d2f5b0b9be8c73a516a747c0a68bb2655a642abb2e963d418",
+          "decoded_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+          "encode_seconds": null,
+          "decode_seconds": 59.186118099984014,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1701894
+    },
+    {
+      "scan_id": 355280,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1565774,
+          "bpv": 1.9441527932294977,
+          "sha256": "55b19eafbd668cd89b81d9c472a20873087fdf659cf6cc5975aacc94cf437c15",
+          "decoded_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+          "encode_seconds": 62.8217963000061,
+          "decode_seconds": 61.74503569997614,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1684955,
+          "bpv": 2.092134605451367,
+          "sha256": "4a51c2138f8fc3bf6f6d1ddf28efa494fa1240b87965d9454f1f13b8992ca7dc",
+          "decoded_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+          "encode_seconds": 2.2207162999839056,
+          "decode_seconds": 0.5843094000010751,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1648127,
+          "bpv": 2.046406895661157,
+          "sha256": "125ab818fbcd5de8ea50cf4c47cbc3bd2c864093cebad004e7b481c59a6127ad",
+          "decoded_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+          "encode_seconds": null,
+          "decode_seconds": 59.32010949999676,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1635717
+    },
+    {
+      "scan_id": 378216,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1537848,
+          "bpv": 1.909478305785124,
+          "sha256": "1705e26bc376425e195ac3cddc260303e79d0cc01281d718eb36c58c1ac8b810",
+          "decoded_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+          "encode_seconds": 63.12736870002118,
+          "decode_seconds": 61.73994219998713,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1668104,
+          "bpv": 2.07121145899555,
+          "sha256": "1bdd77dec39895960a956697668caeee62c7f2e0e002629d7da39c690fa47261",
+          "decoded_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+          "encode_seconds": 2.2387824000034016,
+          "decode_seconds": 0.5655092000088189,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1630932,
+          "bpv": 2.025056619516847,
+          "sha256": "cb8cc0cf958a645a9a5d2dd2a23a8ecb8ae5c53874b5ea23b70c4785b55dddfa",
+          "decoded_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+          "encode_seconds": null,
+          "decode_seconds": 59.2601650999859,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1618874
+    },
+    {
+      "scan_id": 448143,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1624153,
+          "bpv": 2.016639433010172,
+          "sha256": "372c5efb4b43b9d08b68c888c70702230bee23f78ed64073ef6379fe8a20f546",
+          "decoded_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+          "encode_seconds": 63.166854900016915,
+          "decode_seconds": 62.13613269999041,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1754524,
+          "bpv": 2.178515376668786,
+          "sha256": "4858f4141959405cb587116be26047aba4989f0ebb4f1c5aea8fe6660df24483",
+          "decoded_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+          "encode_seconds": 2.20448050001869,
+          "decode_seconds": 0.7944028000056278,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1721106,
+          "bpv": 2.137021714081373,
+          "sha256": "53c48b5961409eb3685c380ff14166837939f3ea46b21c33ccbc54826bba56f2",
+          "decoded_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+          "encode_seconds": null,
+          "decode_seconds": 58.53879500000039,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1708888
+    },
+    {
+      "scan_id": 459453,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1564377,
+          "bpv": 1.9424181996980292,
+          "sha256": "78be0cb9b4938b3e2d3b07d0e4b7ad15138d16de0cdf566b04c37ae121f7d6b4",
+          "decoded_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+          "encode_seconds": 63.46859609999228,
+          "decode_seconds": 58.96533969999291,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1695207,
+          "bpv": 2.104864063493325,
+          "sha256": "bc32136d61aa63639ce2c6817a43e62c4925e4aa6ff7d2a23bce9ea2a20ac009",
+          "decoded_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+          "encode_seconds": 2.2106480000074953,
+          "decode_seconds": 0.4684172999986913,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1652303,
+          "bpv": 2.0515920514144947,
+          "sha256": "30fcfcd34df65f3c4666033b73031cafc2486e8a52b731e32216c20b4b20bffe",
+          "decoded_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+          "encode_seconds": null,
+          "decode_seconds": 59.223888500011526,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1640297
+    },
+    {
+      "scan_id": 463457,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1549355,
+          "bpv": 1.92376604219644,
+          "sha256": "cdc61c2b05bc82ea92dd6ad3b2edbde84bb9ce3e80adecd820aa0c28b570eb92",
+          "decoded_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+          "encode_seconds": 62.74629900002037,
+          "decode_seconds": 59.00467269998626,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1672686,
+          "bpv": 2.076900727113795,
+          "sha256": "a157be1d853d54851bf2ae67d162ff9d5958b8c37ca44b46f442dd5a168b7c18",
+          "decoded_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+          "encode_seconds": 2.3223023999889847,
+          "decode_seconds": 0.6706281999940984,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1642440,
+          "bpv": 2.039345597584234,
+          "sha256": "683d8f9b6951f2502b1eab16ba0cfb3d66a8f01289aa44f156baf5049d2b0d75",
+          "decoded_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+          "encode_seconds": null,
+          "decode_seconds": 59.191864099993836,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1630573
+    },
+    {
+      "scan_id": 474960,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1563892,
+          "bpv": 1.9418159965034965,
+          "sha256": "b5723bb4b9402cda9455162452673a4dd7ef4bd027f4c5208a39e1b06f86b1be",
+          "decoded_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+          "encode_seconds": 62.598249799979385,
+          "decode_seconds": 58.29249389999313,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1689180,
+          "bpv": 2.0973806023521933,
+          "sha256": "dc3370235db271323aec8f391d389c9f4412a58014fd10e4d560241496271bd5",
+          "decoded_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+          "encode_seconds": 2.234715300000971,
+          "decode_seconds": 0.7583685999852605,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1650457,
+          "bpv": 2.0492999543070565,
+          "sha256": "6902c90bd5f616a8a7ec5ed3bc7386c79f720d563f7aabb36fe5bc1a88640430",
+          "decoded_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+          "encode_seconds": null,
+          "decode_seconds": 58.757263699983014,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1638477
+    },
+    {
+      "scan_id": 490864,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1579183,
+          "bpv": 1.960802159488239,
+          "sha256": "756c41d6f9cac1cb6123a6615cf7d1e5948fdae3d19a9e2ad77213df811e140e",
+          "decoded_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+          "encode_seconds": 62.7452014000155,
+          "decode_seconds": 58.88621860000421,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1714943,
+          "bpv": 2.1293693877145583,
+          "sha256": "c0aed59d0c5ec4c5ea139850a92f624e273973ec42e6519c9a37df1b04ba039d",
+          "decoded_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+          "encode_seconds": 2.2338271999906283,
+          "decode_seconds": 0.5188801999902353,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1678497,
+          "bpv": 2.0841159905435473,
+          "sha256": "7d8462f56e76a76e52f01777f9b8c363108a40fd62e4417c8fea0c12682a841e",
+          "decoded_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+          "encode_seconds": null,
+          "decode_seconds": 58.95298550001462,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1666436
+    },
+    {
+      "scan_id": 539274,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1546795,
+          "bpv": 1.920587402654164,
+          "sha256": "d142785ae625a009954ebced4d4e68144f56460535caaf9fa9464ec7938de25c",
+          "decoded_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+          "encode_seconds": 62.10102570001618,
+          "decode_seconds": 58.68648389997543,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1677077,
+          "bpv": 2.082352838922441,
+          "sha256": "18925c2345e7a4daa283409a0103298c16bc7af09380b756d15ae8f8223c2bb7",
+          "decoded_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+          "encode_seconds": 2.2431202000007033,
+          "decode_seconds": 0.5287891000043601,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1637065,
+          "bpv": 2.032671696201526,
+          "sha256": "031cc1cd4c218a728c9313cb31c8872a457a99331ac94ab0b71d9023bbdab241",
+          "decoded_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+          "encode_seconds": null,
+          "decode_seconds": 59.33968639999512,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1624988
+    },
+    {
+      "scan_id": 592344,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1562677,
+          "bpv": 1.9403073843769867,
+          "sha256": "76caf6485db0b67e29b243898be0f66294603fb8491d5b28893deb62516551a6",
+          "decoded_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+          "encode_seconds": 62.142041899991455,
+          "decode_seconds": 58.82114949999959,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1703936,
+          "bpv": 2.115702479338843,
+          "sha256": "b12dde62894e35c791b052c8b7df0234890bf5404660bfc847b18638bb24029a",
+          "decoded_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+          "encode_seconds": 2.2577291000052355,
+          "decode_seconds": 0.4907429000013508,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1655409,
+          "bpv": 2.0554486351716466,
+          "sha256": "30776397784a2e6d049b3668ec098309b8ef6abae8e390c7e5347fac2152c32b",
+          "decoded_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+          "encode_seconds": null,
+          "decode_seconds": 59.16197590000229,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1643402
+    },
+    {
+      "scan_id": 599436,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1568754,
+          "bpv": 1.9478529283216783,
+          "sha256": "0c479383faad20b8a5720099e117b639cd25729014f814918bbfe8fd4c7f5251",
+          "decoded_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+          "encode_seconds": 60.56190450000577,
+          "decode_seconds": 59.158153099997435,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1687407,
+          "bpv": 2.0951791461379528,
+          "sha256": "ee27164be553031ba1f6092cbb10f44cae4fae8f9fe75d1c008055d7a3743e62",
+          "decoded_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+          "encode_seconds": 2.164538899989566,
+          "decode_seconds": 0.7706249999755528,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1650149,
+          "bpv": 2.0489175242371265,
+          "sha256": "a6e6b83487f3d932b9a945eb603da4f94986ff742566674b8626688e60cc9af7",
+          "decoded_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+          "encode_seconds": null,
+          "decode_seconds": 59.191755600011675,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1637901
+    },
+    {
+      "scan_id": 790224,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1654429,
+          "bpv": 2.054231812221869,
+          "sha256": "79108a6427fd1c841e956fc1ca36e051ee465644e2c18c3972db5d40e13bcb36",
+          "decoded_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+          "encode_seconds": 63.19921290001366,
+          "decode_seconds": 58.94559499999741,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1782113,
+          "bpv": 2.2127714260171647,
+          "sha256": "dc4a69fa51d56a7074b7243bd5aa7e6940ac510652043bddf4b3021ca22bbba8",
+          "decoded_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+          "encode_seconds": 2.131783999997424,
+          "decode_seconds": 0.5509855000127573,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1752095,
+          "bpv": 2.1754993940718372,
+          "sha256": "640712b99a484bea80117557864dbeb85d4cfc4d7752ddad45eeca513cf1e634",
+          "decoded_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+          "encode_seconds": null,
+          "decode_seconds": 62.4485308000003,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1740182
+    },
+    {
+      "scan_id": 809576,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1589926,
+          "bpv": 1.974141270661157,
+          "sha256": "7586db56dae4cd881f78b91d2d9716432dc93eec26100fe5de0d16798252e335",
+          "decoded_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+          "encode_seconds": 62.73886189999757,
+          "decode_seconds": 58.81798930000514,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1729856,
+          "bpv": 2.1478862047043865,
+          "sha256": "948a8867353582d24e984a5097e113a3ed38c5b8558fe137aca5a211fbcf7792",
+          "decoded_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+          "encode_seconds": 2.165563899994595,
+          "decode_seconds": 0.5814606000203639,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1695227,
+          "bpv": 2.104888896614749,
+          "sha256": "cfc180375715df1cb6da428c60e9d0dd22281e5833ffdb861fde00bac7aa512a",
+          "decoded_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+          "encode_seconds": null,
+          "decode_seconds": 62.848546099994564,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1683185
+    },
+    {
+      "scan_id": 827216,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1658070,
+          "bpv": 2.0587526819771136,
+          "sha256": "acd6480ff388af7325564dc8422fbe24711dcb9b637665fe6d50579ff6942698",
+          "decoded_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+          "encode_seconds": 63.260723799990956,
+          "decode_seconds": 60.477386900020065,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1774915,
+          "bpv": 2.203833985616656,
+          "sha256": "92806aec32f06b8004e2a6b6b1e441cbecd9c2bb42afbed894c936c439d23e82",
+          "decoded_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+          "encode_seconds": 2.1578718000091612,
+          "decode_seconds": 0.7515235999890137,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1744520,
+          "bpv": 2.1660938493324857,
+          "sha256": "d4203c512dfacb31b87335cc6341d3f2b384eb30d6e2b8ae802580d97459f08e",
+          "decoded_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+          "encode_seconds": null,
+          "decode_seconds": 62.00875460001407,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1732793
+    },
+    {
+      "scan_id": 864608,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1574027,
+          "bpv": 1.954400180785124,
+          "sha256": "e51c27c6152fa75c692242542ec828040697b5d0ba91b2935034a96ab38df32e",
+          "decoded_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+          "encode_seconds": 62.707913500024006,
+          "decode_seconds": 59.22527009999612,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1702061,
+          "bpv": 2.11337437420534,
+          "sha256": "33654fb11445e5015e1b4ff3f65a350518853f58fd635b42f8d1c1dcb920fe54",
+          "decoded_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+          "encode_seconds": 2.2150849000026938,
+          "decode_seconds": 0.6678752000152599,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1662659,
+          "bpv": 2.0644506416878574,
+          "sha256": "ceb70ac0d028a798b62b975ab45834966ed61500c671e38a63f1468054fc3efc",
+          "decoded_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+          "encode_seconds": null,
+          "decode_seconds": 62.70202820000122,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1650645
+    },
+    {
+      "scan_id": 903585,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1549858,
+          "bpv": 1.9243905952002542,
+          "sha256": "b2339e3b9bba7626825310df57c179fe06f8e05577dfb0eafab3a6553fe5d53b",
+          "decoded_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+          "encode_seconds": 62.627289299998665,
+          "decode_seconds": 58.96225760001107,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1672762,
+          "bpv": 2.076995092975207,
+          "sha256": "02fdf8f52ea192c754c6d5885f7ceed8b825fab5bd06c3de50041c55be6c2d9b",
+          "decoded_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+          "encode_seconds": 2.220112999988487,
+          "decode_seconds": 0.5651898999931291,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1638953,
+          "bpv": 2.035015942863954,
+          "sha256": "9d2c3b746dfc4f22eacaf8fe2724ed01d81bcd46ebb3462cec971444a1915d7c",
+          "decoded_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+          "encode_seconds": null,
+          "decode_seconds": 62.70901059999596,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1626768
+    },
+    {
+      "scan_id": 938957,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1548371,
+          "bpv": 1.9225442526223777,
+          "sha256": "9906572166dfd863e447d552dccca8c132b8c39acfd19fecb62feaf039c73250",
+          "decoded_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+          "encode_seconds": 62.060955999972066,
+          "decode_seconds": 59.22589499998139,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1681037,
+          "bpv": 2.0872697969643994,
+          "sha256": "0e21f9ad3e7568d0790e0bde2ed0231834b3f788e0e12ea46387fcc4bed3cee4",
+          "decoded_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+          "encode_seconds": 2.1574589000083506,
+          "decode_seconds": 0.7729304999811575,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1640493,
+          "bpv": 2.0369280932136045,
+          "sha256": "4b8d4dc48e5afa71e474bfa6b401162e437317153ee0e95e2971aeb6c509acd1",
+          "decoded_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+          "encode_seconds": null,
+          "decode_seconds": 62.15487659999053,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1628327
+    },
+    {
+      "scan_id": 940715,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1542439,
+          "bpv": 1.91517874880801,
+          "sha256": "08f7a99b43c98a380ea8828fd30cd340df82ce94a7d974516aba6ab907a1df54",
+          "decoded_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+          "encode_seconds": 59.75031170001603,
+          "decode_seconds": 59.35159169998951,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1666296,
+          "bpv": 2.0689665448188177,
+          "sha256": "7725663cce2639052a81fc74cc90e295ae60f9f7fb486949f8bbcd44914767d2",
+          "decoded_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+          "encode_seconds": 2.1169404999818653,
+          "decode_seconds": 0.7423024000017904,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1630105,
+          "bpv": 2.024029769945963,
+          "sha256": "213199206a71c2356c27347427c31ac222990c2ad9400616b24b64a547692c61",
+          "decoded_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+          "encode_seconds": null,
+          "decode_seconds": 61.37591910001356,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1618248
+    },
+    {
+      "scan_id": 957886,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1542653,
+          "bpv": 1.9154444632072474,
+          "sha256": "d5d9429cd092f7ed6d032d478c03bfd57415708eb109af36d691bf0489201227",
+          "decoded_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+          "encode_seconds": 25.72608340001898,
+          "decode_seconds": 22.818869400012773,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1663489,
+          "bpv": 2.0654812162269547,
+          "sha256": "796644be0c38826f46f55c27ff2bfa09f868608c8507c6e5b5aa47091eaa0329",
+          "decoded_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+          "encode_seconds": 2.002211700018961,
+          "decode_seconds": 0.2936238999827765,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1629202,
+          "bpv": 2.022908554513668,
+          "sha256": "8f93f070be578e43ea8e221e4f8e592b2077fc151dc4a09f4b4176d0accd6617",
+          "decoded_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+          "encode_seconds": null,
+          "decode_seconds": 22.244944999984,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1616898
+    },
+    {
+      "scan_id": 971022,
+      "shape": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "source_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+      "protocol_sha256": "606a558a916eff50231c13996c1a144045c9957378c88b39e9afc02ad8fdcdae",
+      "methods": {
+        "masklink": {
+          "bytes": 1540345,
+          "bpv": 1.912578720994914,
+          "sha256": "fd9df7e8652b91e82cd032f1c4af6a3495c3a93e5f2e3442113d6ee55d42ff75",
+          "decoded_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+          "encode_seconds": 25.730093899997883,
+          "decode_seconds": 22.80867379999836,
+          "exact": true
+        },
+        "jpegxl": {
+          "bytes": 1689605,
+          "bpv": 2.097908306182454,
+          "sha256": "5fb5c1ed9e860973e1fa300c97897d63654b4e19725a667490c97f372c836fb2",
+          "decoded_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+          "encode_seconds": 1.9793027999985497,
+          "decode_seconds": 0.2966518999892287,
+          "exact": true
+        },
+        "previous": {
+          "bytes": 1652479,
+          "bpv": 2.051810582883026,
+          "sha256": "1d70deaa0334facb3dfcbc0053155d02730a4067beb430a818c5437be154c987",
+          "decoded_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+          "encode_seconds": null,
+          "decode_seconds": 22.23925009998493,
+          "exact": true
+        }
+      },
+      "previous_brotli_bytes": 1640488
+    }
+  ]
+}

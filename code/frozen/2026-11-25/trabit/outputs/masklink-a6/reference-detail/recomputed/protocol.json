@@ -1,0 +1,18 @@
+{
+  "cases": {
+    "msd-task01": [
+      "BRATS_557",
+      "BRATS_549",
+      "BRATS_683"
+    ],
+    "brats": [
+      "BraTS2021_00094",
+      "BraTS2021_01499",
+      "BraTS2021_01587"
+    ]
+  },
+  "parent": "0c2c3576a537cbecd823901b435664f0fe48e5353ab64035b9b2dc183dd7e274",
+  "script": "25598cf68400fc6010b995715d8e272ff4e18a5009f886c0e3beeeaa04a7c565",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "rounding": "Recompute only detail shifts on the same CUDA device. A6 rounding information remains in every active member."
+}

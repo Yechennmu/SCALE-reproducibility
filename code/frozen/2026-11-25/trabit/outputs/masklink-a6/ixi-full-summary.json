@@ -1,0 +1,80 @@
+{
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "parameters": 213602,
+  "weights_bytes": 434737,
+  "decoder_libraries_bytes": 134144,
+  "reused_pilot_volumes": 6,
+  "timing": "Per-volume CUDA encode and independent CUDA decode elapsed times. The full run shares the GPU with other evaluations and reuses six pilot timings.",
+  "paired": {
+    "subjects": 116,
+    "volumes": 232,
+    "exact": 232,
+    "voxels": 1987051520,
+    "bytes": 908031821,
+    "original_bytes": 903731239,
+    "jpegxl_bytes": 936867078,
+    "encode_seconds": 16118.926031100622,
+    "decode_seconds": 8684.320158899412,
+    "bpv": {
+      "bytes": 3.6557957832920205,
+      "original_bytes": 3.6384813575442676,
+      "jpegxl_bytes": 3.7718884229030962
+    },
+    "joint_bpv": 7.311591566584041,
+    "inclusive_bpv": 3.6580861355824332,
+    "shared_bytes": 568881,
+    "old_shared_bytes": 1006055,
+    "archive_bytes": 908600702,
+    "old_archive_bytes": 904737294,
+    "a6_minus_old_archive_bytes": 3863408,
+    "a6_minus_jpegxl_archive_bytes": -28266376
+  },
+  "standalone": {
+    "subjects": 1,
+    "volumes": 2,
+    "exact": 2,
+    "voxels": 3735552,
+    "bytes": 2254568,
+    "original_bytes": 2270600,
+    "jpegxl_bytes": 2174680,
+    "encode_seconds": 39.7074966999935,
+    "decode_seconds": 16.911458600021433,
+    "bpv": {
+      "bytes": 4.828347724780702,
+      "original_bytes": 4.862681606359649,
+      "jpegxl_bytes": 4.657260827850878
+    },
+    "joint_bpv": null,
+    "inclusive_bpv": 6.046654416803728,
+    "shared_bytes": 568881,
+    "old_shared_bytes": 1006687,
+    "archive_bytes": 2823449,
+    "old_archive_bytes": 3277287,
+    "a6_minus_old_archive_bytes": -453838,
+    "a6_minus_jpegxl_archive_bytes": 648769
+  },
+  "summary": {
+    "subjects": 117,
+    "volumes": 234,
+    "exact": 234,
+    "voxels": 1990787072,
+    "bytes": 910286389,
+    "original_bytes": 906001839,
+    "jpegxl_bytes": 939041758,
+    "encode_seconds": 16158.633527800615,
+    "decode_seconds": 8701.231617499434,
+    "bpv": {
+      "bytes": 3.657995982806945,
+      "original_bytes": 3.640778470958445,
+      "jpegxl_bytes": 3.773549753089817
+    },
+    "joint_bpv": null,
+    "inclusive_bpv": 3.6602820374352922,
+    "shared_bytes": 568881,
+    "old_shared_bytes": 1443681,
+    "archive_bytes": 910855270,
+    "old_archive_bytes": 907445520,
+    "a6_minus_old_archive_bytes": 3409750,
+    "a6_minus_jpegxl_archive_bytes": -28186488
+  }
+}

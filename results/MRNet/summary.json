@@ -1,0 +1,20 @@
+{
+  "config": "dense-offset",
+  "verified": 120,
+  "voxels": 231407616,
+  "totals": {
+    "bytes": 109908798,
+    "previous": 110089856,
+    "jpegxl": 112039488
+  },
+  "bpv": {
+    "bytes": 3.799660526298322,
+    "previous": 3.805919888133673,
+    "jpegxl": 3.8733206775700935
+  },
+  "reached_target": false,
+  "quota_bytes": 109340098,
+  "shared_bytes": 590083,
+  "amortized_bpv": 3.8200603043246426,
+  "wins_jpegxl": 117
+}

@@ -1,0 +1,66 @@
+{
+  "cohort": "MosMedData CT-3",
+  "verified_cases": 45,
+  "max_abs_error": 0,
+  "totals": {
+    "voxels": 482082816,
+    "tuned_bytes": 285794952,
+    "baseline_e1_bytes": 298362093,
+    "jpegxl_bytes": 290098593
+  },
+  "bpv": {
+    "tuned": 4.7426698071727165,
+    "baseline_e1": 4.9512172282033795,
+    "jpegxl": 4.814087262550341
+  },
+  "saving_pct_vs_jpegxl": 1.4835097804145492,
+  "saving_pct_vs_frozen_e1": 4.212043451511782,
+  "wins_vs_jpegxl": 43,
+  "wins_vs_frozen_e1": 45,
+  "shared_bytes": 569001,
+  "tuned_bpv_including_shared": 4.752112184807682,
+  "fit": {
+    "edges": [
+      -1050,
+      -960,
+      -850,
+      -550,
+      -230,
+      -50,
+      125
+    ],
+    "fit_stride": 4,
+    "floor": 9,
+    "huber": 0.88,
+    "iterations": 4,
+    "ridge": 32,
+    "spread": 0.11
+  },
+  "entropy": {
+    "brotli": 11,
+    "kind": "arith",
+    "options": {
+      "history": 1023,
+      "mag_step": 8,
+      "strength": 64
+    }
+  },
+  "frozen_e1_recipe": {
+    "mode": "E1",
+    "k": [
+      3,
+      4,
+      4,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      9
+    ]
+  },
+  "development_trials": 96,
+  "development_saving_pct": 4.049779017998278
+}

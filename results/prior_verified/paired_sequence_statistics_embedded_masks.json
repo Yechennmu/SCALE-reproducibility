@@ -1,0 +1,100 @@
+[
+  {
+    "dataset": "brats",
+    "sequence": "T1",
+    "n": 125,
+    "rate": 1.3718696272401434,
+    "jpegxl_reduction": 14.492072243510457,
+    "jpegxl_bootstrap_ci": [
+      12.714888891708782,
+      16.591340502428398
+    ],
+    "jpegxl_wins": 125,
+    "hevc_reduction": 11.392803554788477,
+    "hevc_wins": 125
+  },
+  {
+    "dataset": "brats",
+    "sequence": "T1ce",
+    "n": 125,
+    "rate": 1.5175522580645162,
+    "jpegxl_reduction": 11.261166797616385,
+    "jpegxl_bootstrap_ci": [
+      10.121488894758315,
+      12.563467431649006
+    ],
+    "jpegxl_wins": 125,
+    "hevc_reduction": 9.234110642993043,
+    "hevc_wins": 125
+  },
+  {
+    "dataset": "brats",
+    "sequence": "T2",
+    "n": 125,
+    "rate": 1.4255189749103943,
+    "jpegxl_reduction": 17.069258869068072,
+    "jpegxl_bootstrap_ci": [
+      15.275593226288697,
+      19.217549865799608
+    ],
+    "jpegxl_wins": 125,
+    "hevc_reduction": 11.935658722344645,
+    "hevc_wins": 125
+  },
+  {
+    "dataset": "brats",
+    "sequence": "FLAIR",
+    "n": 125,
+    "rate": 1.3596052759856632,
+    "jpegxl_reduction": 17.032353115008704,
+    "jpegxl_bootstrap_ci": [
+      15.196594671331434,
+      19.251944635213615
+    ],
+    "jpegxl_wins": 125,
+    "hevc_reduction": 11.823606017631683,
+    "hevc_wins": 125
+  },
+  {
+    "dataset": "ixi",
+    "sequence": "T2",
+    "n": 117,
+    "rate": 3.6132907581103297,
+    "jpegxl_reduction": 2.477057792381565,
+    "jpegxl_bootstrap_ci": [
+      2.122973006463656,
+      2.845672340458262
+    ],
+    "jpegxl_wins": 109,
+    "hevc_reduction": 5.202783899676778,
+    "hevc_wins": 117
+  },
+  {
+    "dataset": "ixi",
+    "sequence": "PD",
+    "n": 117,
+    "rate": 3.702698264240363,
+    "jpegxl_reduction": 3.6264527281787196,
+    "jpegxl_bootstrap_ci": [
+      3.3082888244519286,
+      3.9521264329046946
+    ],
+    "jpegxl_wins": 116,
+    "hevc_reduction": 6.459278374412469,
+    "hevc_wins": 117
+  },
+  {
+    "dataset": "trabit",
+    "sequence": "T1",
+    "n": 30,
+    "rate": 1.8494045017482517,
+    "jpegxl_reduction": 12.251724002838404,
+    "jpegxl_bootstrap_ci": [
+      11.894221623378916,
+      12.603423677457144
+    ],
+    "jpegxl_wins": 30,
+    "hevc_reduction": null,
+    "hevc_wins": null
+  }
+]

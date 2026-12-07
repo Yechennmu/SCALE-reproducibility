@@ -1,0 +1,30 @@
+{
+  "case": "0481",
+  "mode": "scale-mask",
+  "shape": [
+    38,
+    256,
+    256
+  ],
+  "dtype": "|u1",
+  "exact": true,
+  "voxels": 2490368,
+  "bytes": 1197122,
+  "baseline_bytes": 1208197,
+  "bpv": 3.845606753700658,
+  "stream_sha256": "c9e48ae3d93a64c144afcee576ec0d9a375c079d04ce482c182841b6adad9f14",
+  "baseline_sha256": "4072db6e21eda8d33c7bc22ef860ef7d8079706e1eee3fb714ab6a04b077a0bd",
+  "voxel_sha256": "3c6638a1383201263eb8c5f664f570e4ecb28604d79e9986078d4eddf7ce835c",
+  "packet_bytes": [
+    4794,
+    359335,
+    279189,
+    553773
+  ],
+  "baseline_packet_bytes": [
+    4794,
+    359335,
+    283865,
+    560172
+  ]
+}

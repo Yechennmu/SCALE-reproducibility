@@ -1,0 +1,12 @@
+﻿Method,MSD bpv,Source,SCALE Collaborative lower rate (%)
+JPEG-LS,1.3626,"He et al., Table 2 and note",28.89
+JPEG 2000,1.5259,"He et al., Table 2 and note",36.50
+WebP Lossless,1.5416,"He et al., Table 2 and note",37.14
+HEVC-RExt,1.0778,"He et al., Table 2 and note",10.10
+BCM-Net (streams),1.3044,"He et al., Table 2 and note",25.72
+BCM-Net (+ checkpoint),1.3470,"He et al., Table 2 and note",28.06
+MM-CLICK (streams),1.0769,"He et al., Table 2 and note",10.02
+MM-CLICK (+ shared assets),1.0877,"He et al., Table 2 and note",10.92
+JPEG XL (matched),1.157994,Local,16.32
+SCALE Independent,.987135,Local,1.84
+SCALE Collaborative,.968973,Local,

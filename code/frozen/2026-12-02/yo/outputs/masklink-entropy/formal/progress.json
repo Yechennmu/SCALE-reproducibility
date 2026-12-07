@@ -1,0 +1,16 @@
+{
+  "mrnet": {
+    "verified": 24,
+    "target": 120,
+    "baseline_bpv": 4.128670908922067,
+    "candidate_bpv": 4.059949441921492,
+    "jpegxl_bpv": 3.9605388992403183
+  },
+  "ct": {
+    "verified": 23,
+    "target": 45,
+    "baseline_bpv": 4.983781716434215,
+    "candidate_bpv": 4.7933548280856755,
+    "jpegxl_bpv": 4.673258975581568
+  }
+}

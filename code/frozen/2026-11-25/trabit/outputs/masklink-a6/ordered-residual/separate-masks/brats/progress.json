@@ -1,0 +1,28 @@
+{
+  "dataset": "brats",
+  "cases_verified": 1,
+  "cases_expected": 125,
+  "volumes_verified": 4,
+  "complete": false,
+  "paired_cases": 1,
+  "paired_totals": {
+    "separate_bytes": 5655767,
+    "shared_bytes": 5578561,
+    "separate_mask_bytes": 102972,
+    "shared_mask_bytes": 25743,
+    "voxels": 35712000,
+    "separate_bpv": 1.266972894265233,
+    "shared_bpv": 1.2496776433691756,
+    "delta_bytes": 77206
+  },
+  "per_case": [
+    {
+      "case": "BraTS2021_00016",
+      "separate_bytes": 5655767,
+      "shared_bytes": 5578561,
+      "separate_mask_bytes": 102972,
+      "shared_mask_bytes": 25743,
+      "voxels": 35712000
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "checkpoint": {
+    "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-12-02\\yo\\outputs\\masklink-a6-diagnostics\\checkpoints\\M0\\mrnet-calibrator.pt",
+    "sha256": "f3950223c7b827cd37a6f2b45ac138264521d628328d3b1827129de74a5e6b51",
+    "bytes": 434947
+  },
+  "split": "b31b5adc52a7a3f27b8c57e6dc33b9593fd8f46e08946ce8f335f2564a689ae9",
+  "search": [
+    "0017",
+    "0685",
+    "0279",
+    "1083"
+  ],
+  "confirm": [
+    "1015",
+    "1017",
+    "0951",
+    "1010",
+    "0282",
+    "0453"
+  ],
+  "screen": {
+    "baseline": {
+      "sigma": 3.0,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "prior-1": {
+      "sigma": 1.0,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "prior-1.5": {
+      "sigma": 1.5,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "prior-5": {
+      "sigma": 5.0,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "cdf-8": {
+      "sigma": 3.0,
+      "cdf_count": 8,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "cdf-96": {
+      "sigma": 3.0,
+      "cdf_count": 96,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "scale-low": {
+      "sigma": 3.0,
+      "cdf_count": 36,
+      "gray_count": 8,
+      "tile_count": 4,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "scale-high": {
+      "sigma": 3.0,
+      "cdf_count": 36,
+      "gray_count": 72,
+      "tile_count": 48,
+      "anchor_stride": 2,
+      "anchor_ridge": 24.0,
+      "anchor_floor": 32.0
+    },
+    "anchor-dense": {
+      "sigma": 3.0,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 1,
+      "anchor_ridge": 12.0,
+      "anchor_floor": 32.0
+    },
+    "anchor-robust": {
+      "sigma": 3.0,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 1,
+      "anchor_ridge": 32.0,
+      "anchor_floor": 12.0
+    },
+    "anchor-regularized": {
+      "sigma": 3.0,
+      "cdf_count": 36,
+      "gray_count": 24,
+      "tile_count": 16,
+      "anchor_stride": 2,
+      "anchor_ridge": 96.0,
+      "anchor_floor": 32.0
+    }
+  },
+  "selection": "Best individual candidate and combined candidate on the confirmation panel, with baseline eligible",
+  "objective": "total complete physical stream bytes for each matched cohort"
+}

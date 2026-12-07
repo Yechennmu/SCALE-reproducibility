@@ -1,0 +1,1414 @@
+{
+  "profile": {
+    "checkpoint": "trabit-m2-rate.pt",
+    "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+    "width": 64,
+    "mask_template": true,
+    "mask_template_bytes": 13214,
+    "mask_block": 176,
+    "mask_mode": "pack-zstd-19",
+    "hybrid_jpegls": true,
+    "levels": 4,
+    "coarse_mode": "minimum",
+    "rice_mixed": {
+      "phases": [
+        [
+          [
+            0.635,
+            0.72,
+            5,
+            7
+          ],
+          [
+            0.51,
+            0.34125,
+            6,
+            8
+          ]
+        ],
+        [
+          [
+            0.79,
+            0.845625,
+            0,
+            8
+          ],
+          [
+            0.665,
+            0.658125,
+            0,
+            7
+          ]
+        ],
+        [
+          [
+            0.835,
+            1.2825,
+            0,
+            10
+          ],
+          [
+            0.71,
+            0.804375,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0.835,
+            1.7425,
+            2,
+            9
+          ],
+          [
+            0.8,
+            0.8925,
+            0,
+            9
+          ]
+        ]
+      ]
+    },
+    "rice_reset": {
+      "phases": [
+        [
+          [
+            0.0,
+            0.527,
+            4,
+            7
+          ],
+          [
+            0.0,
+            0.43124999999999997,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.62,
+            0,
+            9
+          ],
+          [
+            0.0,
+            0.8,
+            4,
+            7
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.9562499999999999,
+            0,
+            8
+          ],
+          [
+            0.0,
+            0.825,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.28,
+            0,
+            9
+          ],
+          [
+            0.0,
+            0.28,
+            0,
+            9
+          ]
+        ]
+      ]
+    },
+    "geometry_mixed": [
+      [
+        [
+          "pair",
+          4,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "mad",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "mad",
+          4,
+          1
+        ],
+        [
+          "pair",
+          4,
+          1
+        ]
+      ]
+    ],
+    "geometry_reset": [
+      [
+        [
+          "pair",
+          8,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          8,
+          1
+        ]
+      ],
+      [
+        [
+          "pair",
+          12,
+          1
+        ],
+        [
+          "pair",
+          12,
+          1
+        ]
+      ],
+      [
+        [
+          "range",
+          20,
+          2
+        ],
+        [
+          "range",
+          12,
+          1
+        ]
+      ]
+    ],
+    "residual_mixed": [
+      [
+        [
+          "rice"
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      [
+        [
+          "rice"
+        ],
+        [
+          "rice"
+        ]
+      ],
+      [
+        [
+          "rice"
+        ],
+        [
+          "rice"
+        ]
+      ],
+      [
+        [
+          "rice"
+        ],
+        [
+          "rice"
+        ]
+      ]
+    ],
+    "residual_reset": [
+      [
+        [
+          "rice"
+        ],
+        [
+          1.0,
+          1.1
+        ]
+      ],
+      [
+        [
+          "rice"
+        ],
+        [
+          "rice"
+        ]
+      ],
+      [
+        [
+          "rice"
+        ],
+        [
+          "rice"
+        ]
+      ],
+      [
+        [
+          "rice"
+        ],
+        [
+          "rice"
+        ]
+      ]
+    ],
+    "interval": 0,
+    "validation_bpv": 2.0936833230689764
+  },
+  "phase_results": [
+    {
+      "group": "mixed",
+      "level": 0,
+      "stage": "A",
+      "params": [
+        0.635,
+        0.72,
+        5,
+        7
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 4306645,
+      "baseline_bytes": 4315761,
+      "screened": 2871,
+      "exact_trials": [
+        {
+          "params": [
+            0.67,
+            0.8,
+            4,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4315761
+        },
+        {
+          "params": [
+            0.6,
+            0.72,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4306850
+        },
+        {
+          "params": [
+            0.635,
+            0.72,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4306645
+        },
+        {
+          "params": [
+            0.53,
+            0.72,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4307813
+        },
+        {
+          "params": [
+            0.705,
+            0.78,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4307526
+        },
+        {
+          "params": [
+            0.635,
+            0.76,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4307164
+        },
+        {
+          "params": [
+            0.705,
+            0.8,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4308058
+        },
+        {
+          "params": [
+            0.74,
+            0.8,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4308237
+        },
+        {
+          "params": [
+            0.74,
+            0.78,
+            5,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 4307800
+        }
+      ],
+      "frames": 1450,
+      "symbols": 4170180
+    },
+    {
+      "group": "mixed",
+      "level": 0,
+      "stage": "B",
+      "params": [
+        0.51,
+        0.34125,
+        6,
+        8
+      ],
+      "method": [
+        1.0,
+        0.5
+      ],
+      "bytes": 7404304,
+      "baseline_bytes": 7428000,
+      "screened": 19008,
+      "exact_trials": [
+        {
+          "params": [
+            0.65,
+            0.525,
+            4,
+            5
+          ],
+          "method": [
+            1.0,
+            1.1
+          ],
+          "bytes": 7428000
+        },
+        {
+          "params": [
+            0.685,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7405736
+        },
+        {
+          "params": [
+            0.58,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7404548
+        },
+        {
+          "params": [
+            0.79,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7407372
+        },
+        {
+          "params": [
+            0.72,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7406268
+        },
+        {
+          "params": [
+            0.615,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7404852
+        },
+        {
+          "params": [
+            0.51,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7404304
+        },
+        {
+          "params": [
+            0.65,
+            0.34125,
+            6,
+            8
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7405168
+        },
+        {
+          "params": [
+            0.685,
+            0.34125,
+            6,
+            7
+          ],
+          "method": [
+            1.0,
+            0.5
+          ],
+          "bytes": 7407912
+        }
+      ],
+      "frames": 1450,
+      "symbols": 8306980
+    },
+    {
+      "group": "mixed",
+      "level": 1,
+      "stage": "A",
+      "params": [
+        0.79,
+        0.845625,
+        0,
+        8
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 1219458,
+      "baseline_bytes": 1220534,
+      "screened": 1485,
+      "exact_trials": [
+        {
+          "params": [
+            0.65,
+            0.8250000000000001,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1220534
+        },
+        {
+          "params": [
+            0.79,
+            0.845625,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1219458
+        },
+        {
+          "params": [
+            0.79,
+            0.825,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1219602
+        },
+        {
+          "params": [
+            0.79,
+            0.86625,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1219514
+        },
+        {
+          "params": [
+            0.79,
+            0.804375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1219774
+        },
+        {
+          "params": [
+            0.72,
+            0.804375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1219719
+        },
+        {
+          "params": [
+            0.72,
+            0.78375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1219826
+        },
+        {
+          "params": [
+            0.79,
+            0.78375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1220047
+        },
+        {
+          "params": [
+            0.87,
+            0.845625,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 1220425
+        }
+      ],
+      "frames": 1450,
+      "symbols": 1048810
+    },
+    {
+      "group": "mixed",
+      "level": 1,
+      "stage": "B",
+      "params": [
+        0.665,
+        0.658125,
+        0,
+        7
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 2262100,
+      "baseline_bytes": 2262210,
+      "screened": 1782,
+      "exact_trials": [
+        {
+          "params": [
+            0.63,
+            0.6749999999999999,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262210
+        },
+        {
+          "params": [
+            0.7,
+            0.70875,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262170
+        },
+        {
+          "params": [
+            0.7,
+            0.658125,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262164
+        },
+        {
+          "params": [
+            0.77,
+            0.7425,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262457
+        },
+        {
+          "params": [
+            0.63,
+            0.6075,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262511
+        },
+        {
+          "params": [
+            0.63,
+            0.64125,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262189
+        },
+        {
+          "params": [
+            0.665,
+            0.64125,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262199
+        },
+        {
+          "params": [
+            0.7,
+            0.7425,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262364
+        },
+        {
+          "params": [
+            0.665,
+            0.658125,
+            0,
+            7
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 2262100
+        }
+      ],
+      "frames": 1450,
+      "symbols": 2098240
+    },
+    {
+      "group": "mixed",
+      "level": 2,
+      "stage": "A",
+      "params": [
+        0.835,
+        1.2825,
+        0,
+        10
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 330877,
+      "baseline_bytes": 331003,
+      "screened": 1188,
+      "exact_trials": [
+        {
+          "params": [
+            0.8,
+            1.35,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 331003
+        },
+        {
+          "params": [
+            0.835,
+            1.2825,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330877
+        },
+        {
+          "params": [
+            0.835,
+            1.2825,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330878
+        },
+        {
+          "params": [
+            0.87,
+            1.2825,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330901
+        },
+        {
+          "params": [
+            0.87,
+            1.2825,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330899
+        },
+        {
+          "params": [
+            0.835,
+            1.35,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330923
+        },
+        {
+          "params": [
+            0.87,
+            1.35,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330904
+        },
+        {
+          "params": [
+            0.835,
+            1.35,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330920
+        },
+        {
+          "params": [
+            0.87,
+            1.35,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 330904
+        }
+      ],
+      "frames": 1450,
+      "symbols": 262000
+    },
+    {
+      "group": "mixed",
+      "level": 2,
+      "stage": "B",
+      "params": [
+        0.71,
+        0.804375,
+        0,
+        8
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 636807,
+      "baseline_bytes": 636859,
+      "screened": 1485,
+      "exact_trials": [
+        {
+          "params": [
+            0.7799999999999999,
+            0.825,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636859
+        },
+        {
+          "params": [
+            0.745,
+            0.845625,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636823
+        },
+        {
+          "params": [
+            0.71,
+            0.825,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636847
+        },
+        {
+          "params": [
+            0.64,
+            0.804375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636927
+        },
+        {
+          "params": [
+            0.745,
+            0.804375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636849
+        },
+        {
+          "params": [
+            0.71,
+            0.804375,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636807
+        },
+        {
+          "params": [
+            0.78,
+            0.825,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636859
+        },
+        {
+          "params": [
+            0.78,
+            0.845625,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636850
+        },
+        {
+          "params": [
+            0.745,
+            0.825,
+            0,
+            8
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 636829
+        }
+      ],
+      "frames": 1450,
+      "symbols": 524120
+    },
+    {
+      "group": "mixed",
+      "level": 3,
+      "stage": "A",
+      "params": [
+        0.835,
+        1.7425,
+        2,
+        9
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 88119,
+      "baseline_bytes": 89312,
+      "screened": 1188,
+      "exact_trials": [
+        {
+          "params": [
+            0.8,
+            1.7,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 89312
+        },
+        {
+          "params": [
+            0.8,
+            1.7425,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88134
+        },
+        {
+          "params": [
+            0.8,
+            1.785,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88127
+        },
+        {
+          "params": [
+            0.765,
+            1.785,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88143
+        },
+        {
+          "params": [
+            0.73,
+            1.87,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88161
+        },
+        {
+          "params": [
+            0.835,
+            1.615,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88148
+        },
+        {
+          "params": [
+            0.835,
+            1.7425,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88119
+        },
+        {
+          "params": [
+            0.835,
+            1.785,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88127
+        },
+        {
+          "params": [
+            0.765,
+            1.7425,
+            2,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 88139
+        }
+      ],
+      "frames": 1450,
+      "symbols": 66380
+    },
+    {
+      "group": "mixed",
+      "level": 3,
+      "stage": "B",
+      "params": [
+        0.8,
+        0.8925,
+        0,
+        9
+      ],
+      "method": [
+        "rice"
+      ],
+      "bytes": 170617,
+      "baseline_bytes": 170617,
+      "screened": 1188,
+      "exact_trials": [
+        {
+          "params": [
+            0.8,
+            0.8925,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170617
+        },
+        {
+          "params": [
+            0.87,
+            0.9148125,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170625
+        },
+        {
+          "params": [
+            0.87,
+            0.9148125,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170623
+        },
+        {
+          "params": [
+            0.765,
+            0.98175,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170643
+        },
+        {
+          "params": [
+            0.8,
+            0.98175,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170640
+        },
+        {
+          "params": [
+            0.835,
+            0.9148125,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170623
+        },
+        {
+          "params": [
+            0.835,
+            0.9148125,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170623
+        },
+        {
+          "params": [
+            0.87,
+            0.937125,
+            0,
+            10
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170619
+        },
+        {
+          "params": [
+            0.87,
+            0.937125,
+            0,
+            9
+          ],
+          "method": [
+            "rice"
+          ],
+          "bytes": 170624
+        }
+      ],
+      "frames": 1450,
+      "symbols": 131560
+    }
+  ],
+  "cases": [
+    {
+      "scan_id": 192500,
+      "voxels": 6443008,
+      "baseline_bytes": 1617942,
+      "tuned_bytes": 1613814
+    },
+    {
+      "scan_id": 308293,
+      "voxels": 6443008,
+      "baseline_bytes": 1722819,
+      "tuned_bytes": 1719359
+    },
+    {
+      "scan_id": 334309,
+      "voxels": 6443008,
+      "baseline_bytes": 1721734,
+      "tuned_bytes": 1718297
+    },
+    {
+      "scan_id": 436960,
+      "voxels": 6443008,
+      "baseline_bytes": 1722815,
+      "tuned_bytes": 1718846
+    },
+    {
+      "scan_id": 543149,
+      "voxels": 6443008,
+      "baseline_bytes": 1653737,
+      "tuned_bytes": 1649933
+    },
+    {
+      "scan_id": 607235,
+      "voxels": 6443008,
+      "baseline_bytes": 1656373,
+      "tuned_bytes": 1651772
+    },
+    {
+      "scan_id": 809737,
+      "voxels": 6443008,
+      "baseline_bytes": 1711321,
+      "tuned_bytes": 1709662
+    },
+    {
+      "scan_id": 818904,
+      "voxels": 6443008,
+      "baseline_bytes": 1702981,
+      "tuned_bytes": 1699304
+    },
+    {
+      "scan_id": 997388,
+      "voxels": 6443008,
+      "baseline_bytes": 1661234,
+      "tuned_bytes": 1657843
+    },
+    {
+      "scan_id": 998530,
+      "voxels": 6443008,
+      "baseline_bytes": 1691067,
+      "tuned_bytes": 1687664
+    }
+  ],
+  "validation_bytes": 16826494,
+  "baseline_bytes": 16862023
+}

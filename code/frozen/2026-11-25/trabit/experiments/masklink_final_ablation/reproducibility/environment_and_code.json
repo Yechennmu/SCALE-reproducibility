@@ -1,0 +1,62 @@
+{
+  "study_code": {
+    "ablation_codec.py": "a028525bb082790296554a44efd740a95d5d8afc5a26c45089a312debaabb4a0",
+    "analysis_metrics.py": "7df4444939db27ca4ada47c79080a9b005b26255fb6789dde77d9cec62a1f346",
+    "calibrator_only_analysis.py": "7e9168c9c83fadfa2a477f18d715792aa7acd099fdb67e9d189a3f370b23e0e3",
+    "calibrator_only_timing.py": "3546d127d5ac293a3e074a5344372129e9cb5e783e0cc65008d8b78f36a4219b",
+    "deployment.py": "cd72a435ae30b318f5c6deeb40e9ab13106bafd18b049c0e008d9b44d2c05705",
+    "device_benchmark.py": "7eecbb0b84b2a565c8cc6b4903f62735e56aa812dd80f509c46aded0b1f3c9c7",
+    "edge_verification.py": "c71c1efd41c8c80e5a775c628317a7b1107e4629955bba0e8d88536944572f86",
+    "execute_study.py": "5a43d192ea01ec2eb8fa3d45126cb1e1005c689ace2f9c95e2268c4a7400a752",
+    "figures.py": "6ec732c1dbfabc7671cc1faebfd8e714eb64c345b3efa865a97dba3ceb0b2294",
+    "frozen_anchors.py": "097b20aee206edd4f42d66048b9fb01659c9802014bc7b7a756687a3f5e4ea2e",
+    "lag_statistics.py": "f409cd37de6f2479dd87214731195b69f77a602e5d26e7cb32a3910b02488a17",
+    "paper_baselines.py": "d940f415b5af4bda6c603df0904b0f1bb8c1b3aa973472e685d579bc4d7ba862",
+    "probability.py": "cdcd15925982112b6c0a8882ab1aa368b2c10db974f016de5c861b6d4ef6aafe",
+    "provenance.py": "5a3a06adce3bf329175acb7918b638956dd8b175cde79c54d475e20f098258c6",
+    "run_study.py": "7e217e30d579682ff4e9ee7b6229ee7100517905266dd7c221e0ebc2a6ed8b98",
+    "study_inputs.py": "d672d96060c391756449de1932758c055337357712a767bc94f8f1161a5885e5",
+    "summarize_study.py": "8c40792d8e7f78cc6471de64d2d4713a6f255b783fbadafa3136f3e5694f82e9",
+    "train_controls.py": "b1a95f94062cb0270bb6f7bbbe550069f339a8ce2483138ba657900292d07229"
+  },
+  "linked_codec": {
+    "checkout": "D:\\chenye\\medlossless_mri_frozen",
+    "commit": "cf03480f467eb89f57ad93084191afa3c91136e2",
+    "worktree_porcelain": "",
+    "files": {
+      "medlossless\\codec_mri_flat.py": "0c171a9330eb098e21af748ecaed724f5521e7d09c5b14e2a807f991927cc72d",
+      "medlossless\\codec_mri_flatfinal.py": "75aa2bf4036a884a2e5db78c1a2fad97e5a22b665b47c09f09f5a185fdd96ca0",
+      "medlossless\\learned_model_mri_v2.py": "4235b607ec829c43f98f66d2f0074472cd713faf9f5c6f80a835c3067ff4f9ad",
+      "medlossless\\rice_codec.py": "715602dee052798d19dd9ede13aad7ffdc212c8836cc0ed093dea213f60a941e",
+      "medlossless\\polyphase.py": "f04148dcfeb2f86b5ef4e8873e5b3ed7491efea17a5a326da0fb23c1ba8939b8",
+      "medlossless\\predictor.py": "c4ca79ef6c65a1551e2949b5a5d455a9a3ca6963beac0f0253e1303a0c282f83"
+    }
+  },
+  "frozen_locks": {
+    "outputs\\trabit-masklink-round3\\protocol.json": "a70e1cab9889329e498d54a2894bbc1374a478feffcc4a91129562823a574437",
+    "outputs\\brats-ixi-round3\\frozen-test-protocol.json": "c8a4f88348bb96475201295d6469a46c00382a4abf8ec5fd89e70fb98b1de6cd"
+  },
+  "case_manifest": "8d423ea1b85b6e803f4560b775234d9889feb5f367b5a52e2f076061ed2f82ee",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "",
+  "python": "3.10.11",
+  "logical_cores": 24,
+  "ram_bytes": 33752997888,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda_build": "12.8",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu128",
+    "imagecodecs": "2025.3.30",
+    "nibabel": "5.4.2",
+    "zstandard": "0.25.0",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "psutil": "7.2.2"
+  },
+  "threads": {
+    "torch_intraop": 2,
+    "torch_interop": 1,
+    "blas_per_worker": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "protocol_sha256": "fe83be527d0dd4e8b31a704c7f90372f2913384261fd53ce77d0537c35ac4344",
+  "cases": 3,
+  "exact_volumes": 12,
+  "voxels": 107136000,
+  "independent_bytes": 12160191,
+  "shared_mask_bytes": 11984394,
+  "saved_bytes": 175797,
+  "saved_percent": 1.445676305577766,
+  "independent_bpv": 0.908019041218638,
+  "shared_mask_bpv": 0.8948920250896057,
+  "independent_archive_bpv": 0.9505183691756273,
+  "shared_mask_archive_bpv": 0.9373913530465949,
+  "mask_bytes_saved": 207230,
+  "other_bytes_change": 31433,
+  "per_case": [
+    {
+      "case": "BRATS_557",
+      "voxels": 35712000,
+      "exact_volumes": 4,
+      "independent_bytes": 5018567,
+      "shared_mask_bytes": 4956256,
+      "saved_bytes": 62311,
+      "saved_percent": 1.2416094076257227,
+      "mask_bytes_independent": 93242,
+      "mask_bytes_shared": 23313,
+      "mask_bytes_saved": 69929,
+      "other_bytes_change": 7618,
+      "separate_bpv": 1.124230958781362,
+      "shared_bpv": 1.1102724014336918
+    },
+    {
+      "case": "BRATS_549",
+      "voxels": 35712000,
+      "exact_volumes": 4,
+      "independent_bytes": 3582386,
+      "shared_mask_bytes": 3517661,
+      "saved_bytes": 64725,
+      "saved_percent": 1.806756725824632,
+      "mask_bytes_independent": 86224,
+      "mask_bytes_shared": 21556,
+      "mask_bytes_saved": 64668,
+      "other_bytes_change": -57,
+      "separate_bpv": 0.8025058243727599,
+      "shared_bpv": 0.7880064964157706
+    },
+    {
+      "case": "BRATS_683",
+      "voxels": 35712000,
+      "exact_volumes": 4,
+      "independent_bytes": 3559238,
+      "shared_mask_bytes": 3510477,
+      "saved_bytes": 48761,
+      "saved_percent": 1.3699842494376606,
+      "mask_bytes_independent": 99261,
+      "mask_bytes_shared": 26628,
+      "mask_bytes_saved": 72633,
+      "other_bytes_change": 23872,
+      "separate_bpv": 0.7973203405017921,
+      "shared_bpv": 0.7863971774193549
+    }
+  ]
+}

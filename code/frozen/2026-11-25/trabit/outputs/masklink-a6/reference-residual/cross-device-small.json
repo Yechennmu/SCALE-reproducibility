@@ -1,0 +1,183 @@
+{
+  "encode": "cuda",
+  "decode": "cpu",
+  "subject_voxel_crop": "z74:78, y88:152, x88:152",
+  "rows": [
+    {
+      "dataset": "msd-task01",
+      "case": "BRATS_557",
+      "mode": "flair",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": false,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": true
+      }
+    },
+    {
+      "dataset": "msd-task01",
+      "case": "BRATS_557",
+      "mode": "t1",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": true,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": true
+      }
+    },
+    {
+      "dataset": "msd-task01",
+      "case": "BRATS_557",
+      "mode": "t1ce",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": true,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": true
+      }
+    },
+    {
+      "dataset": "msd-task01",
+      "case": "BRATS_557",
+      "mode": "t2",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": true,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": false
+      }
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "mode": "t1",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": false,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": true
+      }
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "mode": "t1ce",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": true,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": true
+      }
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "mode": "t2",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": true,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": true
+      }
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "mode": "flair",
+      "shape": [
+        4,
+        64,
+        64
+      ],
+      "reference_active": true,
+      "a6": {
+        "exact": true,
+        "differing": 0,
+        "first": null
+      },
+      "candidate": {
+        "exact": true,
+        "differing": 0,
+        "first": null,
+        "residual_exact": false
+      }
+    }
+  ]
+}

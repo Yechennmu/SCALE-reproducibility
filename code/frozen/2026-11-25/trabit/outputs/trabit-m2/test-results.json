@@ -1,0 +1,1275 @@
+{
+  "summary": {
+    "cases": 30,
+    "voxels": 193290240,
+    "slices": 5280,
+    "exact_cases": 30,
+    "m2": {
+      "bytes": 53433203,
+      "bpv": 2.211522030289786,
+      "compression_ratio": 7.2348363619526985,
+      "encode_ms_per_slice": 401.5392348863756,
+      "decode_ms_per_slice": 360.2201204166814,
+      "checkpoint_bytes": 217965,
+      "bpv_including_checkpoint": 2.220543282475101,
+      "lower_bpv_than_jpeg_ls_cases": 30,
+      "relative_bpv_vs_jpeg_ls": -0.02340143020071861
+    },
+    "jpeg_ls": {
+      "bytes": 54713579,
+      "bpv": 2.26451491808381,
+      "compression_ratio": 7.065530843814842,
+      "encode_ms_per_slice": 0.35238732955556107,
+      "decode_ms_per_slice": 0.34086526517939725
+    }
+  },
+  "profile": {
+    "variant": "m2flat",
+    "group": 0,
+    "levels": 4,
+    "uniform_rice": true,
+    "bits_stored": 16,
+    "checkpoint": "trabit-m2flat.pt",
+    "checkpoint_sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+    "rice": {
+      "phases": [
+        [
+          [
+            0.7,
+            0.6,
+            0,
+            7
+          ],
+          [
+            0.85,
+            0.45,
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            0.85,
+            0.9,
+            0,
+            8
+          ],
+          [
+            0.55,
+            0.6,
+            0,
+            7
+          ]
+        ],
+        [
+          [
+            0.85,
+            0.9,
+            0,
+            9
+          ],
+          [
+            0.7,
+            0.75,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0.45,
+            1.05,
+            0,
+            9
+          ],
+          [
+            0.55,
+            0.9,
+            0,
+            10
+          ]
+        ]
+      ]
+    },
+    "mask": "nonzero support stored in the stream",
+    "reference_channels": "both zero",
+    "sequence_id": "T1",
+    "source_sequence": "TRABIT single MRI",
+    "tuning": {
+      "sampled_slices": [
+        [
+          192500,
+          7
+        ],
+        [
+          192500,
+          35
+        ],
+        [
+          192500,
+          64
+        ],
+        [
+          192500,
+          93
+        ],
+        [
+          192500,
+          122
+        ],
+        [
+          192500,
+          151
+        ],
+        [
+          308293,
+          7
+        ],
+        [
+          308293,
+          35
+        ],
+        [
+          308293,
+          64
+        ],
+        [
+          308293,
+          93
+        ],
+        [
+          308293,
+          122
+        ],
+        [
+          308293,
+          151
+        ],
+        [
+          334309,
+          7
+        ],
+        [
+          334309,
+          35
+        ],
+        [
+          334309,
+          64
+        ],
+        [
+          334309,
+          93
+        ],
+        [
+          334309,
+          122
+        ],
+        [
+          334309,
+          151
+        ],
+        [
+          436960,
+          7
+        ],
+        [
+          436960,
+          35
+        ],
+        [
+          436960,
+          64
+        ],
+        [
+          436960,
+          93
+        ],
+        [
+          436960,
+          122
+        ],
+        [
+          436960,
+          151
+        ],
+        [
+          543149,
+          7
+        ],
+        [
+          543149,
+          35
+        ],
+        [
+          543149,
+          64
+        ],
+        [
+          543149,
+          93
+        ],
+        [
+          543149,
+          122
+        ],
+        [
+          543149,
+          151
+        ],
+        [
+          607235,
+          7
+        ],
+        [
+          607235,
+          35
+        ],
+        [
+          607235,
+          64
+        ],
+        [
+          607235,
+          93
+        ],
+        [
+          607235,
+          122
+        ],
+        [
+          607235,
+          151
+        ],
+        [
+          809737,
+          7
+        ],
+        [
+          809737,
+          35
+        ],
+        [
+          809737,
+          64
+        ],
+        [
+          809737,
+          93
+        ],
+        [
+          809737,
+          122
+        ],
+        [
+          809737,
+          151
+        ],
+        [
+          818904,
+          7
+        ],
+        [
+          818904,
+          35
+        ],
+        [
+          818904,
+          64
+        ],
+        [
+          818904,
+          93
+        ],
+        [
+          818904,
+          122
+        ],
+        [
+          818904,
+          151
+        ],
+        [
+          997388,
+          7
+        ],
+        [
+          997388,
+          35
+        ],
+        [
+          997388,
+          64
+        ],
+        [
+          997388,
+          93
+        ],
+        [
+          997388,
+          122
+        ],
+        [
+          997388,
+          151
+        ],
+        [
+          998530,
+          7
+        ],
+        [
+          998530,
+          35
+        ],
+        [
+          998530,
+          64
+        ],
+        [
+          998530,
+          93
+        ],
+        [
+          998530,
+          122
+        ],
+        [
+          998530,
+          151
+        ]
+      ],
+      "phases": [
+        {
+          "level": 0,
+          "stage": "A",
+          "frames": 60,
+          "symbols": 142690,
+          "best_rice_bytes": 147565,
+          "default_rice_bytes": 147826,
+          "parameters": [
+            0.7,
+            0.6,
+            0,
+            7
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 0,
+          "stage": "B",
+          "frames": 60,
+          "symbols": 285020,
+          "best_rice_bytes": 262359,
+          "default_rice_bytes": 270743,
+          "parameters": [
+            0.85,
+            0.45,
+            3,
+            7
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 1,
+          "stage": "A",
+          "frames": 60,
+          "symbols": 35960,
+          "best_rice_bytes": 41921,
+          "default_rice_bytes": 42034,
+          "parameters": [
+            0.85,
+            0.9,
+            0,
+            8
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 1,
+          "stage": "B",
+          "frames": 60,
+          "symbols": 72090,
+          "best_rice_bytes": 77980,
+          "default_rice_bytes": 78437,
+          "parameters": [
+            0.55,
+            0.6,
+            0,
+            7
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 2,
+          "stage": "A",
+          "frames": 60,
+          "symbols": 8940,
+          "best_rice_bytes": 11321,
+          "default_rice_bytes": 11403,
+          "parameters": [
+            0.85,
+            0.9,
+            0,
+            9
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 2,
+          "stage": "B",
+          "frames": 60,
+          "symbols": 18030,
+          "best_rice_bytes": 22027,
+          "default_rice_bytes": 22111,
+          "parameters": [
+            0.7,
+            0.75,
+            0,
+            8
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 3,
+          "stage": "A",
+          "frames": 60,
+          "symbols": 2310,
+          "best_rice_bytes": 3116,
+          "default_rice_bytes": 3191,
+          "parameters": [
+            0.45,
+            1.05,
+            0,
+            9
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 3,
+          "stage": "B",
+          "frames": 60,
+          "symbols": 4510,
+          "best_rice_bytes": 5896,
+          "default_rice_bytes": 5934,
+          "parameters": [
+            0.55,
+            0.9,
+            0,
+            10
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 4,
+          "stage": "A",
+          "frames": 60,
+          "symbols": 560,
+          "best_rice_bytes": 1056,
+          "default_rice_bytes": 1068,
+          "parameters": [
+            0.7,
+            0.9,
+            3,
+            10
+          ],
+          "framing_bytes": 960
+        },
+        {
+          "level": 4,
+          "stage": "B",
+          "frames": 50,
+          "symbols": 1090,
+          "best_rice_bytes": 1477,
+          "default_rice_bytes": 1497,
+          "parameters": [
+            0.7,
+            1.05,
+            0,
+            9
+          ],
+          "framing_bytes": 800
+        }
+      ],
+      "depth_trials": [
+        {
+          "levels": 3,
+          "coarse_bytes": 22976,
+          "default_frame_bytes": 601290,
+          "tuned_frame_bytes": 591909
+        },
+        {
+          "levels": 4,
+          "coarse_bytes": 11427,
+          "default_frame_bytes": 600786,
+          "tuned_frame_bytes": 591292
+        },
+        {
+          "levels": 5,
+          "coarse_bytes": 8280,
+          "default_frame_bytes": 601964,
+          "tuned_frame_bytes": 592438
+        }
+      ],
+      "grid_size": 400,
+      "selection_metric": "exact coarse and refinement frame bytes on fixed validation slices"
+    }
+  },
+  "timing": {
+    "jobs": 8,
+    "device": "CPU",
+    "threads_per_worker": 1,
+    "convention": "sum of per-volume wall times divided by the number of axial slices"
+  },
+  "cases": [
+    {
+      "scan_id": 273,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1727879,
+        "bpv": 2.145431450651621,
+        "mask_bytes": 78611,
+        "encode_seconds": 91.5125251999998,
+        "decode_seconds": 87.88351220000186
+      },
+      "jpeg_ls": {
+        "bytes": 1773037,
+        "encode_seconds": 0.07362170002306812,
+        "decode_seconds": 0.06698440000764094
+      }
+    },
+    {
+      "scan_id": 41615,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1767197,
+        "bpv": 2.1942508840591226,
+        "mask_bytes": 78611,
+        "encode_seconds": 92.15052560000913,
+        "decode_seconds": 88.45284850001917
+      },
+      "jpeg_ls": {
+        "bytes": 1809354,
+        "encode_seconds": 0.07585789999575354,
+        "decode_seconds": 0.07411929999943823
+      }
+    },
+    {
+      "scan_id": 62974,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1753108,
+        "bpv": 2.1767571916719644,
+        "mask_bytes": 78611,
+        "encode_seconds": 92.66281300000264,
+        "decode_seconds": 88.52075019999756
+      },
+      "jpeg_ls": {
+        "bytes": 1797263,
+        "encode_seconds": 0.07786989997839555,
+        "decode_seconds": 0.08992090000538155
+      }
+    },
+    {
+      "scan_id": 78322,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1839799,
+        "bpv": 2.284397598140496,
+        "mask_bytes": 78611,
+        "encode_seconds": 92.05313949999982,
+        "decode_seconds": 87.55763410002692
+      },
+      "jpeg_ls": {
+        "bytes": 1881598,
+        "encode_seconds": 0.07205260000773706,
+        "decode_seconds": 0.07808620002469979
+      }
+    },
+    {
+      "scan_id": 87269,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1750669,
+        "bpv": 2.173728792514304,
+        "mask_bytes": 78611,
+        "encode_seconds": 92.13682029998745,
+        "decode_seconds": 88.208424499986
+      },
+      "jpeg_ls": {
+        "bytes": 1792954,
+        "encode_seconds": 0.07274719999986701,
+        "decode_seconds": 0.07190469998749904
+      }
+    },
+    {
+      "scan_id": 99700,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1807283,
+        "bpv": 2.244023909329307,
+        "mask_bytes": 78611,
+        "encode_seconds": 91.61608539998997,
+        "decode_seconds": 88.41129690001253
+      },
+      "jpeg_ls": {
+        "bytes": 1847591,
+        "encode_seconds": 0.07348230000934564,
+        "decode_seconds": 0.07554840002558194
+      }
+    },
+    {
+      "scan_id": 105756,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1751100,
+        "bpv": 2.1742639462809916,
+        "mask_bytes": 78611,
+        "encode_seconds": 91.58873340001446,
+        "decode_seconds": 87.93275680000079
+      },
+      "jpeg_ls": {
+        "bytes": 1797347,
+        "encode_seconds": 0.07236900000134483,
+        "decode_seconds": 0.06862179999006912
+      }
+    },
+    {
+      "scan_id": 135829,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1775469,
+        "bpv": 2.204521863080102,
+        "mask_bytes": 78611,
+        "encode_seconds": 93.13765499999863,
+        "decode_seconds": 88.78861210000468
+      },
+      "jpeg_ls": {
+        "bytes": 1818804,
+        "encode_seconds": 0.07648129999870434,
+        "decode_seconds": 0.08675180000136606
+      }
+    },
+    {
+      "scan_id": 142010,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1745872,
+        "bpv": 2.1677725683407503,
+        "mask_bytes": 78611,
+        "encode_seconds": 89.03587799999514,
+        "decode_seconds": 71.83308190002572
+      },
+      "jpeg_ls": {
+        "bytes": 1791314,
+        "encode_seconds": 0.06670480000320822,
+        "decode_seconds": 0.058365800010506064
+      }
+    },
+    {
+      "scan_id": 165362,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1783219,
+        "bpv": 2.2141446976319137,
+        "mask_bytes": 78611,
+        "encode_seconds": 89.31216299999505,
+        "decode_seconds": 71.73502279998502
+      },
+      "jpeg_ls": {
+        "bytes": 1827935,
+        "encode_seconds": 0.060830799979157746,
+        "decode_seconds": 0.056882400007452816
+      }
+    },
+    {
+      "scan_id": 300760,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1826781,
+        "bpv": 2.2682337194055946,
+        "mask_bytes": 78611,
+        "encode_seconds": 88.94112910001422,
+        "decode_seconds": 72.21115359998657
+      },
+      "jpeg_ls": {
+        "bytes": 1865261,
+        "encode_seconds": 0.05964809999568388,
+        "decode_seconds": 0.05937509998329915
+      }
+    },
+    {
+      "scan_id": 355280,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1766933,
+        "bpv": 2.1939230868563255,
+        "mask_bytes": 78611,
+        "encode_seconds": 89.47727159998612,
+        "decode_seconds": 71.48888819999411
+      },
+      "jpeg_ls": {
+        "bytes": 1810595,
+        "encode_seconds": 0.05733630000031553,
+        "decode_seconds": 0.05731400000513531
+      }
+    },
+    {
+      "scan_id": 378216,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1752777,
+        "bpv": 2.176346203512397,
+        "mask_bytes": 78611,
+        "encode_seconds": 89.54294059998938,
+        "decode_seconds": 71.16150720001315
+      },
+      "jpeg_ls": {
+        "bytes": 1796689,
+        "encode_seconds": 0.06106559999170713,
+        "decode_seconds": 0.05255220000981353
+      }
+    },
+    {
+      "scan_id": 448143,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1843349,
+        "bpv": 2.2888054771932613,
+        "mask_bytes": 78611,
+        "encode_seconds": 90.03473940002732,
+        "decode_seconds": 71.64963090000674
+      },
+      "jpeg_ls": {
+        "bytes": 1880503,
+        "encode_seconds": 0.0614911999728065,
+        "decode_seconds": 0.05980240000644699
+      }
+    },
+    {
+      "scan_id": 459453,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1771995,
+        "bpv": 2.2002083498887477,
+        "mask_bytes": 78611,
+        "encode_seconds": 89.59760649999953,
+        "decode_seconds": 70.97498339999584
+      },
+      "jpeg_ls": {
+        "bytes": 1815261,
+        "encode_seconds": 0.05840159999206662,
+        "decode_seconds": 0.060982499999227
+      }
+    },
+    {
+      "scan_id": 463457,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1764037,
+        "bpv": 2.190327250874126,
+        "mask_bytes": 78611,
+        "encode_seconds": 89.51300629999605,
+        "decode_seconds": 71.32944070000667
+      },
+      "jpeg_ls": {
+        "bytes": 1809314,
+        "encode_seconds": 0.05690379999577999,
+        "decode_seconds": 0.05900320000364445
+      }
+    },
+    {
+      "scan_id": 474960,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1770274,
+        "bpv": 2.1980714597902096,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.8858057000034,
+        "decode_seconds": 51.593759200011846
+      },
+      "jpeg_ls": {
+        "bytes": 1816884,
+        "encode_seconds": 0.060296300012851134,
+        "decode_seconds": 0.05963900001370348
+      }
+    },
+    {
+      "scan_id": 490864,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1803902,
+        "bpv": 2.2398258701525746,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.82081599999219,
+        "decode_seconds": 51.63375300000189
+      },
+      "jpeg_ls": {
+        "bytes": 1845526,
+        "encode_seconds": 0.06170570000540465,
+        "decode_seconds": 0.05706829999689944
+      }
+    },
+    {
+      "scan_id": 539274,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1759385,
+        "bpv": 2.1845510668308963,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.46542699998827,
+        "decode_seconds": 51.574889999988955
+      },
+      "jpeg_ls": {
+        "bytes": 1804258,
+        "encode_seconds": 0.06141600001137704,
+        "decode_seconds": 0.057907900016289204
+      }
+    },
+    {
+      "scan_id": 592344,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1780574,
+        "bpv": 2.2108605173235856,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.6489829000202,
+        "decode_seconds": 51.53163610000047
+      },
+      "jpeg_ls": {
+        "bytes": 1820234,
+        "encode_seconds": 0.05997250002110377,
+        "decode_seconds": 0.05807009999989532
+      }
+    },
+    {
+      "scan_id": 599436,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1774755,
+        "bpv": 2.203635320645264,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.47025929999654,
+        "decode_seconds": 51.781691200012574
+      },
+      "jpeg_ls": {
+        "bytes": 1815773,
+        "encode_seconds": 0.059499100025277585,
+        "decode_seconds": 0.05476610001642257
+      }
+    },
+    {
+      "scan_id": 790224,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1860384,
+        "bpv": 2.309957088366179,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.561641800013604,
+        "decode_seconds": 51.71705220002332
+      },
+      "jpeg_ls": {
+        "bytes": 1903774,
+        "encode_seconds": 0.06189579999772832,
+        "decode_seconds": 0.058716700004879385
+      }
+    },
+    {
+      "scan_id": 809576,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1821818,
+        "bpv": 2.262071380324221,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.50036820000969,
+        "decode_seconds": 51.522813099989435
+      },
+      "jpeg_ls": {
+        "bytes": 1859141,
+        "encode_seconds": 0.0614763000048697,
+        "decode_seconds": 0.05772670000442304
+      }
+    },
+    {
+      "scan_id": 827216,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1847909,
+        "bpv": 2.2944674288779403,
+        "mask_bytes": 78611,
+        "encode_seconds": 57.84196200000588,
+        "decode_seconds": 51.26991149998503
+      },
+      "jpeg_ls": {
+        "bytes": 1882316,
+        "encode_seconds": 0.07040759999654256,
+        "decode_seconds": 0.05308169999625534
+      }
+    },
+    {
+      "scan_id": 864608,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1783129,
+        "bpv": 2.2140329485855053,
+        "mask_bytes": 78611,
+        "encode_seconds": 34.58865879999939,
+        "decode_seconds": 35.38410460000159
+      },
+      "jpeg_ls": {
+        "bytes": 1826876,
+        "encode_seconds": 0.05473360000178218,
+        "decode_seconds": 0.04583610000554472
+      }
+    },
+    {
+      "scan_id": 903585,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1758973,
+        "bpv": 2.1840395045295615,
+        "mask_bytes": 78611,
+        "encode_seconds": 34.33626720000757,
+        "decode_seconds": 35.306336599984206
+      },
+      "jpeg_ls": {
+        "bytes": 1804393,
+        "encode_seconds": 0.05918820001534186,
+        "decode_seconds": 0.052833299996564165
+      }
+    },
+    {
+      "scan_id": 938957,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1761871,
+        "bpv": 2.1876378238239034,
+        "mask_bytes": 78611,
+        "encode_seconds": 34.58315069999662,
+        "decode_seconds": 35.28476050001336
+      },
+      "jpeg_ls": {
+        "bytes": 1808057,
+        "encode_seconds": 0.04345830000238493,
+        "decode_seconds": 0.04205370001727715
+      }
+    },
+    {
+      "scan_id": 940715,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1751288,
+        "bpv": 2.1744973776223775,
+        "mask_bytes": 78611,
+        "encode_seconds": 34.21267920001992,
+        "decode_seconds": 35.32559819999733
+      },
+      "jpeg_ls": {
+        "bytes": 1795344,
+        "encode_seconds": 0.04660500001045875,
+        "decode_seconds": 0.04448070001672022
+      }
+    },
+    {
+      "scan_id": 957886,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1751059,
+        "bpv": 2.1742130383820726,
+        "mask_bytes": 78611,
+        "encode_seconds": 34.50153670000145,
+        "decode_seconds": 35.11461449999479
+      },
+      "jpeg_ls": {
+        "bytes": 1796227,
+        "encode_seconds": 0.042635599995264784,
+        "decode_seconds": 0.041220600018277764
+      }
+    },
+    {
+      "scan_id": 971022,
+      "shape_zyx": [
+        176,
+        208,
+        176
+      ],
+      "voxels": 6443008,
+      "slices": 176,
+      "input_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+      "profile_sha256": "05b181a0ae5d78eac01f5bd0318929f5994ece9c19972ceff66cbe178c14d16e",
+      "exact_voxels": true,
+      "m2": {
+        "bytes": 1780415,
+        "bpv": 2.2106630940082646,
+        "mask_bytes": 78611,
+        "encode_seconds": 34.39657280000392,
+        "decode_seconds": 34.78177110000979
+      },
+      "jpeg_ls": {
+        "bytes": 1819956,
+        "encode_seconds": 0.04045100000803359,
+        "decode_seconds": 0.04015259997686371
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿Dataset,Cases,SCALE (bpv),Shared support (bpv),SCALE Collaborative (bpv),Saving (%)
+BraTS,125,1.418637,1.402448,1.401720,1.19
+IXI,117,3.657996,3.596270,3.546310,3.05
+MSD,266,0.987135,0.970751,0.968973,1.84

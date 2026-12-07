@@ -1,0 +1,91 @@
+{
+  "dataset": "msd-task01",
+  "case": "BRATS_744",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\msd-task01\\BRATS_744.stream",
+  "bytes": 2903894,
+  "off_bytes": 2908363,
+  "sha256": "943666b4121ca860fa51a2734558ffc0f47925082f1c87ffb5bff9d721d0117d",
+  "source": [
+    {
+      "sha256": "67da2fa309e22acd4aef29a3c1d8e7f2e9d6b8eb280e9104289bdc783680b36f",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 720083
+    },
+    {
+      "sha256": "6ef092d1bbb1f10830fd7c34007ef0a0cffb4b8ead87b204bfa534ec74030fb8",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 799547
+    },
+    {
+      "sha256": "8c67b04e9ec55c26011f8af67fc36b304f7d6a093bc32363c9531665cb62eac2",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 842506
+    },
+    {
+      "sha256": "20cde09976b20003a866f636955369b98fd4b3f53c1ba1c03f9dce37e62ac39d",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "independent_bytes": 639600
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "t1",
+      "off_bytes": 688461,
+      "on_bytes": null,
+      "bytes": 688461,
+      "sha256": "21bd362d93deb9e31a0da1221f0fa885eee8aed5b6d56502350d9e7c5b565d16",
+      "active": false
+    },
+    {
+      "mode": "t1ce",
+      "off_bytes": 769523,
+      "on_bytes": 766396,
+      "bytes": 766396,
+      "sha256": "61fd741e70804fe1d8209ef56210221b9b0c0b1120c1210de0f7862630531826",
+      "active": true
+    },
+    {
+      "mode": "t2",
+      "off_bytes": 810807,
+      "on_bytes": 809465,
+      "bytes": 809465,
+      "sha256": "fd5b6bffc5b350399518918b2a4d5414b543565f794be9f61c651ea422f51415",
+      "active": true
+    },
+    {
+      "mode": "flair",
+      "off_bytes": 607929,
+      "on_bytes": 608505,
+      "bytes": 607929,
+      "sha256": "00d0e4775ffe6278e64f3557e73e58fafded388847090113afb5525ecd3cbec6",
+      "active": false
+    }
+  ],
+  "encode_seconds": 114.82016399999884,
+  "protocol_sha256": "8973ad0969225e5de6640eb7568d4c53e66972e8f53a6961db67a438848d73d3"
+}

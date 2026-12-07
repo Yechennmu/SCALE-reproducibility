@@ -1,0 +1,40 @@
+{
+  "dataset": "msd-task01",
+  "cases_verified": 3,
+  "cases_expected": 3,
+  "volumes_verified": 12,
+  "cases_matched": 3,
+  "complete": true,
+  "comparison_complete": true,
+  "matched_voxels": 107136000,
+  "matched_totals": {
+    "no_mask_bytes": 13818962,
+    "shared_bytes": 11955104,
+    "no_mask_bpv": 1.0318818697729988,
+    "shared_bpv": 0.892704898446834,
+    "delta_bytes": 1863858
+  },
+  "per_case": [
+    {
+      "case": "BRATS_557",
+      "no_mask_bytes": 5585553,
+      "shared_bytes": 4933941,
+      "standalone": false,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_549",
+      "no_mask_bytes": 4172837,
+      "shared_bytes": 3517068,
+      "standalone": false,
+      "voxels": 35712000
+    },
+    {
+      "case": "BRATS_683",
+      "no_mask_bytes": 4060572,
+      "shared_bytes": 3504095,
+      "standalone": false,
+      "voxels": 35712000
+    }
+  ]
+}

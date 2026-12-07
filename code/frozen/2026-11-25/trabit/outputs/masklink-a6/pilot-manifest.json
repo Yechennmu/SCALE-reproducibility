@@ -1,0 +1,212 @@
+{
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "cases": {
+    "trabit": [
+      809576,
+      474960,
+      105756
+    ],
+    "brats": [
+      "BraTS2021_00094",
+      "BraTS2021_01499",
+      "BraTS2021_01587"
+    ],
+    "ixi": [
+      "IXI417-Guys-0939",
+      "IXI481-HH-2175",
+      "IXI596-IOP-1160"
+    ]
+  },
+  "volumes": [
+    {
+      "dataset": "trabit",
+      "case": 809576,
+      "modality": "T1",
+      "sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+      "voxels": 6443008,
+      "original_bytes": 1512179,
+      "jpegxl_bytes": 1729856
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "modality": "t1",
+      "sha256": "aac68db9dadc2680293197340470374b9d526b5bf6395821996f5211701fe72f",
+      "voxels": 8928000,
+      "original_bytes": 1060899,
+      "jpegxl_bytes": 1560134
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "modality": "t1ce",
+      "sha256": "61d19cda2d0ea92c03ac6699512ffc3dbe3e16b6430cf1d1cb0776940e01657c",
+      "voxels": 8928000,
+      "original_bytes": 1648931,
+      "jpegxl_bytes": 1882474
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "modality": "t2",
+      "sha256": "a186f38d172e16b1e3f701c0aa2cec7fe1ade883c62654624d3833e54cae09ea",
+      "voxels": 8928000,
+      "original_bytes": 1526312,
+      "jpegxl_bytes": 1712184
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_00094",
+      "modality": "flair",
+      "sha256": "fe54ba79d4d63889be03cf2eaceea98ab0941ac0d845f1899dabf798245662bb",
+      "voxels": 8928000,
+      "original_bytes": 1308417,
+      "jpegxl_bytes": 1640183
+    },
+    {
+      "dataset": "ixi",
+      "case": "IXI417-Guys-0939",
+      "modality": "T2",
+      "sha256": "2dec00341b058cf8b7bc216aad4858587a0c33b703a8c24975ca607bb37bf72f",
+      "voxels": 8519680,
+      "original_bytes": 4184466,
+      "jpegxl_bytes": 4289901
+    },
+    {
+      "dataset": "ixi",
+      "case": "IXI417-Guys-0939",
+      "modality": "PD",
+      "sha256": "8a56ac3ae5c958d327622a3abfb6750b41024643c66510d1e6860b0be4e2297a",
+      "voxels": 8519680,
+      "original_bytes": 4270889,
+      "jpegxl_bytes": 4452420
+    },
+    {
+      "dataset": "trabit",
+      "case": 474960,
+      "modality": "T1",
+      "sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+      "voxels": 6443008,
+      "original_bytes": 1470670,
+      "jpegxl_bytes": 1689180
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01499",
+      "modality": "t1",
+      "sha256": "7014186bfdd52e004d7c48dc8711546d5a21d2e70b547dbbca935257abbd341f",
+      "voxels": 8928000,
+      "original_bytes": 849727,
+      "jpegxl_bytes": 1385472
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01499",
+      "modality": "t1ce",
+      "sha256": "7b9d794e033f4da9aeff29b3a0ab3943305b1b23c93537ac907de8f16a6449cf",
+      "voxels": 8928000,
+      "original_bytes": 1149846,
+      "jpegxl_bytes": 1536045
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01499",
+      "modality": "t2",
+      "sha256": "3b1b6a52acb182e996ae685ee2e26cfacf7e38f2d5d024f7f818c219c205e5f9",
+      "voxels": 8928000,
+      "original_bytes": 895431,
+      "jpegxl_bytes": 1419938
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01499",
+      "modality": "flair",
+      "sha256": "3bb1d239dd08f1d7ab2cd05fc28e61aa30322cd3c21f2e2361e9f24e232a44a6",
+      "voxels": 8928000,
+      "original_bytes": 958299,
+      "jpegxl_bytes": 1272994
+    },
+    {
+      "dataset": "ixi",
+      "case": "IXI481-HH-2175",
+      "modality": "T2",
+      "sha256": "8b499daf162478a6f5d23e2c5c7d3952a91eeb4b158f05b476e6524f6b4a3395",
+      "voxels": 8519680,
+      "original_bytes": 4390557,
+      "jpegxl_bytes": 4572470
+    },
+    {
+      "dataset": "ixi",
+      "case": "IXI481-HH-2175",
+      "modality": "PD",
+      "sha256": "2ad4c931edb48e1043d97c401518841081c321df10beb2e71536bc487a5bb01a",
+      "voxels": 8519680,
+      "original_bytes": 4515334,
+      "jpegxl_bytes": 4808175
+    },
+    {
+      "dataset": "trabit",
+      "case": 105756,
+      "modality": "T1",
+      "sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+      "voxels": 6443008,
+      "original_bytes": 1448938,
+      "jpegxl_bytes": 1668110
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01587",
+      "modality": "t1",
+      "sha256": "a00df636abf3ca4d1be949cd290d9daef44882c79aff49f04d3831f8c8c48a34",
+      "voxels": 8928000,
+      "original_bytes": 5312864,
+      "jpegxl_bytes": 5675816
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01587",
+      "modality": "t1ce",
+      "sha256": "48a5c455390a5e201c271d812662fac38e18ba8c60d4092c53b91a11bc6e5118",
+      "voxels": 8928000,
+      "original_bytes": 5352662,
+      "jpegxl_bytes": 5771505
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01587",
+      "modality": "t2",
+      "sha256": "17829ac0e38ae8d1bdf59fd526b2bb405d3315c991237cfd2768db8e08bace50",
+      "voxels": 8928000,
+      "original_bytes": 5469893,
+      "jpegxl_bytes": 6054289
+    },
+    {
+      "dataset": "brats",
+      "case": "BraTS2021_01587",
+      "modality": "flair",
+      "sha256": "7dcadd8870ce9d3e5b5a06c528c66c6ee0a19a25e8ca6307afbe04f97c7ae84e",
+      "voxels": 8928000,
+      "original_bytes": 5363527,
+      "jpegxl_bytes": 5909420
+    },
+    {
+      "dataset": "ixi",
+      "case": "IXI596-IOP-1160",
+      "modality": "T2",
+      "sha256": "2e608a7265a61cd73e2de575b18ec88affba10ea61975b4b4f210de159bdfa6b",
+      "voxels": 8912896,
+      "original_bytes": 4541551,
+      "jpegxl_bytes": 4834663
+    },
+    {
+      "dataset": "ixi",
+      "case": "IXI596-IOP-1160",
+      "modality": "PD",
+      "sha256": "6fa3d3cdd7348d59304e7abbec060d8a0de22d6beb6037346c04eb32f67bcb2d",
+      "voxels": 8912896,
+      "original_bytes": 4669922,
+      "jpegxl_bytes": 5016500
+    }
+  ],
+  "scope": "Frozen pilot. Existing TRABIT timing cases, first two int16 plus first float32 from the locked BraTS ablation list, and first locked IXI case per site."
+}

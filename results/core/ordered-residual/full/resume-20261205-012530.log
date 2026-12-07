@@ -1,0 +1,1525 @@
+encoded brats BraTS2021_00792 t1 delta 0
+encoded brats BraTS2021_00792 t1ce delta -6213
+encoded ixi IXI023-Guys-0699 T2 delta 0
+verified msd-task01 BRATS_563 delta -6221
+encoded brats BraTS2021_00792 t2 delta 0
+encoded brats BraTS2021_00792 flair delta -165
+encoded ixi IXI023-Guys-0699 PD delta -85524
+encoded msd-task01 BRATS_512 t1 delta 0
+encoded msd-task01 BRATS_512 t1ce delta -13012
+verified brats BraTS2021_00792 delta -6378
+encoded msd-task01 BRATS_512 t2 delta -1959
+encoded brats BraTS2021_00793 t1 delta 0
+encoded msd-task01 BRATS_512 flair delta -1412
+encoded brats BraTS2021_00793 t1ce delta -6075
+verified ixi IXI023-Guys-0699 delta -85524
+encoded brats BraTS2021_00793 t2 delta 0
+encoded brats BraTS2021_00793 flair delta -464
+verified msd-task01 BRATS_512 delta -16383
+encoded ixi IXI375-Guys-0925 T2 delta 0
+encoded msd-task01 BRATS_571 t1 delta 0
+encoded msd-task01 BRATS_571 t1ce delta -3514
+verified brats BraTS2021_00793 delta -6539
+encoded msd-task01 BRATS_571 t2 delta -1307
+encoded ixi IXI375-Guys-0925 PD delta -114780
+encoded msd-task01 BRATS_571 flair delta -515
+encoded brats BraTS2021_00823 t1 delta 0
+encoded brats BraTS2021_00823 t1ce delta -9828
+verified ixi IXI375-Guys-0925 delta -114780
+encoded brats BraTS2021_00823 t2 delta -120
+verified msd-task01 BRATS_571 delta -5336
+encoded brats BraTS2021_00823 flair delta 0
+encoded ixi IXI459-Guys-0992 T2 delta 0
+encoded msd-task01 BRATS_723 t1 delta 0
+encoded msd-task01 BRATS_723 t1ce delta -913
+verified brats BraTS2021_00823 delta -9948
+encoded msd-task01 BRATS_723 t2 delta -282
+encoded msd-task01 BRATS_723 flair delta -1976
+encoded ixi IXI459-Guys-0992 PD delta -80069
+encoded brats BraTS2021_00838 t1 delta 0
+encoded brats BraTS2021_00838 t1ce delta -13
+verified msd-task01 BRATS_723 delta -3171
+encoded brats BraTS2021_00838 t2 delta 0
+encoded brats BraTS2021_00838 flair delta -179
+encoded ixi IXI138-Guys-0746 T2 delta 0
+verified ixi IXI459-Guys-0992 delta -80069
+encoded msd-task01 BRATS_594 t1 delta 0
+verified brats BraTS2021_00838 delta -192
+encoded msd-task01 BRATS_594 t1ce delta -6769
+encoded ixi IXI138-Guys-0746 PD delta -94032
+encoded msd-task01 BRATS_594 t2 delta -1600
+encoded brats BraTS2021_00839 t1 delta 0
+encoded msd-task01 BRATS_594 flair delta 0
+encoded brats BraTS2021_00839 t1ce delta -3866
+verified ixi IXI138-Guys-0746 delta -94032
+encoded brats BraTS2021_00839 t2 delta -150
+encoded brats BraTS2021_00839 flair delta -542
+verified msd-task01 BRATS_594 delta -8369
+encoded ixi IXI262-HH-1861 T2 delta 0
+encoded msd-task01 BRATS_623 t1 delta 0
+verified brats BraTS2021_00839 delta -4558
+encoded msd-task01 BRATS_623 t1ce delta -6058
+encoded msd-task01 BRATS_623 t2 delta -788
+encoded msd-task01 BRATS_623 flair delta -350
+encoded ixi IXI262-HH-1861 PD delta -114072
+encoded brats BraTS2021_01001 t1 delta 0
+encoded brats BraTS2021_01001 t1ce delta -2652
+verified msd-task01 BRATS_623 delta -7196
+encoded brats BraTS2021_01001 t2 delta -149
+encoded brats BraTS2021_01001 flair delta 0
+verified ixi IXI262-HH-1861 delta -114072
+encoded ixi IXI253-HH-1694 T2 delta 0
+encoded msd-task01 BRATS_494 t1 delta 0
+encoded msd-task01 BRATS_494 t1ce delta -1099
+verified brats BraTS2021_01001 delta -2801
+encoded msd-task01 BRATS_494 t2 delta -435
+encoded msd-task01 BRATS_494 flair delta -479
+encoded ixi IXI253-HH-1694 PD delta -119393
+encoded brats BraTS2021_01009 t1 delta 0
+verified msd-task01 BRATS_494 delta -2013
+encoded brats BraTS2021_01009 t1ce delta -84
+encoded brats BraTS2021_01009 t2 delta -383
+encoded brats BraTS2021_01009 flair delta 0
+verified ixi IXI253-HH-1694 delta -119393
+encoded ixi IXI481-HH-2175 T2 delta 0
+encoded msd-task01 BRATS_740 t1 delta 0
+encoded msd-task01 BRATS_740 t1ce delta -355
+verified brats BraTS2021_01009 delta -467
+encoded msd-task01 BRATS_740 t2 delta 0
+encoded msd-task01 BRATS_740 flair delta 0
+encoded ixi IXI481-HH-2175 PD delta -156299
+encoded brats BraTS2021_01024 t1 delta 0
+encoded brats BraTS2021_01024 t1ce delta -6007
+verified msd-task01 BRATS_740 delta -355
+encoded brats BraTS2021_01024 t2 delta -87
+encoded brats BraTS2021_01024 flair delta -104
+verified ixi IXI481-HH-2175 delta -156299
+encoded ixi IXI094-HH-1355 T2 delta 0
+encoded msd-task01 BRATS_640 t1 delta 0
+encoded msd-task01 BRATS_640 t1ce delta -4985
+verified brats BraTS2021_01024 delta -6198
+encoded msd-task01 BRATS_640 t2 delta -711
+encoded msd-task01 BRATS_640 flair delta -667
+encoded ixi IXI094-HH-1355 PD delta -159730
+encoded brats BraTS2021_01028 t1 delta 0
+encoded brats BraTS2021_01028 t1ce delta 0
+verified msd-task01 BRATS_640 delta -6363
+encoded brats BraTS2021_01028 t2 delta -332
+encoded brats BraTS2021_01028 flair delta 0
+verified ixi IXI094-HH-1355 delta -159730
+encoded ixi IXI586-HH-2451 T2 delta 0
+encoded msd-task01 BRATS_486 t1 delta 0
+encoded msd-task01 BRATS_486 t1ce delta -3792
+verified brats BraTS2021_01028 delta -332
+encoded msd-task01 BRATS_486 t2 delta -5051
+encoded ixi IXI586-HH-2451 PD delta -126060
+encoded msd-task01 BRATS_486 flair delta -1922
+encoded brats BraTS2021_01045 t1 delta 0
+encoded brats BraTS2021_01045 t1ce delta -2524
+verified ixi IXI586-HH-2451 delta -126060
+encoded brats BraTS2021_01045 t2 delta 0
+encoded brats BraTS2021_01045 flair delta -138
+verified msd-task01 BRATS_486 delta -10765
+encoded ixi IXI605-HH-2598 T2 delta 0
+encoded msd-task01 BRATS_631 t1 delta 0
+verified brats BraTS2021_01045 delta -2662
+encoded msd-task01 BRATS_631 t1ce delta -7747
+encoded msd-task01 BRATS_631 t2 delta -1670
+encoded ixi IXI605-HH-2598 PD delta -126028
+encoded msd-task01 BRATS_631 flair delta -2216
+encoded brats BraTS2021_01052 t1 delta 0
+encoded brats BraTS2021_01052 t1ce delta -2522
+verified ixi IXI605-HH-2598 delta -126028
+encoded brats BraTS2021_01052 t2 delta -335
+encoded brats BraTS2021_01052 flair delta -247
+verified msd-task01 BRATS_631 delta -11633
+encoded ixi IXI202-HH-1526 T2 delta 0
+encoded msd-task01 BRATS_586 t1 delta 0
+encoded msd-task01 BRATS_586 t1ce delta -3647
+verified brats BraTS2021_01052 delta -3104
+encoded msd-task01 BRATS_586 t2 delta -2785
+encoded ixi IXI202-HH-1526 PD delta -104768
+encoded msd-task01 BRATS_586 flair delta -1285
+encoded brats BraTS2021_01062 t1 delta 0
+encoded brats BraTS2021_01062 t1ce delta -1542
+verified ixi IXI202-HH-1526 delta -104768
+encoded brats BraTS2021_01062 t2 delta 0
+encoded brats BraTS2021_01062 flair delta 0
+verified msd-task01 BRATS_586 delta -7717
+encoded ixi IXI059-HH-1284 T2 delta 0
+encoded msd-task01 BRATS_731 t1 delta 0
+verified brats BraTS2021_01062 delta -1542
+encoded msd-task01 BRATS_731 t1ce delta 0
+encoded msd-task01 BRATS_731 t2 delta 0
+encoded ixi IXI059-HH-1284 PD delta -128090
+encoded msd-task01 BRATS_731 flair delta 0
+encoded brats BraTS2021_01089 t1 delta 0
+encoded brats BraTS2021_01089 t1ce delta -3732
+verified ixi IXI059-HH-1284 delta -128090
+encoded brats BraTS2021_01089 t2 delta -201
+encoded brats BraTS2021_01089 flair delta 0
+verified msd-task01 BRATS_731 delta 0
+encoded ixi IXI148-HH-1453 T2 delta 0
+encoded msd-task01 BRATS_498 t1 delta 0
+encoded msd-task01 BRATS_498 t1ce delta -13818
+verified brats BraTS2021_01089 delta -3933
+encoded msd-task01 BRATS_498 t2 delta -1874
+encoded msd-task01 BRATS_498 flair delta -3644
+encoded ixi IXI148-HH-1453 PD delta -132014
+encoded brats BraTS2021_01098 t1 delta 0
+verified msd-task01 BRATS_498 delta -19336
+encoded brats BraTS2021_01098 t1ce delta -3684
+encoded brats BraTS2021_01098 t2 delta -576
+verified ixi IXI148-HH-1453 delta -132014
+encoded brats BraTS2021_01098 flair delta -380
+encoded ixi IXI168-HH-1607 T2 delta 0
+encoded msd-task01 BRATS_598 t1 delta 0
+encoded msd-task01 BRATS_598 t1ce delta -6865
+verified brats BraTS2021_01098 delta -4640
+encoded msd-task01 BRATS_598 t2 delta -2116
+encoded ixi IXI168-HH-1607 PD delta -144611
+encoded brats BraTS2021_01099 t1 delta 0
+encoded msd-task01 BRATS_598 flair delta -1732
+encoded brats BraTS2021_01099 t1ce delta -4818
+verified ixi IXI168-HH-1607 delta -144611
+encoded brats BraTS2021_01099 t2 delta -510
+encoded brats BraTS2021_01099 flair delta -354
+verified msd-task01 BRATS_598 delta -10713
+encoded ixi IXI146-HH-1389 T2 delta 0
+encoded msd-task01 BRATS_652 t1 delta 0
+verified brats BraTS2021_01099 delta -5682
+encoded msd-task01 BRATS_652 t1ce delta -5399
+encoded msd-task01 BRATS_652 t2 delta 0
+encoded ixi IXI146-HH-1389 PD delta -142857
+encoded msd-task01 BRATS_652 flair delta 0
+encoded brats BraTS2021_01110 t1 delta 0
+encoded brats BraTS2021_01110 t1ce delta -1286
+verified ixi IXI146-HH-1389 delta -142857
+encoded brats BraTS2021_01110 t2 delta 0
+encoded brats BraTS2021_01110 flair delta 0
+verified msd-task01 BRATS_652 delta -5399
+encoded ixi IXI387-HH-2101 T2 delta 0
+encoded msd-task01 BRATS_607 t1 delta 0
+verified brats BraTS2021_01110 delta -1286
+encoded msd-task01 BRATS_607 t1ce delta -4864
+encoded msd-task01 BRATS_607 t2 delta -2043
+encoded msd-task01 BRATS_607 flair delta -504
+encoded ixi IXI387-HH-2101 PD delta -62270
+encoded brats BraTS2021_01113 t1 delta 0
+encoded brats BraTS2021_01113 t1ce delta -4207
+verified msd-task01 BRATS_607 delta -7411
+encoded brats BraTS2021_01113 t2 delta -219
+encoded brats BraTS2021_01113 flair delta 0
+verified ixi IXI387-HH-2101 delta -62270
+encoded ixi IXI440-HH-2127 T2 delta 0
+encoded msd-task01 BRATS_707 t1 delta 0
+encoded msd-task01 BRATS_707 t1ce delta 0
+verified brats BraTS2021_01113 delta -4426
+encoded msd-task01 BRATS_707 t2 delta 0
+encoded msd-task01 BRATS_707 flair delta -83
+encoded ixi IXI440-HH-2127 PD delta -130613
+encoded brats BraTS2021_01130 t1 delta 0
+encoded brats BraTS2021_01130 t1ce delta -1006
+verified msd-task01 BRATS_707 delta -83
+encoded brats BraTS2021_01130 t2 delta -53
+encoded brats BraTS2021_01130 flair delta 0
+verified ixi IXI440-HH-2127 delta -130613
+encoded ixi IXI385-HH-2078 T2 delta 0
+encoded msd-task01 BRATS_619 t1 delta 0
+encoded msd-task01 BRATS_619 t1ce delta -4226
+verified brats BraTS2021_01130 delta -1059
+encoded msd-task01 BRATS_619 t2 delta -1407
+encoded msd-task01 BRATS_619 flair delta -236
+encoded ixi IXI385-HH-2078 PD delta -150910
+encoded brats BraTS2021_01133 t1 delta 0
+verified msd-task01 BRATS_619 delta -5869
+encoded brats BraTS2021_01133 t1ce delta -5218
+encoded brats BraTS2021_01133 t2 delta -188
+encoded brats BraTS2021_01133 flair delta 0
+verified ixi IXI385-HH-2078 delta -150910
+encoded ixi IXI537-HH-2378 T2 delta 0
+encoded msd-task01 BRATS_719 t1 delta 0
+encoded msd-task01 BRATS_719 t1ce delta -9177
+verified brats BraTS2021_01133 delta -5406
+encoded msd-task01 BRATS_719 t2 delta 0
+encoded msd-task01 BRATS_719 flair delta 0
+encoded ixi IXI537-HH-2378 PD delta -129078
+encoded brats BraTS2021_01153 t1 delta 0
+verified msd-task01 BRATS_719 delta -9177
+encoded brats BraTS2021_01153 t1ce delta -3365
+encoded brats BraTS2021_01153 t2 delta 0
+verified ixi IXI537-HH-2378 delta -129078
+encoded brats BraTS2021_01153 flair delta 0
+encoded ixi IXI354-HH-2024 T2 delta 0
+encoded msd-task01 BRATS_664 t1 delta 0
+encoded msd-task01 BRATS_664 t1ce delta -4774
+verified brats BraTS2021_01153 delta -3365
+encoded msd-task01 BRATS_664 t2 delta -527
+encoded ixi IXI354-HH-2024 PD delta -146697
+encoded msd-task01 BRATS_664 flair delta 0
+encoded brats BraTS2021_01154 t1 delta 0
+encoded brats BraTS2021_01154 t1ce delta -4091
+verified ixi IXI354-HH-2024 delta -146697
+encoded brats BraTS2021_01154 t2 delta 0
+encoded brats BraTS2021_01154 flair delta 0
+verified msd-task01 BRATS_664 delta -5301
+encoded ixi IXI546-HH-2450 T2 delta 0
+encoded msd-task01 BRATS_715 t1 delta 0
+verified brats BraTS2021_01154 delta -4091
+encoded msd-task01 BRATS_715 t1ce delta -3299
+encoded msd-task01 BRATS_715 t2 delta -3804
+encoded msd-task01 BRATS_715 flair delta -792
+encoded ixi IXI546-HH-2450 PD delta -127507
+encoded brats BraTS2021_01156 t1 delta 0
+encoded brats BraTS2021_01156 t1ce delta 0
+verified msd-task01 BRATS_715 delta -7895
+encoded brats BraTS2021_01156 t2 delta -1020
+encoded brats BraTS2021_01156 flair delta -1489
+verified ixi IXI546-HH-2450 delta -127507
+encoded ixi IXI599-HH-2659 T2 delta 0
+encoded msd-task01 BRATS_615 t1 delta 0
+verified brats BraTS2021_01156 delta -2509
+encoded msd-task01 BRATS_615 t1ce delta -9119
+encoded msd-task01 BRATS_615 t2 delta -540
+encoded ixi IXI599-HH-2659 PD delta -148187
+encoded msd-task01 BRATS_615 flair delta -2454
+encoded brats BraTS2021_01188 t1 delta 0
+encoded brats BraTS2021_01188 t1ce delta 0
+encoded brats BraTS2021_01188 t2 delta 0
+verified ixi IXI599-HH-2659 delta -148187
+encoded brats BraTS2021_01188 flair delta 0
+verified msd-task01 BRATS_615 delta -12113
+encoded ixi IXI633-HH-2689 T2 delta 0
+encoded msd-task01 BRATS_668 t1 delta 0
+verified brats BraTS2021_01188 delta 0
+encoded msd-task01 BRATS_668 t1ce delta -3219
+encoded msd-task01 BRATS_668 t2 delta 0
+encoded ixi IXI633-HH-2689 PD delta -126510
+encoded msd-task01 BRATS_668 flair delta 0
+encoded brats BraTS2021_01198 t1 delta 0
+encoded brats BraTS2021_01198 t1ce delta -3567
+verified ixi IXI633-HH-2689 delta -126510
+encoded brats BraTS2021_01198 t2 delta 0
+encoded brats BraTS2021_01198 flair delta 0
+verified msd-task01 BRATS_668 delta -3219
+encoded ixi IXI559-HH-2394 T2 delta 0
+encoded msd-task01 BRATS_676 t1 delta 0
+encoded msd-task01 BRATS_676 t1ce delta -3048
+verified brats BraTS2021_01198 delta -3567
+encoded msd-task01 BRATS_676 t2 delta -1015
+encoded msd-task01 BRATS_676 flair delta -780
+encoded ixi IXI559-HH-2394 PD delta -119598
+encoded brats BraTS2021_01200 t1 delta 0
+encoded brats BraTS2021_01200 t1ce delta -4155
+verified msd-task01 BRATS_676 delta -4843
+encoded brats BraTS2021_01200 t2 delta 0
+encoded brats BraTS2021_01200 flair delta 0
+encoded ixi IXI296-HH-1970 T2 delta 0
+verified ixi IXI559-HH-2394 delta -119598
+encoded msd-task01 BRATS_516 t1 delta 0
+verified brats BraTS2021_01200 delta -4155
+encoded msd-task01 BRATS_516 t1ce delta -82
+encoded ixi IXI296-HH-1970 PD delta -119558
+encoded msd-task01 BRATS_516 t2 delta 0
+encoded brats BraTS2021_01207 t1 delta 0
+encoded msd-task01 BRATS_516 flair delta -1257
+encoded brats BraTS2021_01207 t1ce delta -2386
+verified ixi IXI296-HH-1970 delta -119558
+encoded brats BraTS2021_01207 t2 delta -1112
+encoded brats BraTS2021_01207 flair delta -48
+verified msd-task01 BRATS_516 delta -1339
+encoded ixi IXI525-HH-2413 T2 delta 0
+encoded msd-task01 BRATS_508 t1 delta 0
+encoded msd-task01 BRATS_508 t1ce delta 0
+verified brats BraTS2021_01207 delta -3546
+encoded msd-task01 BRATS_508 t2 delta -364
+encoded ixi IXI525-HH-2413 PD delta -138401
+encoded msd-task01 BRATS_508 flair delta -861
+encoded brats BraTS2021_01216 t1 delta 0
+encoded brats BraTS2021_01216 t1ce delta -5380
+verified ixi IXI525-HH-2413 delta -138401
+encoded brats BraTS2021_01216 t2 delta -2713
+encoded brats BraTS2021_01216 flair delta -527
+verified msd-task01 BRATS_508 delta -1225
+encoded ixi IXI313-HH-2241 T2 delta 0
+encoded msd-task01 BRATS_575 t1 delta 0
+encoded msd-task01 BRATS_575 t1ce delta -7169
+verified brats BraTS2021_01216 delta -8620
+encoded msd-task01 BRATS_575 t2 delta 0
+encoded msd-task01 BRATS_575 flair delta 0
+encoded ixi IXI313-HH-2241 PD delta -181351
+encoded brats BraTS2021_01230 t1 delta 0
+encoded brats BraTS2021_01230 t1ce delta -4031
+verified msd-task01 BRATS_575 delta -7169
+encoded brats BraTS2021_01230 t2 delta 0
+encoded brats BraTS2021_01230 flair delta 0
+verified ixi IXI313-HH-2241 delta -181351
+encoded ixi IXI242-HH-1722 T2 delta 0
+encoded msd-task01 BRATS_504 t1 delta 0
+encoded msd-task01 BRATS_504 t1ce delta -1455
+verified brats BraTS2021_01230 delta -4031
+encoded msd-task01 BRATS_504 t2 delta 0
+encoded ixi IXI242-HH-1722 PD delta -122904
+encoded msd-task01 BRATS_504 flair delta -3532
+encoded brats BraTS2021_01239 t1 delta 0
+encoded brats BraTS2021_01239 t1ce delta -1737
+encoded brats BraTS2021_01239 t2 delta -204
+verified ixi IXI242-HH-1722 delta -122904
+encoded brats BraTS2021_01239 flair delta -181
+verified msd-task01 BRATS_504 delta -4987
+encoded ixi IXI451-HH-2212 T2 delta 0
+encoded msd-task01 BRATS_579 t1 delta 0
+encoded msd-task01 BRATS_579 t1ce delta -8808
+verified brats BraTS2021_01239 delta -2122
+encoded msd-task01 BRATS_579 t2 delta -1337
+encoded msd-task01 BRATS_579 flair delta -1980
+encoded ixi IXI451-HH-2212 PD delta -135627
+encoded brats BraTS2021_01243 t1 delta 0
+encoded brats BraTS2021_01243 t1ce delta -3960
+verified msd-task01 BRATS_579 delta -12125
+encoded brats BraTS2021_01243 t2 delta -2722
+encoded brats BraTS2021_01243 flair delta -427
+verified ixi IXI451-HH-2212 delta -135627
+encoded ixi IXI226-HH-1618 T2 delta 0
+encoded msd-task01 BRATS_567 t1 delta 0
+verified brats BraTS2021_01243 delta -7109
+encoded msd-task01 BRATS_567 t1ce delta -12673
+encoded msd-task01 BRATS_567 t2 delta -995
+encoded ixi IXI226-HH-1618 PD delta -116282
+encoded msd-task01 BRATS_567 flair delta -1623
+encoded brats BraTS2021_01258 t1 delta 0
+encoded brats BraTS2021_01258 t1ce delta -4403
+verified ixi IXI226-HH-1618 delta -116282
+encoded brats BraTS2021_01258 t2 delta -2359
+encoded brats BraTS2021_01258 flair delta -180
+verified msd-task01 BRATS_567 delta -15291
+encoded msd-task01 BRATS_685 t1 delta 0
+encoded ixi IXI173-HH-1590 T2 delta 0
+encoded msd-task01 BRATS_685 t1ce delta -6579
+verified brats BraTS2021_01258 delta -6942
+encoded msd-task01 BRATS_685 t2 delta -306
+encoded msd-task01 BRATS_685 flair delta 0
+encoded brats BraTS2021_01307 t1 delta 0
+encoded ixi IXI173-HH-1590 PD delta -116814
+encoded brats BraTS2021_01307 t1ce delta 0
+verified msd-task01 BRATS_685 delta -6885
+encoded brats BraTS2021_01307 t2 delta 0
+encoded brats BraTS2021_01307 flair delta 0
+verified ixi IXI173-HH-1590 delta -116814
+encoded ixi IXI072-HH-2324 T2 delta 0
+encoded msd-task01 BRATS_532 t1 delta 0
+encoded msd-task01 BRATS_532 t1ce delta 0
+verified brats BraTS2021_01307 delta 0
+encoded msd-task01 BRATS_532 t2 delta -613
+encoded msd-task01 BRATS_532 flair delta -277
+encoded ixi IXI072-HH-2324 PD delta -111509
+encoded brats BraTS2021_01314 t1 delta 0
+encoded brats BraTS2021_01314 t1ce delta -236
+verified msd-task01 BRATS_532 delta -890
+encoded brats BraTS2021_01314 t2 delta -273
+encoded brats BraTS2021_01314 flair delta -84
+verified ixi IXI072-HH-2324 delta -111509
+encoded ixi IXI067-HH-1356 T2 delta 0
+encoded msd-task01 BRATS_551 t1 delta 0
+encoded msd-task01 BRATS_551 t1ce delta -6032
+verified brats BraTS2021_01314 delta -593
+encoded msd-task01 BRATS_551 t2 delta 0
+encoded ixi IXI067-HH-1356 PD delta -162014
+encoded msd-task01 BRATS_551 flair delta -1500
+encoded brats BraTS2021_01320 t1 delta 0
+encoded brats BraTS2021_01320 t1ce delta -328
+verified ixi IXI067-HH-1356 delta -162014
+encoded brats BraTS2021_01320 t2 delta 0
+encoded brats BraTS2021_01320 flair delta 0
+verified msd-task01 BRATS_551 delta -7532
+encoded msd-task01 BRATS_520 t1 delta 0
+encoded ixi IXI280-HH-1860 T2 delta 0
+encoded msd-task01 BRATS_520 t1ce delta -14028
+verified brats BraTS2021_01320 delta -328
+encoded msd-task01 BRATS_520 t2 delta 0
+encoded msd-task01 BRATS_520 flair delta -1042
+encoded ixi IXI280-HH-1860 PD delta -117544
+encoded brats BraTS2021_01344 t1 delta 0
+encoded brats BraTS2021_01344 t1ce delta -4622
+verified msd-task01 BRATS_520 delta -15070
+encoded brats BraTS2021_01344 t2 delta -446
+encoded brats BraTS2021_01344 flair delta -376
+verified ixi IXI280-HH-1860 delta -117544
+encoded ixi IXI567-HH-2536 T2 delta 0
+encoded msd-task01 BRATS_697 t1 delta 0
+encoded msd-task01 BRATS_697 t1ce delta -311
+verified brats BraTS2021_01344 delta -5444
+encoded msd-task01 BRATS_697 t2 delta 0
+encoded msd-task01 BRATS_697 flair delta -1941
+encoded ixi IXI567-HH-2536 PD delta -98592
+encoded brats BraTS2021_01347 t1 delta 0
+encoded brats BraTS2021_01347 t1ce delta -5292
+verified msd-task01 BRATS_697 delta -2252
+encoded brats BraTS2021_01347 t2 delta -194
+encoded brats BraTS2021_01347 flair delta -161
+verified ixi IXI567-HH-2536 delta -98592
+encoded ixi IXI444-HH-2270 T2 delta 0
+encoded msd-task01 BRATS_689 t1 delta 0
+encoded msd-task01 BRATS_689 t1ce delta -2362
+verified brats BraTS2021_01347 delta -5647
+encoded msd-task01 BRATS_689 t2 delta -2516
+encoded msd-task01 BRATS_689 flair delta -357
+encoded ixi IXI444-HH-2270 PD delta -137599
+encoded brats BraTS2021_01366 t1 delta 0
+encoded brats BraTS2021_01366 t1ce delta -3779
+verified msd-task01 BRATS_689 delta -5235
+encoded brats BraTS2021_01366 t2 delta -692
+encoded brats BraTS2021_01366 flair delta -149
+verified ixi IXI444-HH-2270 delta -137599
+encoded ixi IXI638-HH-2786 T2 delta 0
+encoded msd-task01 BRATS_543 t1 delta 0
+verified brats BraTS2021_01366 delta -4620
+encoded msd-task01 BRATS_543 t1ce delta -2749
+encoded msd-task01 BRATS_543 t2 delta -1151
+encoded ixi IXI638-HH-2786 PD delta -143149
+encoded msd-task01 BRATS_543 flair delta -423
+encoded brats BraTS2021_01372 t1 delta 0
+encoded brats BraTS2021_01372 t1ce delta -4689
+encoded brats BraTS2021_01372 t2 delta -631
+verified ixi IXI638-HH-2786 delta -143149
+encoded brats BraTS2021_01372 flair delta -415
+verified msd-task01 BRATS_543 delta -4323
+encoded msd-task01 BRATS_518 t1 delta 0
+encoded ixi IXI515-HH-2377 T2 delta 0
+encoded msd-task01 BRATS_518 t1ce delta -8839
+verified brats BraTS2021_01372 delta -5735
+encoded msd-task01 BRATS_518 t2 delta -538
+encoded msd-task01 BRATS_518 flair delta -479
+encoded ixi IXI515-HH-2377 PD delta -127484
+encoded brats BraTS2021_01392 t1 delta 0
+encoded brats BraTS2021_01392 t1ce delta -6036
+verified msd-task01 BRATS_518 delta -9856
+encoded brats BraTS2021_01392 t2 delta -434
+encoded brats BraTS2021_01392 flair delta -190
+verified ixi IXI515-HH-2377 delta -127484
+encoded ixi IXI631-HH-2651 T2 delta 0
+encoded msd-task01 BRATS_565 t1 delta 0
+encoded msd-task01 BRATS_565 t1ce delta -5822
+verified brats BraTS2021_01392 delta -6660
+encoded msd-task01 BRATS_565 t2 delta 0
+encoded ixi IXI631-HH-2651 PD delta -101754
+encoded msd-task01 BRATS_565 flair delta -3136
+encoded brats BraTS2021_01413 t1 delta 0
+encoded brats BraTS2021_01413 t1ce delta -6372
+verified ixi IXI631-HH-2651 delta -101754
+encoded brats BraTS2021_01413 t2 delta -492
+encoded brats BraTS2021_01413 flair delta -600
+verified msd-task01 BRATS_565 delta -8958
+encoded msd-task01 BRATS_506 t1 delta 0
+encoded ixi IXI105-HH-1471 T2 delta 0
+encoded msd-task01 BRATS_506 t1ce delta -3630
+verified brats BraTS2021_01413 delta -7464
+encoded msd-task01 BRATS_506 t2 delta 0
+encoded msd-task01 BRATS_506 flair delta -2315
+encoded ixi IXI105-HH-1471 PD delta -126393
+encoded brats BraTS2021_01419 t1 delta 0
+encoded brats BraTS2021_01419 t1ce delta -4389
+verified msd-task01 BRATS_506 delta -5945
+encoded brats BraTS2021_01419 t2 delta 0
+encoded brats BraTS2021_01419 flair delta -719
+verified ixi IXI105-HH-1471 delta -126393
+encoded ixi IXI083-HH-1357 T2 delta 0
+encoded msd-task01 BRATS_577 t1 delta 0
+verified brats BraTS2021_01419 delta -5108
+encoded msd-task01 BRATS_577 t1ce delta -6596
+encoded msd-task01 BRATS_577 t2 delta 0
+encoded ixi IXI083-HH-1357 PD delta -142688
+encoded msd-task01 BRATS_577 flair delta -299
+encoded brats BraTS2021_01421 t1 delta 0
+encoded brats BraTS2021_01421 t1ce delta -6409
+encoded brats BraTS2021_01421 t2 delta -157
+verified ixi IXI083-HH-1357 delta -142688
+encoded brats BraTS2021_01421 flair delta -2084
+verified msd-task01 BRATS_577 delta -6895
+encoded ixi IXI232-IOP-0898 T2 delta 0
+encoded msd-task01 BRATS_514 t1 delta 0
+verified brats BraTS2021_01421 delta -8650
+encoded msd-task01 BRATS_514 t1ce delta -15789
+encoded msd-task01 BRATS_514 t2 delta -1034
+encoded ixi IXI232-IOP-0898 PD delta -26664
+encoded brats BraTS2021_01448 t1 delta 0
+encoded msd-task01 BRATS_514 flair delta -3226
+encoded brats BraTS2021_01448 t1ce delta -1829
+verified ixi IXI232-IOP-0898 delta -26664
+encoded brats BraTS2021_01448 t2 delta -326
+encoded brats BraTS2021_01448 flair delta 0
+verified msd-task01 BRATS_514 delta -20049
+encoded ixi IXI464-IOP-1029 T2 delta 0
+encoded msd-task01 BRATS_569 t1 delta 0
+encoded msd-task01 BRATS_569 t1ce delta -13
+verified brats BraTS2021_01448 delta -2155
+encoded msd-task01 BRATS_569 t2 delta -397
+encoded ixi IXI464-IOP-1029 PD delta -40154
+encoded msd-task01 BRATS_569 flair delta -614
+encoded brats BraTS2021_01457 t1 delta 0
+encoded brats BraTS2021_01457 t1ce delta 0
+verified ixi IXI464-IOP-1029 delta -40154
+encoded brats BraTS2021_01457 t2 delta -57
+encoded brats BraTS2021_01457 flair delta 0
+verified msd-task01 BRATS_569 delta -1024
+encoded ixi IXI314-IOP-0889 T2 delta 0
+encoded msd-task01 BRATS_541 t1 delta 0
+verified brats BraTS2021_01457 delta -57
+encoded msd-task01 BRATS_541 t1ce delta -1413
+encoded msd-task01 BRATS_541 t2 delta 0
+encoded ixi IXI314-IOP-0889 PD delta -37624
+encoded msd-task01 BRATS_541 flair delta -980
+encoded brats BraTS2021_01462 t1 delta 0
+encoded brats BraTS2021_01462 t1ce delta 0
+verified ixi IXI314-IOP-0889 delta -37624
+encoded brats BraTS2021_01462 t2 delta -501
+encoded brats BraTS2021_01462 flair delta 0
+verified msd-task01 BRATS_541 delta -2393
+encoded ixi IXI231-IOP-0866 T2 delta 0
+encoded msd-task01 BRATS_522 t1 delta 0
+verified brats BraTS2021_01462 delta -501
+encoded msd-task01 BRATS_522 t1ce delta -20741
+encoded msd-task01 BRATS_522 t2 delta -3765
+encoded ixi IXI231-IOP-0866 PD delta -63883
+encoded brats BraTS2021_01475 t1 delta 0
+encoded msd-task01 BRATS_522 flair delta -5584
+encoded brats BraTS2021_01475 t1ce delta 0
+verified ixi IXI231-IOP-0866 delta -63883
+encoded brats BraTS2021_01475 t2 delta 0
+encoded brats BraTS2021_01475 flair delta -179
+verified msd-task01 BRATS_522 delta -30090
+encoded ixi IXI463-IOP-1043 T2 delta 0
+encoded msd-task01 BRATS_695 t1 delta 0
+encoded msd-task01 BRATS_695 t1ce delta -2291
+verified brats BraTS2021_01475 delta -179
+encoded msd-task01 BRATS_695 t2 delta 0
+encoded msd-task01 BRATS_695 flair delta -928
+encoded ixi IXI463-IOP-1043 PD delta -80751
+encoded brats BraTS2021_01477 t1 delta 0
+encoded brats BraTS2021_01477 t1ce delta -138
+verified msd-task01 BRATS_695 delta -3219
+encoded brats BraTS2021_01477 t2 delta 0
+encoded brats BraTS2021_01477 flair delta -545
+verified ixi IXI463-IOP-1043 delta -80751
+encoded ixi IXI469-IOP-1136 T2 delta 0
+encoded msd-task01 BRATS_699 t1 delta 0
+encoded msd-task01 BRATS_699 t1ce delta -2439
+verified brats BraTS2021_01477 delta -683
+encoded msd-task01 BRATS_699 t2 delta -392
+encoded ixi IXI469-IOP-1136 PD delta -30496
+encoded msd-task01 BRATS_699 flair delta -822
+encoded brats BraTS2021_01478 t1 delta 0
+encoded brats BraTS2021_01478 t1ce delta 0
+verified ixi IXI469-IOP-1136 delta -30496
+encoded brats BraTS2021_01478 t2 delta 0
+encoded brats BraTS2021_01478 flair delta -852
+verified msd-task01 BRATS_699 delta -3653
+encoded ixi IXI574-IOP-1156 T2 delta 0
+encoded msd-task01 BRATS_553 t1 delta 0
+encoded msd-task01 BRATS_553 t1ce delta -1932
+verified brats BraTS2021_01478 delta -852
+encoded msd-task01 BRATS_553 t2 delta 0
+encoded msd-task01 BRATS_553 flair delta 0
+encoded ixi IXI574-IOP-1156 PD delta -66283
+encoded brats BraTS2021_01479 t1 delta 0
+encoded brats BraTS2021_01479 t1ce delta 0
+verified msd-task01 BRATS_553 delta -1932
+encoded brats BraTS2021_01479 t2 delta -28
+encoded brats BraTS2021_01479 flair delta -476
+verified ixi IXI574-IOP-1156 delta -66283
+encoded ixi IXI434-IOP-1010 T2 delta 0
+encoded msd-task01 BRATS_687 t1 delta 0
+encoded msd-task01 BRATS_687 t1ce delta -6002
+verified brats BraTS2021_01479 delta -504
+encoded msd-task01 BRATS_687 t2 delta -322
+encoded ixi IXI434-IOP-1010 PD delta -54328
+encoded msd-task01 BRATS_687 flair delta -624
+encoded brats BraTS2021_01490 t1 delta 0
+encoded brats BraTS2021_01490 t1ce delta -2231
+verified ixi IXI434-IOP-1010 delta -54328
+encoded brats BraTS2021_01490 t2 delta 0
+encoded brats BraTS2021_01490 flair delta -377
+verified msd-task01 BRATS_687 delta -6948
+encoded ixi IXI307-IOP-0872 T2 delta 0
+encoded msd-task01 BRATS_530 t1 delta 0
+encoded msd-task01 BRATS_530 t1ce delta -3134
+verified brats BraTS2021_01490 delta -2608
+encoded msd-task01 BRATS_530 t2 delta -1484
+encoded msd-task01 BRATS_530 flair delta -868
+encoded ixi IXI307-IOP-0872 PD delta -65414
+encoded brats BraTS2021_01495 t1 delta 0
+encoded brats BraTS2021_01495 t1ce delta -5307
+verified msd-task01 BRATS_530 delta -5486
+encoded brats BraTS2021_01495 t2 delta -21
+encoded brats BraTS2021_01495 flair delta -236
+verified ixi IXI307-IOP-0872 delta -65414
+encoded ixi IXI541-IOP-1146 T2 delta 0
+encoded msd-task01 BRATS_650 t1 delta 0
+verified brats BraTS2021_01495 delta -5564
+encoded msd-task01 BRATS_650 t1ce delta -4246
+encoded msd-task01 BRATS_650 t2 delta -1172
+encoded ixi IXI541-IOP-1146 PD delta -63967
+encoded brats BraTS2021_01498 t1 delta 0
+encoded msd-task01 BRATS_650 flair delta -1067
+encoded brats BraTS2021_01498 t1ce delta -1772
+verified ixi IXI541-IOP-1146 delta -63967
+encoded brats BraTS2021_01498 t2 delta -604
+encoded brats BraTS2021_01498 flair delta -353
+verified msd-task01 BRATS_650 delta -6485
+encoded ixi IXI596-IOP-1160 T2 delta 0
+encoded msd-task01 BRATS_750 t1 delta 0
+verified brats BraTS2021_01498 delta -2729
+encoded msd-task01 BRATS_750 t1ce delta -525
+encoded msd-task01 BRATS_750 t2 delta 0
+encoded ixi IXI596-IOP-1160 PD delta -40464
+encoded brats BraTS2021_01499 t1 delta 0
+encoded msd-task01 BRATS_750 flair delta -1295
+encoded brats BraTS2021_01499 t1ce delta -2709
+verified ixi IXI596-IOP-1160 delta -40464
+encoded brats BraTS2021_01499 t2 delta -107
+encoded brats BraTS2021_01499 flair delta -78
+verified msd-task01 BRATS_750 delta -1820
+encoded ixi IXI345-IOP-0928 T2 delta 0
+encoded msd-task01 BRATS_633 t1 delta 0
+verified brats BraTS2021_01499 delta -2894
+encoded msd-task01 BRATS_633 t1ce delta -6143
+encoded msd-task01 BRATS_633 t2 delta -692
+encoded ixi IXI345-IOP-0928 PD delta -68976
+encoded msd-task01 BRATS_633 flair delta -347
+encoded brats BraTS2021_01500 t1 delta 0
+encoded brats BraTS2021_01500 t1ce delta -2032
+verified ixi IXI345-IOP-0928 delta -68976
+encoded brats BraTS2021_01500 t2 delta -929
+encoded brats BraTS2021_01500 flair delta -40
+verified msd-task01 BRATS_633 delta -7182
+encoded ixi IXI474-IOP-1138 T2 delta 0
+encoded msd-task01 BRATS_584 t1 delta 0
+encoded msd-task01 BRATS_584 t1ce delta -13886
+verified brats BraTS2021_01500 delta -3001
+encoded msd-task01 BRATS_584 t2 delta -609
+encoded ixi IXI474-IOP-1138 PD delta -50971
+encoded msd-task01 BRATS_584 flair delta -3048
+encoded brats BraTS2021_01506 t1 delta 0
+encoded brats BraTS2021_01506 t1ce delta -2464
+verified ixi IXI474-IOP-1138 delta -50971
+encoded brats BraTS2021_01506 t2 delta -1225
+encoded brats BraTS2021_01506 flair delta -796
+verified msd-task01 BRATS_584 delta -17543
+encoded ixi IXI478-IOP-1142 T2 delta 0
+encoded msd-task01 BRATS_733 t1 delta 0
+encoded msd-task01 BRATS_733 t1ce delta -3846
+verified brats BraTS2021_01506 delta -4485
+encoded msd-task01 BRATS_733 t2 delta 0
+encoded msd-task01 BRATS_733 flair delta 0
+encoded ixi IXI478-IOP-1142 PD delta -52816
+encoded brats BraTS2021_01528 t1 delta 0
+encoded brats BraTS2021_01528 t1ce delta -3281
+verified msd-task01 BRATS_733 delta -3846
+encoded brats BraTS2021_01528 t2 delta 0
+encoded brats BraTS2021_01528 flair delta 0
+verified ixi IXI478-IOP-1142 delta -52816
+encoded ixi IXI425-IOP-0988 T2 delta 0
+encoded msd-task01 BRATS_588 t1 delta 0
+verified brats BraTS2021_01528 delta -3281
+encoded msd-task01 BRATS_588 t1ce delta -6019
+encoded ixi IXI425-IOP-0988 PD delta -30241
+encoded msd-task01 BRATS_588 t2 delta -2111
+encoded brats BraTS2021_01539 t1 delta 0
+encoded msd-task01 BRATS_588 flair delta -807
+verified ixi IXI425-IOP-0988 delta -30241
+encoded brats BraTS2021_01539 t1ce delta 0
+encoded ixi IXI014-HH-1236 T2 delta 0
+encoded brats BraTS2021_01539 t2 delta 0
+encoded ixi IXI014-HH-1236 PD delta 0
+verified msd-task01 BRATS_588 delta -8937
+encoded brats BraTS2021_01539 flair delta 0
+verified ixi IXI014-HH-1236 delta 0
+completed ixi 117 234 {'final': 3.546310395168168, 'shared_a6': 3.5962697712354843, 'independent': 3.657995982806945, 'original': 3.640778470958445, 'jpegxl': 3.773549753089817}
+encoded msd-task01 BRATS_488 t1 delta 0
+encoded brats BraTS2021_01543 t1 delta 0
+encoded msd-task01 BRATS_488 t1ce delta -5537
+verified brats BraTS2021_01539 delta 0
+encoded brats BraTS2021_01543 t1ce delta 0
+encoded msd-task01 BRATS_488 t2 delta -6076
+encoded msd-task01 BRATS_488 flair delta -3882
+encoded brats BraTS2021_01543 t2 delta -1108
+encoded msd-task01 BRATS_742 t1 delta 0
+encoded brats BraTS2021_01543 flair delta -2376
+verified msd-task01 BRATS_488 delta -15495
+encoded msd-task01 BRATS_742 t1ce delta 0
+encoded brats BraTS2021_01556 t1 delta 0
+encoded msd-task01 BRATS_742 t2 delta 0
+verified brats BraTS2021_01543 delta -3484
+encoded brats BraTS2021_01556 t1ce delta 0
+encoded msd-task01 BRATS_742 flair delta 0
+encoded brats BraTS2021_01556 t2 delta 0
+encoded msd-task01 BRATS_642 t1 delta 0
+verified msd-task01 BRATS_742 delta 0
+encoded brats BraTS2021_01556 flair delta 0
+encoded msd-task01 BRATS_642 t1ce delta -4348
+encoded brats BraTS2021_01582 t1 delta 0
+encoded msd-task01 BRATS_642 t2 delta -1341
+encoded brats BraTS2021_01582 t1ce delta -645
+encoded msd-task01 BRATS_642 flair delta -917
+verified brats BraTS2021_01556 delta 0
+encoded brats BraTS2021_01582 t2 delta -427
+encoded msd-task01 BRATS_721 t1 delta 0
+encoded brats BraTS2021_01582 flair delta -266
+encoded msd-task01 BRATS_721 t1ce delta -5538
+verified msd-task01 BRATS_642 delta -6606
+encoded msd-task01 BRATS_721 t2 delta -663
+encoded brats BraTS2021_01584 t1 delta 0
+encoded msd-task01 BRATS_721 flair delta -745
+encoded brats BraTS2021_01584 t1ce delta 0
+verified brats BraTS2021_01582 delta -1338
+encoded msd-task01 BRATS_596 t1 delta 0
+encoded brats BraTS2021_01584 t2 delta 0
+verified msd-task01 BRATS_721 delta -6946
+encoded brats BraTS2021_01584 flair delta 0
+encoded msd-task01 BRATS_596 t1ce delta -9231
+encoded brats BraTS2021_01587 t1 delta 0
+encoded msd-task01 BRATS_596 t2 delta -2557
+verified brats BraTS2021_01584 delta 0
+encoded brats BraTS2021_01587 t1ce delta -724
+encoded msd-task01 BRATS_596 flair delta -1839
+encoded msd-task01 BRATS_621 t1 delta 0
+encoded brats BraTS2021_01587 t2 delta 0
+encoded msd-task01 BRATS_621 t1ce delta -7518
+encoded brats BraTS2021_01587 flair delta -441
+verified msd-task01 BRATS_596 delta -13627
+encoded msd-task01 BRATS_621 t2 delta -860
+encoded brats BraTS2021_01612 t1 delta 0
+encoded msd-task01 BRATS_621 flair delta -1730
+encoded brats BraTS2021_01612 t1ce delta -15
+verified brats BraTS2021_01587 delta -1165
+encoded brats BraTS2021_01612 t2 delta -673
+encoded msd-task01 BRATS_496 t1 delta 0
+encoded brats BraTS2021_01612 flair delta 0
+verified msd-task01 BRATS_621 delta -10108
+encoded msd-task01 BRATS_496 t1ce delta -2049
+encoded brats BraTS2021_01651 t1 delta 0
+encoded msd-task01 BRATS_496 t2 delta 0
+verified brats BraTS2021_01612 delta -688
+encoded brats BraTS2021_01651 t1ce delta 0
+encoded msd-task01 BRATS_496 flair delta -1752
+encoded brats BraTS2021_01651 t2 delta -134
+encoded msd-task01 BRATS_709 t1 delta 0
+encoded brats BraTS2021_01651 flair delta -67
+encoded msd-task01 BRATS_709 t1ce delta -1881
+verified msd-task01 BRATS_496 delta -3801
+encoded msd-task01 BRATS_709 t2 delta 0
+encoded brats BraTS2021_01659 t1 delta 0
+encoded brats BraTS2021_01659 t1ce delta 0
+encoded msd-task01 BRATS_709 flair delta -468
+verified brats BraTS2021_01651 delta -201
+encoded brats BraTS2021_01659 t2 delta 0
+encoded msd-task01 BRATS_609 t1 delta 0
+encoded brats BraTS2021_01659 flair delta 0
+verified msd-task01 BRATS_709 delta -2349
+encoded msd-task01 BRATS_609 t1ce delta -4860
+encoded msd-task01 BRATS_674 t1 delta 0
+encoded msd-task01 BRATS_609 t2 delta 0
+verified brats BraTS2021_01659 delta 0
+completed brats 125 500 {'final': 1.4017198996415772, 'shared_a6': 1.4024478100358424, 'independent': 1.4186365340501792, 'original': 1.4209653010752687, 'jpegxl': 1.6680387078853047}
+encoded msd-task01 BRATS_674 t1ce delta -2805
+encoded msd-task01 BRATS_609 flair delta 0
+encoded msd-task01 BRATS_717 t1 delta 0
+encoded msd-task01 BRATS_674 t2 delta -315
+verified msd-task01 BRATS_609 delta -4860
+encoded msd-task01 BRATS_674 flair delta -885
+encoded msd-task01 BRATS_717 t1ce delta -3962
+encoded msd-task01 BRATS_617 t1 delta 0
+encoded msd-task01 BRATS_717 t2 delta -768
+verified msd-task01 BRATS_674 delta -4005
+encoded msd-task01 BRATS_717 flair delta -773
+encoded msd-task01 BRATS_617 t1ce delta -6912
+encoded msd-task01 BRATS_666 t1 delta 0
+encoded msd-task01 BRATS_617 t2 delta -95
+verified msd-task01 BRATS_717 delta -5503
+encoded msd-task01 BRATS_666 t1ce delta -3540
+encoded msd-task01 BRATS_617 flair delta -260
+encoded msd-task01 BRATS_666 t2 delta 0
+encoded msd-task01 BRATS_605 t1 delta 0
+encoded msd-task01 BRATS_666 flair delta 0
+encoded msd-task01 BRATS_605 t1ce delta -9936
+verified msd-task01 BRATS_617 delta -7267
+encoded msd-task01 BRATS_705 t1 delta 0
+encoded msd-task01 BRATS_605 t2 delta -2371
+encoded msd-task01 BRATS_705 t1ce delta -3623
+verified msd-task01 BRATS_666 delta -3540
+encoded msd-task01 BRATS_605 flair delta -2248
+encoded msd-task01 BRATS_705 t2 delta -522
+encoded msd-task01 BRATS_678 t1 delta 0
+encoded msd-task01 BRATS_705 flair delta -86
+encoded msd-task01 BRATS_678 t1ce delta -3114
+verified msd-task01 BRATS_605 delta -14555
+encoded msd-task01 BRATS_678 t2 delta -2085
+encoded msd-task01 BRATS_624 t1 delta 0
+encoded msd-task01 BRATS_678 flair delta -2603
+encoded msd-task01 BRATS_624 t1ce delta -6016
+verified msd-task01 BRATS_705 delta -4231
+encoded msd-task01 BRATS_493 t1 delta 0
+encoded msd-task01 BRATS_624 t2 delta -1187
+encoded msd-task01 BRATS_493 t1ce delta 0
+verified msd-task01 BRATS_678 delta -7802
+encoded msd-task01 BRATS_624 flair delta -160
+encoded msd-task01 BRATS_493 t2 delta 0
+encoded msd-task01 BRATS_724 t1 delta 0
+encoded msd-task01 BRATS_493 flair delta -1534
+encoded msd-task01 BRATS_724 t1ce delta -7555
+verified msd-task01 BRATS_624 delta -7363
+encoded msd-task01 BRATS_724 t2 delta 0
+encoded msd-task01 BRATS_593 t1 delta 0
+encoded msd-task01 BRATS_724 flair delta 0
+verified msd-task01 BRATS_493 delta -1534
+encoded msd-task01 BRATS_593 t1ce delta -6697
+encoded msd-task01 BRATS_659 t1 delta 0
+encoded msd-task01 BRATS_593 t2 delta -2612
+verified msd-task01 BRATS_724 delta -7555
+encoded msd-task01 BRATS_659 t1ce delta 0
+encoded msd-task01 BRATS_593 flair delta 0
+encoded msd-task01 BRATS_659 t2 delta 0
+encoded msd-task01 BRATS_647 t1 delta 0
+encoded msd-task01 BRATS_659 flair delta 0
+verified msd-task01 BRATS_593 delta -9309
+encoded msd-task01 BRATS_647 t1ce delta -4742
+encoded msd-task01 BRATS_747 t1 delta 0
+encoded msd-task01 BRATS_647 t2 delta -1982
+verified msd-task01 BRATS_659 delta 0
+encoded msd-task01 BRATS_747 t1ce delta -20628
+encoded msd-task01 BRATS_647 flair delta -1200
+encoded msd-task01 BRATS_747 t2 delta 0
+encoded msd-task01 BRATS_581 t1 delta 0
+encoded msd-task01 BRATS_747 flair delta 0
+encoded msd-task01 BRATS_581 t1ce delta -9918
+verified msd-task01 BRATS_647 delta -7924
+encoded msd-task01 BRATS_581 t2 delta -1302
+encoded msd-task01 BRATS_736 t1 delta 0
+encoded msd-task01 BRATS_581 flair delta -3925
+encoded msd-task01 BRATS_736 t1ce delta -1808
+verified msd-task01 BRATS_747 delta -20628
+encoded msd-task01 BRATS_636 t1 delta 0
+encoded msd-task01 BRATS_736 t2 delta -2022
+encoded msd-task01 BRATS_736 flair delta -536
+verified msd-task01 BRATS_581 delta -15145
+encoded msd-task01 BRATS_636 t1ce delta -5078
+encoded msd-task01 BRATS_728 t1 delta 0
+encoded msd-task01 BRATS_636 t2 delta -1611
+encoded msd-task01 BRATS_728 t1ce delta -1582
+verified msd-task01 BRATS_736 delta -4366
+encoded msd-task01 BRATS_636 flair delta -656
+encoded msd-task01 BRATS_728 t2 delta -393
+encoded msd-task01 BRATS_628 t1 delta 0
+encoded msd-task01 BRATS_728 flair delta -681
+verified msd-task01 BRATS_636 delta -7345
+encoded msd-task01 BRATS_628 t1ce delta -7307
+encoded msd-task01 BRATS_655 t1 delta 0
+encoded msd-task01 BRATS_628 t2 delta -1274
+verified msd-task01 BRATS_728 delta -2656
+encoded msd-task01 BRATS_655 t1ce delta -6872
+encoded msd-task01 BRATS_628 flair delta -1792
+encoded msd-task01 BRATS_700 t1 delta 0
+encoded msd-task01 BRATS_655 t2 delta -335
+encoded msd-task01 BRATS_700 t1ce delta -2188
+encoded msd-task01 BRATS_655 flair delta -277
+verified msd-task01 BRATS_628 delta -10373
+encoded msd-task01 BRATS_700 t2 delta -1019
+encoded msd-task01 BRATS_600 t1 delta 0
+encoded msd-task01 BRATS_700 flair delta -569
+verified msd-task01 BRATS_655 delta -7484
+encoded msd-task01 BRATS_600 t1ce delta -9803
+encoded msd-task01 BRATS_663 t1 delta 0
+encoded msd-task01 BRATS_600 t2 delta -2492
+verified msd-task01 BRATS_700 delta -3776
+encoded msd-task01 BRATS_663 t1ce delta -3540
+encoded msd-task01 BRATS_600 flair delta -1254
+encoded msd-task01 BRATS_663 t2 delta 0
+encoded msd-task01 BRATS_612 t1 delta 0
+encoded msd-task01 BRATS_663 flair delta 0
+encoded msd-task01 BRATS_612 t1ce delta -4736
+verified msd-task01 BRATS_600 delta -13549
+encoded msd-task01 BRATS_612 t2 delta -1666
+encoded msd-task01 BRATS_712 t1 delta 0
+encoded msd-task01 BRATS_612 flair delta -1371
+encoded msd-task01 BRATS_712 t1ce delta -2598
+verified msd-task01 BRATS_663 delta -3540
+encoded msd-task01 BRATS_712 t2 delta 0
+encoded msd-task01 BRATS_671 t1 delta 0
+encoded msd-task01 BRATS_712 flair delta -1239
+encoded msd-task01 BRATS_671 t1ce delta -6989
+verified msd-task01 BRATS_612 delta -7773
+encoded msd-task01 BRATS_671 t2 delta -2511
+encoded msd-task01 BRATS_511 t1 delta 0
+verified msd-task01 BRATS_712 delta -3837
+encoded msd-task01 BRATS_671 flair delta -1117
+encoded msd-task01 BRATS_511 t1ce delta -17704
+encoded msd-task01 BRATS_572 t1 delta 0
+encoded msd-task01 BRATS_511 t2 delta -2283
+encoded msd-task01 BRATS_572 t1ce delta -3761
+verified msd-task01 BRATS_671 delta -10617
+encoded msd-task01 BRATS_511 flair delta -3166
+encoded msd-task01 BRATS_572 t2 delta -1488
+encoded msd-task01 BRATS_503 t1 delta 0
+encoded msd-task01 BRATS_572 flair delta -1539
+encoded msd-task01 BRATS_503 t1ce delta -7419
+verified msd-task01 BRATS_511 delta -23153
+encoded msd-task01 BRATS_560 t1 delta 0
+encoded msd-task01 BRATS_503 t2 delta 0
+encoded msd-task01 BRATS_560 t1ce delta -925
+verified msd-task01 BRATS_572 delta -6788
+encoded msd-task01 BRATS_503 flair delta -3084
+encoded msd-task01 BRATS_560 t2 delta -1603
+encoded msd-task01 BRATS_535 t1 delta 0
+encoded msd-task01 BRATS_560 flair delta -787
+encoded msd-task01 BRATS_535 t1ce delta 0
+verified msd-task01 BRATS_503 delta -10503
+encoded msd-task01 BRATS_535 t2 delta 0
+encoded msd-task01 BRATS_682 t1 delta 0
+encoded msd-task01 BRATS_535 flair delta 0
+encoded msd-task01 BRATS_682 t1ce delta -6359
+verified msd-task01 BRATS_560 delta -3315
+encoded msd-task01 BRATS_682 t2 delta -321
+encoded msd-task01 BRATS_548 t1 delta 0
+encoded msd-task01 BRATS_682 flair delta 0
+verified msd-task01 BRATS_535 delta 0
+encoded msd-task01 BRATS_548 t1ce delta -11837
+encoded msd-task01 BRATS_556 t1 delta 0
+encoded msd-task01 BRATS_548 t2 delta -1637
+verified msd-task01 BRATS_682 delta -6680
+encoded msd-task01 BRATS_556 t1ce delta -23411
+encoded msd-task01 BRATS_548 flair delta -4921
+encoded msd-task01 BRATS_690 t1 delta 0
+encoded msd-task01 BRATS_556 t2 delta 0
+encoded msd-task01 BRATS_690 t1ce delta 0
+verified msd-task01 BRATS_548 delta -18395
+encoded msd-task01 BRATS_556 flair delta -4319
+encoded msd-task01 BRATS_690 t2 delta -138
+encoded msd-task01 BRATS_527 t1 delta 0
+encoded msd-task01 BRATS_690 flair delta -1018
+encoded msd-task01 BRATS_527 t1ce delta -15318
+verified msd-task01 BRATS_556 delta -27730
+encoded msd-task01 BRATS_527 t2 delta -2151
+encoded msd-task01 BRATS_539 t1 delta 0
+encoded msd-task01 BRATS_527 flair delta -3955
+verified msd-task01 BRATS_690 delta -1156
+encoded msd-task01 BRATS_539 t1ce delta -4247
+encoded msd-task01 BRATS_544 t1 delta 0
+encoded msd-task01 BRATS_539 t2 delta 0
+verified msd-task01 BRATS_527 delta -21424
+encoded msd-task01 BRATS_544 t1ce delta -5435
+encoded msd-task01 BRATS_539 flair delta -570
+encoded msd-task01 BRATS_544 t2 delta -1839
+encoded msd-task01 BRATS_562 t1 delta 0
+encoded msd-task01 BRATS_544 flair delta -1750
+encoded msd-task01 BRATS_562 t1ce delta -1018
+verified msd-task01 BRATS_539 delta -4817
+encoded msd-task01 BRATS_562 t2 delta -2250
+encoded msd-task01 BRATS_501 t1 delta 0
+encoded msd-task01 BRATS_562 flair delta -1974
+verified msd-task01 BRATS_544 delta -9024
+encoded msd-task01 BRATS_501 t1ce delta -588
+encoded msd-task01 BRATS_570 t1 delta 0
+encoded msd-task01 BRATS_501 t2 delta 0
+encoded msd-task01 BRATS_570 t1ce delta -844
+verified msd-task01 BRATS_562 delta -5242
+encoded msd-task01 BRATS_501 flair delta 0
+encoded msd-task01 BRATS_570 t2 delta -165
+encoded msd-task01 BRATS_513 t1 delta 0
+encoded msd-task01 BRATS_570 flair delta 0
+encoded msd-task01 BRATS_513 t1ce delta -2673
+verified msd-task01 BRATS_501 delta -588
+encoded msd-task01 BRATS_513 t2 delta 0
+encoded msd-task01 BRATS_546 t1 delta 0
+encoded msd-task01 BRATS_513 flair delta -96
+verified msd-task01 BRATS_570 delta -1009
+encoded msd-task01 BRATS_546 t1ce delta -12714
+encoded msd-task01 BRATS_692 t1 delta 0
+encoded msd-task01 BRATS_546 t2 delta -2467
+encoded msd-task01 BRATS_692 t1ce delta -2883
+verified msd-task01 BRATS_513 delta -2769
+encoded msd-task01 BRATS_546 flair delta -4482
+encoded msd-task01 BRATS_692 t2 delta -465
+encoded msd-task01 BRATS_525 t1 delta 0
+encoded msd-task01 BRATS_692 flair delta -1675
+encoded msd-task01 BRATS_525 t1ce delta -3189
+verified msd-task01 BRATS_546 delta -19663
+encoded msd-task01 BRATS_525 t2 delta -4165
+encoded msd-task01 BRATS_558 t1 delta 0
+encoded msd-task01 BRATS_525 flair delta -962
+encoded msd-task01 BRATS_558 t1ce delta -7487
+verified msd-task01 BRATS_692 delta -5023
+encoded msd-task01 BRATS_529 t1 delta 0
+encoded msd-task01 BRATS_558 t2 delta 0
+encoded msd-task01 BRATS_529 t1ce delta -14501
+verified msd-task01 BRATS_525 delta -8316
+encoded msd-task01 BRATS_558 flair delta 0
+encoded msd-task01 BRATS_529 t2 delta -2363
+encoded msd-task01 BRATS_554 t1 delta 0
+encoded msd-task01 BRATS_529 flair delta -4089
+encoded msd-task01 BRATS_554 t1ce delta -1977
+verified msd-task01 BRATS_558 delta -7487
+encoded msd-task01 BRATS_537 t1 delta 0
+encoded msd-task01 BRATS_554 t2 delta 0
+verified msd-task01 BRATS_529 delta -20953
+encoded msd-task01 BRATS_537 t1ce delta 0
+encoded msd-task01 BRATS_554 flair delta 0
+encoded msd-task01 BRATS_680 t1 delta 0
+encoded msd-task01 BRATS_537 t2 delta 0
+encoded msd-task01 BRATS_680 t1ce delta -4806
+encoded msd-task01 BRATS_537 flair delta 0
+verified msd-task01 BRATS_554 delta -1977
+encoded msd-task01 BRATS_680 t2 delta -169
+encoded msd-task01 BRATS_657 t1 delta 0
+encoded msd-task01 BRATS_680 flair delta 0
+encoded msd-task01 BRATS_657 t1ce delta -1326
+verified msd-task01 BRATS_537 delta 0
+encoded msd-task01 BRATS_583 t1 delta 0
+encoded msd-task01 BRATS_657 t2 delta 0
+encoded msd-task01 BRATS_583 t1ce delta -16750
+verified msd-task01 BRATS_680 delta -4975
+encoded msd-task01 BRATS_657 flair delta 0
+encoded msd-task01 BRATS_583 t2 delta -2390
+encoded msd-task01 BRATS_734 t1 delta 0
+encoded msd-task01 BRATS_583 flair delta -3526
+verified msd-task01 BRATS_657 delta -1326
+encoded msd-task01 BRATS_734 t1ce delta -51
+encoded msd-task01 BRATS_634 t1 delta 0
+encoded msd-task01 BRATS_734 t2 delta -445
+verified msd-task01 BRATS_583 delta -22666
+encoded msd-task01 BRATS_634 t1ce delta -3382
+encoded msd-task01 BRATS_734 flair delta -1565
+encoded msd-task01 BRATS_749 t1 delta 0
+encoded msd-task01 BRATS_634 t2 delta -895
+verified msd-task01 BRATS_734 delta -2061
+encoded msd-task01 BRATS_634 flair delta -2225
+encoded msd-task01 BRATS_749 t1ce delta -161
+encoded msd-task01 BRATS_649 t1 delta 0
+encoded msd-task01 BRATS_749 t2 delta -903
+encoded msd-task01 BRATS_649 t1ce delta -3942
+verified msd-task01 BRATS_634 delta -6502
+encoded msd-task01 BRATS_749 flair delta -662
+encoded msd-task01 BRATS_649 t2 delta -1571
+encoded msd-task01 BRATS_638 t1 delta 0
+encoded msd-task01 BRATS_649 flair delta -1333
+encoded msd-task01 BRATS_638 t1ce delta -5821
+verified msd-task01 BRATS_749 delta -1726
+encoded msd-task01 BRATS_638 t2 delta 0
+encoded msd-task01 BRATS_738 t1 delta 0
+encoded msd-task01 BRATS_738 t1ce delta -259
+encoded msd-task01 BRATS_638 flair delta 0
+verified msd-task01 BRATS_649 delta -6846
+encoded msd-task01 BRATS_738 t2 delta -617
+encoded msd-task01 BRATS_645 t1 delta 0
+encoded msd-task01 BRATS_738 flair delta -151
+verified msd-task01 BRATS_638 delta -5821
+encoded msd-task01 BRATS_645 t1ce delta -7588
+encoded msd-task01 BRATS_745 t1 delta 0
+encoded msd-task01 BRATS_645 t2 delta -1628
+verified msd-task01 BRATS_738 delta -1027
+encoded msd-task01 BRATS_745 t1ce delta -32
+encoded msd-task01 BRATS_645 flair delta -1272
+encoded msd-task01 BRATS_745 t2 delta 0
+encoded msd-task01 BRATS_626 t1 delta 0
+encoded msd-task01 BRATS_745 flair delta -1099
+verified msd-task01 BRATS_645 delta -10488
+encoded msd-task01 BRATS_626 t1ce delta -5245
+encoded msd-task01 BRATS_491 t1 delta 0
+encoded msd-task01 BRATS_626 t2 delta -2714
+encoded msd-task01 BRATS_491 t1ce delta -4806
+verified msd-task01 BRATS_745 delta -1131
+encoded msd-task01 BRATS_626 flair delta -852
+encoded msd-task01 BRATS_491 t2 delta -6139
+encoded msd-task01 BRATS_726 t1 delta 0
+encoded msd-task01 BRATS_491 flair delta -2668
+encoded msd-task01 BRATS_726 t1ce delta -7366
+verified msd-task01 BRATS_626 delta -8811
+encoded msd-task01 BRATS_726 t2 delta 0
+encoded msd-task01 BRATS_591 t1 delta 0
+encoded msd-task01 BRATS_726 flair delta 0
+verified msd-task01 BRATS_491 delta -13613
+encoded msd-task01 BRATS_591 t1ce delta -6298
+encoded msd-task01 BRATS_673 t1 delta 0
+encoded msd-task01 BRATS_591 t2 delta -571
+encoded msd-task01 BRATS_673 t1ce delta -4633
+verified msd-task01 BRATS_726 delta -7366
+encoded msd-task01 BRATS_591 flair delta -457
+encoded msd-task01 BRATS_610 t1 delta 0
+encoded msd-task01 BRATS_673 t2 delta 0
+encoded msd-task01 BRATS_610 t1ce delta -2856
+encoded msd-task01 BRATS_673 flair delta -1557
+verified msd-task01 BRATS_591 delta -7326
+encoded msd-task01 BRATS_610 t2 delta -1994
+encoded msd-task01 BRATS_710 t1 delta 0
+encoded msd-task01 BRATS_610 flair delta -196
+verified msd-task01 BRATS_673 delta -6190
+encoded msd-task01 BRATS_710 t1ce delta -3646
+encoded msd-task01 BRATS_661 t1 delta 0
+encoded msd-task01 BRATS_710 t2 delta 0
+verified msd-task01 BRATS_610 delta -5046
+encoded msd-task01 BRATS_661 t1ce delta -6969
+encoded msd-task01 BRATS_710 flair delta -1303
+encoded msd-task01 BRATS_702 t1 delta 0
+encoded msd-task01 BRATS_661 t2 delta -2873
+encoded msd-task01 BRATS_702 t1ce delta -3038
+encoded msd-task01 BRATS_661 flair delta -1179
+verified msd-task01 BRATS_710 delta -4949
+encoded msd-task01 BRATS_702 t2 delta -2974
+encoded msd-task01 BRATS_602 t1 delta 0
+encoded msd-task01 BRATS_702 flair delta -1633
+verified msd-task01 BRATS_661 delta -11021
+encoded msd-task01 BRATS_602 t1ce delta -8830
+encoded msd-task01 BRATS_550 t1 delta 0
+encoded msd-task01 BRATS_602 t2 delta -1375
+encoded msd-task01 BRATS_550 t1ce delta 0
+verified msd-task01 BRATS_702 delta -7645
+encoded msd-task01 BRATS_602 flair delta -1113
+encoded msd-task01 BRATS_550 t2 delta 0
+encoded msd-task01 BRATS_533 t1 delta 0
+encoded msd-task01 BRATS_550 flair delta -593
+encoded msd-task01 BRATS_533 t1ce delta -951
+verified msd-task01 BRATS_602 delta -11318
+encoded msd-task01 BRATS_533 t2 delta -1149
+encoded msd-task01 BRATS_684 t1 delta 0
+encoded msd-task01 BRATS_533 flair delta -1316
+verified msd-task01 BRATS_550 delta -593
+encoded msd-task01 BRATS_684 t1ce delta -3002
+encoded msd-task01 BRATS_542 t1 delta 0
+encoded msd-task01 BRATS_684 t2 delta -2305
+verified msd-task01 BRATS_533 delta -3416
+encoded msd-task01 BRATS_684 flair delta -532
+encoded msd-task01 BRATS_542 t1ce delta -5051
+encoded msd-task01 BRATS_688 t1 delta 0
+encoded msd-task01 BRATS_542 t2 delta 0
+encoded msd-task01 BRATS_688 t1ce delta -4409
+verified msd-task01 BRATS_684 delta -5839
+encoded msd-task01 BRATS_542 flair delta -2479
+encoded msd-task01 BRATS_688 t2 delta 0
+encoded msd-task01 BRATS_696 t1 delta 0
+encoded msd-task01 BRATS_688 flair delta -577
+encoded msd-task01 BRATS_696 t1ce delta -7382
+verified msd-task01 BRATS_542 delta -7530
+encoded msd-task01 BRATS_696 t2 delta -1588
+encoded msd-task01 BRATS_521 t1 delta 0
+encoded msd-task01 BRATS_696 flair delta -1545
+verified msd-task01 BRATS_688 delta -4986
+encoded msd-task01 BRATS_521 t1ce delta -17397
+encoded msd-task01 BRATS_574 t1 delta 0
+encoded msd-task01 BRATS_521 t2 delta -5417
+encoded msd-task01 BRATS_574 t1ce delta -4329
+verified msd-task01 BRATS_696 delta -10515
+encoded msd-task01 BRATS_521 flair delta -6256
+encoded msd-task01 BRATS_574 t2 delta 0
+encoded msd-task01 BRATS_509 t1 delta 0
+encoded msd-task01 BRATS_574 flair delta -1137
+encoded msd-task01 BRATS_509 t1ce delta 0
+verified msd-task01 BRATS_521 delta -29070
+encoded msd-task01 BRATS_509 t2 delta -274
+encoded msd-task01 BRATS_517 t1 delta 0
+encoded msd-task01 BRATS_517 t1ce delta -13123
+encoded msd-task01 BRATS_509 flair delta -800
+verified msd-task01 BRATS_574 delta -5466
+encoded msd-task01 BRATS_517 t2 delta -1891
+encoded msd-task01 BRATS_566 t1 delta 0
+encoded msd-task01 BRATS_566 t1ce delta -9292
+encoded msd-task01 BRATS_517 flair delta -156
+verified msd-task01 BRATS_509 delta -1074
+encoded msd-task01 BRATS_566 t2 delta 0
+encoded msd-task01 BRATS_578 t1 delta 0
+encoded msd-task01 BRATS_566 flair delta -3611
+encoded msd-task01 BRATS_578 t1ce delta -2258
+verified msd-task01 BRATS_517 delta -15170
+encoded msd-task01 BRATS_578 t2 delta 0
+encoded msd-task01 BRATS_505 t1 delta 0
+encoded msd-task01 BRATS_578 flair delta -2511
+encoded msd-task01 BRATS_505 t1ce delta -4423
+verified msd-task01 BRATS_566 delta -12903
+encoded msd-task01 BRATS_505 t2 delta 0
+encoded msd-task01 BRATS_665 t1 delta 0
+encoded msd-task01 BRATS_505 flair delta -1372
+verified msd-task01 BRATS_578 delta -4769
+encoded msd-task01 BRATS_665 t1ce delta -813
+encoded msd-task01 BRATS_718 t1 delta 0
+encoded msd-task01 BRATS_665 t2 delta 0
+encoded msd-task01 BRATS_718 t1ce delta -2297
+verified msd-task01 BRATS_505 delta -5795
+encoded msd-task01 BRATS_665 flair delta 0
+encoded msd-task01 BRATS_718 t2 delta -1612
+encoded msd-task01 BRATS_618 t1 delta 0
+encoded msd-task01 BRATS_718 flair delta -752
+verified msd-task01 BRATS_665 delta -813
+encoded msd-task01 BRATS_618 t1ce delta -4620
+encoded msd-task01 BRATS_706 t1 delta 0
+encoded msd-task01 BRATS_618 t2 delta -1230
+encoded msd-task01 BRATS_706 t1ce delta -2514
+verified msd-task01 BRATS_718 delta -4661
+encoded msd-task01 BRATS_618 flair delta -491
+encoded msd-task01 BRATS_706 t2 delta -2720
+encoded msd-task01 BRATS_706 flair delta -632
+encoded msd-task01 BRATS_606 t1 delta 0
+verified msd-task01 BRATS_618 delta -6341
+encoded msd-task01 BRATS_606 t1ce delta -6824
+encoded msd-task01 BRATS_677 t1 delta 0
+encoded msd-task01 BRATS_606 t2 delta -1974
+verified msd-task01 BRATS_706 delta -5866
+encoded msd-task01 BRATS_677 t1ce delta -5430
+encoded msd-task01 BRATS_606 flair delta -2240
+encoded msd-task01 BRATS_677 t2 delta -3579
+encoded msd-task01 BRATS_669 t1 delta 0
+encoded msd-task01 BRATS_677 flair delta -3020
+encoded msd-task01 BRATS_669 t1ce delta -6039
+verified msd-task01 BRATS_606 delta -11038
+encoded msd-task01 BRATS_669 t2 delta -834
+encoded msd-task01 BRATS_614 t1 delta 0
+encoded msd-task01 BRATS_669 flair delta -1366
+verified msd-task01 BRATS_677 delta -12029
+encoded msd-task01 BRATS_614 t1ce delta -8640
+encoded msd-task01 BRATS_714 t1 delta 0
+encoded msd-task01 BRATS_614 t2 delta -835
+verified msd-task01 BRATS_669 delta -8239
+encoded msd-task01 BRATS_714 t1ce delta -76
+encoded msd-task01 BRATS_614 flair delta -1549
+encoded msd-task01 BRATS_714 t2 delta -1816
+encoded msd-task01 BRATS_641 t1 delta 0
+encoded msd-task01 BRATS_714 flair delta -4872
+encoded msd-task01 BRATS_641 t1ce delta -3622
+verified msd-task01 BRATS_614 delta -11024
+encoded msd-task01 BRATS_641 t2 delta 0
+encoded msd-task01 BRATS_741 t1 delta 0
+encoded msd-task01 BRATS_641 flair delta 0
+encoded msd-task01 BRATS_741 t1ce delta -6748
+verified msd-task01 BRATS_714 delta -6764
+encoded msd-task01 BRATS_741 t2 delta 0
+encoded msd-task01 BRATS_622 t1 delta 0
+encoded msd-task01 BRATS_741 flair delta 0
+encoded msd-task01 BRATS_622 t1ce delta -5037
+verified msd-task01 BRATS_641 delta -3622
+encoded msd-task01 BRATS_495 t1 delta 0
+encoded msd-task01 BRATS_622 t2 delta 0
+verified msd-task01 BRATS_741 delta -6748
+encoded msd-task01 BRATS_622 flair delta -121
+encoded msd-task01 BRATS_495 t1ce delta -635
+encoded msd-task01 BRATS_722 t1 delta 0
+encoded msd-task01 BRATS_495 t2 delta -1393
+encoded msd-task01 BRATS_722 t1ce delta -1274
+verified msd-task01 BRATS_622 delta -5158
+encoded msd-task01 BRATS_495 flair delta -1169
+encoded msd-task01 BRATS_722 t2 delta 0
+encoded msd-task01 BRATS_595 t1 delta 0
+encoded msd-task01 BRATS_722 flair delta -464
+encoded msd-task01 BRATS_595 t1ce delta -5411
+verified msd-task01 BRATS_495 delta -3197
+encoded msd-task01 BRATS_595 t2 delta -2357
+encoded msd-task01 BRATS_653 t1 delta 0
+verified msd-task01 BRATS_722 delta -1738
+encoded msd-task01 BRATS_595 flair delta -739
+encoded msd-task01 BRATS_653 t1ce delta -6054
+encoded msd-task01 BRATS_599 t1 delta 0
+encoded msd-task01 BRATS_653 t2 delta -805
+verified msd-task01 BRATS_595 delta -8507
+encoded msd-task01 BRATS_599 t1ce delta -9818
+encoded msd-task01 BRATS_653 flair delta -1233
+encoded msd-task01 BRATS_599 t2 delta -3997
+encoded msd-task01 BRATS_499 t1 delta 0
+encoded msd-task01 BRATS_499 t1ce delta -22898
+encoded msd-task01 BRATS_599 flair delta -2419
+verified msd-task01 BRATS_653 delta -8092
+encoded msd-task01 BRATS_587 t1 delta 0
+encoded msd-task01 BRATS_499 t2 delta -4093
+encoded msd-task01 BRATS_587 t1ce delta -4920
+encoded msd-task01 BRATS_499 flair delta -4877
+verified msd-task01 BRATS_599 delta -16234
+encoded msd-task01 BRATS_587 t2 delta -2316
+encoded msd-task01 BRATS_730 t1 delta 0
+encoded msd-task01 BRATS_587 flair delta -922
+verified msd-task01 BRATS_499 delta -31868
+encoded msd-task01 BRATS_730 t1ce delta -653
+encoded msd-task01 BRATS_487 t1 delta 0
+encoded msd-task01 BRATS_730 t2 delta -1264
+encoded msd-task01 BRATS_487 t1ce delta -4128
+verified msd-task01 BRATS_587 delta -8158
+encoded msd-task01 BRATS_730 flair delta -985
+encoded msd-task01 BRATS_487 t2 delta -6974
+encoded msd-task01 BRATS_630 t1 delta 0
+encoded msd-task01 BRATS_487 flair delta -1810
+encoded msd-task01 BRATS_630 t1ce delta -6106
+verified msd-task01 BRATS_730 delta -2902
+encoded msd-task01 BRATS_616 t1 delta 0
+encoded msd-task01 BRATS_630 t2 delta -926
+verified msd-task01 BRATS_487 delta -12912
+encoded msd-task01 BRATS_616 t1ce delta -6096
+encoded msd-task01 BRATS_630 flair delta -1238
+encoded msd-task01 BRATS_716 t1 delta 0
+encoded msd-task01 BRATS_616 t2 delta -587
+encoded msd-task01 BRATS_716 t1ce delta -1923
+verified msd-task01 BRATS_630 delta -8270
+encoded msd-task01 BRATS_616 flair delta -308
+encoded msd-task01 BRATS_716 t2 delta -1310
+encoded msd-task01 BRATS_675 t1 delta 0
+encoded msd-task01 BRATS_716 flair delta -1171
+encoded msd-task01 BRATS_675 t1ce delta -12168
+verified msd-task01 BRATS_616 delta -6991
+encoded msd-task01 BRATS_675 t2 delta -4528
+encoded msd-task01 BRATS_608 t1 delta 0
+encoded msd-task01 BRATS_675 flair delta -3989
+verified msd-task01 BRATS_716 delta -4404
+encoded msd-task01 BRATS_608 t1ce delta -5786
+encoded msd-task01 BRATS_708 t1 delta 0
+encoded msd-task01 BRATS_608 t2 delta -2465
+verified msd-task01 BRATS_675 delta -20685
+encoded msd-task01 BRATS_708 t1ce delta -1739
+encoded msd-task01 BRATS_608 flair delta -620
+encoded msd-task01 BRATS_679 t1 delta 0
+encoded msd-task01 BRATS_708 t2 delta -1268
+encoded msd-task01 BRATS_679 t1ce delta -7493
+encoded msd-task01 BRATS_708 flair delta -1318
+verified msd-task01 BRATS_608 delta -8871
+encoded msd-task01 BRATS_679 t2 delta 0
+encoded msd-task01 BRATS_704 t1 delta 0
+encoded msd-task01 BRATS_679 flair delta 0
+encoded msd-task01 BRATS_704 t1ce delta -244
+verified msd-task01 BRATS_708 delta -4325
+encoded msd-task01 BRATS_704 t2 delta -1322
+encoded msd-task01 BRATS_604 t1 delta 0
+encoded msd-task01 BRATS_704 flair delta -600
+verified msd-task01 BRATS_679 delta -7493
+encoded msd-task01 BRATS_604 t1ce delta -7886
+encoded msd-task01 BRATS_667 t1 delta 0
+encoded msd-task01 BRATS_604 t2 delta -2770
+verified msd-task01 BRATS_704 delta -2166
+encoded msd-task01 BRATS_667 t1ce delta -6325
+encoded msd-task01 BRATS_604 flair delta -2807
+encoded msd-task01 BRATS_667 t2 delta 0
+encoded msd-task01 BRATS_585 t1 delta 0
+encoded msd-task01 BRATS_667 flair delta 0
+encoded msd-task01 BRATS_585 t1ce delta -11888
+verified msd-task01 BRATS_604 delta -13463
+encoded msd-task01 BRATS_585 t2 delta 0
+encoded msd-task01 BRATS_732 t1 delta 0
+encoded msd-task01 BRATS_585 flair delta -3186
+encoded msd-task01 BRATS_732 t1ce delta -328
+verified msd-task01 BRATS_667 delta -6325
+encoded msd-task01 BRATS_485 t1 delta 0
+encoded msd-task01 BRATS_732 t2 delta -13
+encoded msd-task01 BRATS_485 t1ce delta -4501
+encoded msd-task01 BRATS_732 flair delta 0
+verified msd-task01 BRATS_585 delta -15074
+encoded msd-task01 BRATS_485 t2 delta -4421
+encoded msd-task01 BRATS_632 t1 delta 0
+encoded msd-task01 BRATS_485 flair delta -2640
+verified msd-task01 BRATS_732 delta -341
+encoded msd-task01 BRATS_632 t1ce delta -5873
+encoded msd-task01 BRATS_651 t1 delta 0
+encoded msd-task01 BRATS_632 t2 delta -1009
+verified msd-task01 BRATS_485 delta -11562
+encoded msd-task01 BRATS_651 t1ce delta -6116
+encoded msd-task01 BRATS_632 flair delta -1132
+encoded msd-task01 BRATS_620 t1 delta 0
+encoded msd-task01 BRATS_651 t2 delta -2329
+encoded msd-task01 BRATS_620 t1ce delta -6424
+encoded msd-task01 BRATS_651 flair delta -1351
+verified msd-task01 BRATS_632 delta -8014
+encoded msd-task01 BRATS_620 t2 delta -725
+encoded msd-task01 BRATS_497 t1 delta 0
+encoded msd-task01 BRATS_620 flair delta -1713
+encoded msd-task01 BRATS_497 t1ce delta -9747
+verified msd-task01 BRATS_651 delta -9796
+encoded msd-task01 BRATS_497 t2 delta -5043
+encoded msd-task01 BRATS_720 t1 delta 0
+encoded msd-task01 BRATS_497 flair delta -4443
+verified msd-task01 BRATS_620 delta -8862
+encoded msd-task01 BRATS_720 t1ce delta -3924
+encoded msd-task01 BRATS_597 t1 delta 0
+encoded msd-task01 BRATS_720 t2 delta -696
+verified msd-task01 BRATS_497 delta -19233
+encoded msd-task01 BRATS_597 t1ce delta -7385
+encoded msd-task01 BRATS_720 flair delta -780
+encoded msd-task01 BRATS_643 t1 delta 0
+encoded msd-task01 BRATS_597 t2 delta -1745
+verified msd-task01 BRATS_720 delta -5400
+encoded msd-task01 BRATS_597 flair delta -356
+encoded msd-task01 BRATS_643 t1ce delta -5646
+encoded msd-task01 BRATS_743 t1 delta 0
+encoded msd-task01 BRATS_643 t2 delta -1185
+verified msd-task01 BRATS_597 delta -9486
+encoded msd-task01 BRATS_643 flair delta -923
+encoded msd-task01 BRATS_743 t1ce delta 0
+encoded msd-task01 BRATS_489 t1 delta 0
+encoded msd-task01 BRATS_743 t2 delta 0
+encoded msd-task01 BRATS_489 t1ce delta -5187
+verified msd-task01 BRATS_643 delta -7754
+encoded msd-task01 BRATS_743 flair delta -136
+encoded msd-task01 BRATS_489 t2 delta -5708
+encoded msd-task01 BRATS_589 t1 delta 0
+encoded msd-task01 BRATS_489 flair delta -2948
+encoded msd-task01 BRATS_589 t1ce delta -4489
+verified msd-task01 BRATS_743 delta -136
+encoded msd-task01 BRATS_694 t1 delta 0
+encoded msd-task01 BRATS_589 t2 delta -2502
+encoded msd-task01 BRATS_694 t1ce delta -2955
+verified msd-task01 BRATS_489 delta -13843
+encoded msd-task01 BRATS_589 flair delta 0
+encoded msd-task01 BRATS_694 t2 delta -112
+encoded msd-task01 BRATS_523 t1 delta 0
+encoded msd-task01 BRATS_694 flair delta -791
+verified msd-task01 BRATS_589 delta -6991
+encoded msd-task01 BRATS_523 t1ce delta -15110
+encoded msd-task01 BRATS_540 t1 delta 0
+encoded msd-task01 BRATS_523 t2 delta -955
+verified msd-task01 BRATS_694 delta -3858
+encoded msd-task01 BRATS_540 t1ce delta 0
+encoded msd-task01 BRATS_523 flair delta -5000
+encoded msd-task01 BRATS_540 t2 delta -819
+encoded msd-task01 BRATS_531 t1 delta 0
+encoded msd-task01 BRATS_540 flair delta -373
+encoded msd-task01 BRATS_531 t1ce delta -4036
+verified msd-task01 BRATS_523 delta -21065
+encoded msd-task01 BRATS_531 t2 delta -616
+encoded msd-task01 BRATS_686 t1 delta 0
+encoded msd-task01 BRATS_531 flair delta -1321
+encoded msd-task01 BRATS_686 t1ce delta -2644
+verified msd-task01 BRATS_540 delta -1192
+encoded msd-task01 BRATS_686 t2 delta -477
+encoded msd-task01 BRATS_552 t1 delta 0
+encoded msd-task01 BRATS_686 flair delta 0
+encoded msd-task01 BRATS_552 t1ce delta -8052
+verified msd-task01 BRATS_531 delta -5973
+encoded msd-task01 BRATS_698 t1 delta 0
+encoded msd-task01 BRATS_552 t2 delta -1247
+encoded msd-task01 BRATS_698 t1ce delta 0
+encoded msd-task01 BRATS_552 flair delta -1516
+verified msd-task01 BRATS_686 delta -3121
+encoded msd-task01 BRATS_698 t2 delta -215
+encoded msd-task01 BRATS_507 t1 delta 0
+encoded msd-task01 BRATS_698 flair delta -3572
+encoded msd-task01 BRATS_507 t1ce delta -2953
+verified msd-task01 BRATS_552 delta -10815
+encoded msd-task01 BRATS_564 t1 delta 0
+encoded msd-task01 BRATS_507 t2 delta -1625
+encoded msd-task01 BRATS_564 t1ce delta -2182
+encoded msd-task01 BRATS_507 flair delta -365
+verified msd-task01 BRATS_698 delta -3787
+encoded msd-task01 BRATS_564 t2 delta 0
+encoded msd-task01 BRATS_519 t1 delta 0
+encoded msd-task01 BRATS_564 flair delta -3560
+verified msd-task01 BRATS_507 delta -4943
+encoded msd-task01 BRATS_519 t1ce delta -10710
+encoded msd-task01 BRATS_568 t1 delta 0
+encoded msd-task01 BRATS_519 t2 delta 0
+encoded msd-task01 BRATS_568 t1ce delta -8432
+verified msd-task01 BRATS_564 delta -5742
+encoded msd-task01 BRATS_519 flair delta -913
+encoded msd-task01 BRATS_568 t2 delta -1084
+encoded msd-task01 BRATS_515 t1 delta 0
+encoded msd-task01 BRATS_568 flair delta -1626
+verified msd-task01 BRATS_519 delta -11623
+encoded msd-task01 BRATS_515 t1ce delta -22624
+encoded msd-task01 BRATS_576 t1 delta 0
+encoded msd-task01 BRATS_515 t2 delta -2298
+encoded msd-task01 BRATS_576 t1ce delta -174
+verified msd-task01 BRATS_568 delta -11142
+encoded msd-task01 BRATS_515 flair delta -470
+encoded msd-task01 BRATS_576 t2 delta 0
+encoded msd-task01 BRATS_576 flair delta 0
+verified msd-task01 BRATS_515 delta -25392
+verified msd-task01 BRATS_576 delta -174
+completed msd-task01 266 1064 {'final': 0.9689729793233083, 'shared_a6': 0.9707506543576684, 'independent': 0.9871346477753523}

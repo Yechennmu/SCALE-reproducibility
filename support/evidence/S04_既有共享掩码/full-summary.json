@@ -1,0 +1,32 @@
+{
+  "brats": {
+    "cases": 125,
+    "volumes": 500,
+    "voxels": 4464000000,
+    "joint_bytes": 782558221,
+    "independent_bytes": 791599186,
+    "joint_bpv": 1.4024340878136201,
+    "independent_bpv": 1.4186365340501792,
+    "savings_pct": 1.1421139839322692
+  },
+  "ixi_paired": {
+    "cases": 116,
+    "volumes": 232,
+    "voxels": 1987051520,
+    "joint_bytes": 892668310,
+    "independent_bytes": 908031821,
+    "joint_bpv": 3.593941278382153,
+    "independent_bpv": 3.6557957832920205,
+    "savings_pct": 1.6919573350502648
+  },
+  "ixi_all": {
+    "cases": 117,
+    "volumes": 234,
+    "voxels": 1990787072,
+    "joint_bytes": 894922878,
+    "independent_bytes": 910286389,
+    "joint_bpv": 3.5962575429061254,
+    "independent_bpv": 3.657995982806945,
+    "savings_pct": 1.687766749635533
+  }
+}

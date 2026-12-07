@@ -1,0 +1,33 @@
+{
+  "config": {
+    "levels": 4,
+    "spacing": 1,
+    "quant_step": 8,
+    "entropy": {
+      "history": 1023,
+      "strength": 64,
+      "mag_step": 8,
+      "scale_weight": 0,
+      "activity_bins": 8,
+      "smooth": 2
+    },
+    "edges": [
+      650,
+      1050,
+      1350
+    ],
+    "fit_stride": 2,
+    "floor": 32,
+    "spread": 0.02,
+    "huber": 1,
+    "ridge": 24,
+    "iterations": 3,
+    "native": true,
+    "raster": true,
+    "radius": 1,
+    "local_scale": 0,
+    "scale_bins": 2.4,
+    "calibrator": "calibrator-3600.pt",
+    "calibrator_sha256": "732d14db7e70d70172d087ba6dd13994f46fcb911ea657323f46bf9f40d8b86a"
+  }
+}

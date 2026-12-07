@@ -1,0 +1,116 @@
+{
+  "split_sha256": "b31b5adc52a7a3f27b8c57e6dc33b9593fd8f46e08946ce8f335f2564a689ae9",
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "initialization": "Calibrator() with fresh seeded parameters",
+  "pretrained_checkpoint": null,
+  "steps": 4200,
+  "seed": 42,
+  "batch_size": 24,
+  "expected_train_volumes": 125,
+  "patches_per_level_per_volume": 16,
+  "sampling_level_probabilities": [
+    0.73,
+    0.2,
+    0.055,
+    0.015
+  ],
+  "optimizer": "AdamW, 1e-3 to 8e-5 cosine decay, weight decay 1e-4",
+  "loss": "Quantized Laplace proxy with auxiliary L1, inherited from MaskLink A6 IXI refit",
+  "checkpoint_selection": "Fixed final training step, chosen before evaluation.",
+  "sha256": "64acc70887971293108e9d1c1f807c2851e49b8c990396fabdb95e9d7d955009",
+  "history": [
+    {
+      "step": 1,
+      "loss": 1.0612545013427734,
+      "train_volumes_seen": 24,
+      "seconds": 0.034773799998220056
+    },
+    {
+      "step": 300,
+      "loss": 1.059353232383728,
+      "train_volumes_seen": 125,
+      "seconds": 9.10330120002618
+    },
+    {
+      "step": 600,
+      "loss": 0.9821891784667969,
+      "train_volumes_seen": 125,
+      "seconds": 15.326397299999371
+    },
+    {
+      "step": 900,
+      "loss": 0.6383625864982605,
+      "train_volumes_seen": 125,
+      "seconds": 20.18286550004268
+    },
+    {
+      "step": 1200,
+      "loss": 0.3222612142562866,
+      "train_volumes_seen": 125,
+      "seconds": 25.60042319999775
+    },
+    {
+      "step": 1500,
+      "loss": 0.09588537365198135,
+      "train_volumes_seen": 125,
+      "seconds": 33.38515530002769
+    },
+    {
+      "step": 1800,
+      "loss": 0.0007713203085586429,
+      "train_volumes_seen": 125,
+      "seconds": 44.32459110004129
+    },
+    {
+      "step": 2100,
+      "loss": -0.05700770020484924,
+      "train_volumes_seen": 125,
+      "seconds": 56.852956000017
+    },
+    {
+      "step": 2400,
+      "loss": -0.1264568269252777,
+      "train_volumes_seen": 125,
+      "seconds": 69.43837099999655
+    },
+    {
+      "step": 2700,
+      "loss": -0.2870810925960541,
+      "train_volumes_seen": 125,
+      "seconds": 81.4267463000142
+    },
+    {
+      "step": 3000,
+      "loss": -0.4404931664466858,
+      "train_volumes_seen": 125,
+      "seconds": 90.07587180001428
+    },
+    {
+      "step": 3300,
+      "loss": -0.5396925210952759,
+      "train_volumes_seen": 125,
+      "seconds": 98.07055770000443
+    },
+    {
+      "step": 3600,
+      "loss": -0.5968888401985168,
+      "train_volumes_seen": 125,
+      "seconds": 104.06036560004577
+    },
+    {
+      "step": 3900,
+      "loss": -0.5999945402145386,
+      "train_volumes_seen": 125,
+      "seconds": 113.31272560002981
+    },
+    {
+      "step": 4200,
+      "loss": -0.6512727737426758,
+      "train_volumes_seen": 125,
+      "seconds": 120.8345307999989
+    }
+  ],
+  "initial_parameter_sha256": "7b76e5de9c631fdc2adcd39d6bbd859844361b86d030dd865ae53d6055a93bd0",
+  "final_parameter_sha256": "9488b2981f9ae42f88b0811ced0b7519ff911ff6758a866b2267fb434ce2e1cc",
+  "train_volumes_seen": 125
+}

@@ -1,0 +1,25 @@
+{
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\ixi-refit\\confirmation\\a6-cal10800\\IXI248-HH-1972\\T2.stream",
+  "sha256": "1e2745999bb627976386f8ff781cb3e85d921a51548fdd7101d07fbc89e83e78",
+  "shape": [
+    130,
+    256,
+    256
+  ],
+  "dtype": "<i2",
+  "voxels": 8519680,
+  "bytes": 3867841,
+  "stream_sha256": "8678b619bc0a25fbfdd73c18171b659532552d6544c672fdbc531a95af597477",
+  "case": "IXI248-HH-1972",
+  "mode": "T2",
+  "decode": {
+    "sha256": "1e2745999bb627976386f8ff781cb3e85d921a51548fdd7101d07fbc89e83e78",
+    "shape": [
+      130,
+      256,
+      256
+    ],
+    "dtype": "<i2",
+    "stream_sha256": "8678b619bc0a25fbfdd73c18171b659532552d6544c672fdbc531a95af597477"
+  }
+}

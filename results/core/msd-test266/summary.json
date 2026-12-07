@@ -1,0 +1,22 @@
+{
+  "subjects": 266,
+  "volumes": 1064,
+  "exact": 1064,
+  "voxels": 9499392000,
+  "protocol_sha256": "4a527ab28ef8e562fd7b04dd654ea0da0508a693f4581d51f8d789c106a22dd5",
+  "stream_bytes": 1172147372,
+  "weights_bytes": 435007,
+  "decoder_libraries_bytes": 134144,
+  "parameters": 213602,
+  "bits_per_scalar": 0.9871346477753523,
+  "bits_per_scalar_with_weights": 0.9875009929056512,
+  "bits_per_scalar_with_weights_and_libraries": 0.9876139635041906,
+  "modality_bpv": {
+    "flair": 0.9705251670843776,
+    "t1": 0.9414811558466057,
+    "t1ce": 1.0778480576441103,
+    "t2": 0.9586842105263158
+  },
+  "encode_seconds_per_volume": 37.186398779794224,
+  "decode_seconds_per_volume": 27.601598976034712
+}

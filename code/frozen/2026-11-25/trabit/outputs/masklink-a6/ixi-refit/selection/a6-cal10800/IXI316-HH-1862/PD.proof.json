@@ -1,0 +1,25 @@
+{
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\ixi-refit\\selection\\a6-cal10800\\IXI316-HH-1862\\PD.stream",
+  "sha256": "2e0bc04ecdbb3754fe76dc4288b81381b816f2173933d4d0d4c57ec71d83ce2b",
+  "shape": [
+    130,
+    256,
+    256
+  ],
+  "dtype": "<i2",
+  "voxels": 8519680,
+  "bytes": 4427853,
+  "stream_sha256": "fc12d9d8fddda94c13beee56e0ce50ad8d555efcb51e551b7618fa44d62afd86",
+  "case": "IXI316-HH-1862",
+  "mode": "PD",
+  "decode": {
+    "sha256": "2e0bc04ecdbb3754fe76dc4288b81381b816f2173933d4d0d4c57ec71d83ce2b",
+    "shape": [
+      130,
+      256,
+      256
+    ],
+    "dtype": "<i2",
+    "stream_sha256": "fc12d9d8fddda94c13beee56e0ce50ad8d555efcb51e551b7618fa44d62afd86"
+  }
+}

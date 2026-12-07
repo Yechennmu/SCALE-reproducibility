@@ -1,0 +1,236 @@
+[
+  {
+    "label": "phase-final",
+    "scan": 607235,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "calibrator-final.pt",
+      "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+    },
+    "bytes": 1472204,
+    "voxels": 6443008,
+    "bpv": 1.827971034647171
+  },
+  {
+    "label": "phase-final",
+    "scan": 818904,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "calibrator-final.pt",
+      "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+    },
+    "bytes": 1510167,
+    "voxels": 6443008,
+    "bpv": 1.8751080240781945
+  },
+  {
+    "label": "phase-final",
+    "scan": 192500,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 8,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        650,
+        1050,
+        1350
+      ],
+      "fit_stride": 2,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 2.4,
+      "block_guard": true,
+      "calibrator": "calibrator-final.pt",
+      "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+    },
+    "bytes": 1392638,
+    "voxels": 6443008,
+    "bpv": 1.7291774276859504
+  },
+  {
+    "label": "phase-fine",
+    "scan": 607235,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 4,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        600,
+        950,
+        1250
+      ],
+      "fit_stride": 1,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 3.2,
+      "block_guard": true,
+      "calibrator": "calibrator-final.pt",
+      "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+    },
+    "bytes": 1476301,
+    "voxels": 6443008,
+    "bpv": 1.8330580995708836
+  },
+  {
+    "label": "phase-fine",
+    "scan": 818904,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 4,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        600,
+        950,
+        1250
+      ],
+      "fit_stride": 1,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 3.2,
+      "block_guard": true,
+      "calibrator": "calibrator-final.pt",
+      "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+    },
+    "bytes": 1513994,
+    "voxels": 6443008,
+    "bpv": 1.8798598418626828
+  },
+  {
+    "label": "phase-fine",
+    "scan": 192500,
+    "config": {
+      "levels": 4,
+      "spacing": 1,
+      "quant_step": 4,
+      "entropy": {
+        "history": 1023,
+        "strength": 64,
+        "mag_step": 8,
+        "scale_weight": 0,
+        "activity_bins": 8,
+        "smooth": 2
+      },
+      "edges": [
+        600,
+        950,
+        1250
+      ],
+      "fit_stride": 1,
+      "floor": 32,
+      "spread": 0.02,
+      "huber": 1,
+      "ridge": 24,
+      "iterations": 3,
+      "native": true,
+      "raster": true,
+      "radius": 1,
+      "local_scale": 0,
+      "scale_bins": 3.2,
+      "block_guard": true,
+      "calibrator": "calibrator-final.pt",
+      "calibrator_sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f"
+    },
+    "bytes": 1399163,
+    "voxels": 6443008,
+    "bpv": 1.7372792335505403
+  }
+]

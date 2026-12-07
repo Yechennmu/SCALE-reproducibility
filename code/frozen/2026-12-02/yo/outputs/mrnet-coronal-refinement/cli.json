@@ -1,0 +1,8 @@
+{
+  "case": "0017",
+  "from_npy": true,
+  "byte_identical": true,
+  "exact": true,
+  "mode": "scale-mask",
+  "sha256": "905d40212e04b04cd1b837016246023946ee19a4d57832d96de8e2fd7380149b"
+}

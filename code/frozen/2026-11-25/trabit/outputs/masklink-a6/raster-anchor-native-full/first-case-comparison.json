@@ -1,0 +1,273 @@
+{
+  "selection": "First frozen case per dataset in original manifest order.",
+  "verified_volumes": 7,
+  "shared_native_bytes": 116736,
+  "shared_a6_bytes": {
+    "trabit": 586293,
+    "brats": 568941,
+    "ixi": 568881
+  },
+  "cohorts": {
+    "trabit": {
+      "case": 273,
+      "volumes": 1,
+      "voxels": 6443008,
+      "native_bytes": 1587622,
+      "a6_bytes": 1409379,
+      "native_bpv": 1.9712804950731087,
+      "a6_bpv": 1.7499639919739352,
+      "stream_change_pct": 12.646917543116508,
+      "native_archive_bytes": 1704358,
+      "a6_archive_bytes": 1995672,
+      "archive_difference_bytes": -291314,
+      "archive_change_pct": -14.597288532384079,
+      "native_cpu_seconds_per_volume": [
+        0.478445099957753,
+        0.7103340000030585
+      ],
+      "a6_gpu_seconds_per_volume": [
+        22.492242000007536,
+        19.924585700035095
+      ],
+      "rows": [
+        {
+          "job": {
+            "dataset": "trabit",
+            "case": 273,
+            "modality": "T1",
+            "sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+            "voxels": 6443008,
+            "dtype": "<i2",
+            "shape": [
+              176,
+              208,
+              176
+            ],
+            "weight": 3,
+            "a6_bytes": 1409379,
+            "jpegxl_bytes": 1640910,
+            "a6_sha256": "19545c90b325ceff847842f879d09ea4302bbb1e7beee423c92e46e6b2d97db1",
+            "a6_encode_seconds": 22.492242000007536,
+            "a6_decode_seconds": 19.924585700035095
+          },
+          "bytes": 1587622,
+          "stream_sha256": "1f7bba8660c5c3d3e201470785e31984cff0358edd15ecfe09cb72ed913b70ed",
+          "decoded_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "exact": true,
+          "encode_seconds": 0.478445099957753,
+          "decode_seconds": 0.7103340000030585
+        }
+      ]
+    },
+    "brats": {
+      "case": "BraTS2021_00016",
+      "volumes": 4,
+      "voxels": 35712000,
+      "native_bytes": 6106931,
+      "a6_bytes": 5660014,
+      "native_bpv": 1.3680400985663081,
+      "a6_bpv": 1.2679242831541218,
+      "stream_change_pct": 7.896040539829063,
+      "native_archive_bytes": 6223667,
+      "a6_archive_bytes": 6228955,
+      "archive_difference_bytes": -5288,
+      "archive_change_pct": -0.0848938545871647,
+      "native_cpu_seconds_per_volume": [
+        0.5566307499975665,
+        0.6686660499981372
+      ],
+      "a6_gpu_seconds_per_volume": [
+        26.546539049973944,
+        23.413725649996195
+      ],
+      "rows": [
+        {
+          "job": {
+            "dataset": "brats",
+            "case": "BraTS2021_00016",
+            "modality": "t1",
+            "sha256": "d98c90529157416db56f5254debc2a90274dfd2d8ab998872fe1e8927c23ed2a",
+            "voxels": 8928000,
+            "dtype": "<i2",
+            "shape": [
+              155,
+              240,
+              240
+            ],
+            "weight": 3,
+            "a6_bytes": 1549851,
+            "jpegxl_bytes": 1689265,
+            "a6_sha256": "3dd6ba0315ffffdd907e8e279436a1d960d0f52bb23317aba873f23b2388a48e",
+            "a6_encode_seconds": 21.607673799968325,
+            "a6_decode_seconds": 18.771939800004475
+          },
+          "bytes": 1634868,
+          "stream_sha256": "039e87ec468ce77db7bbadb902d6e52050e2173e84a7840c8c8eb387bcbf8e73",
+          "decoded_sha256": "d98c90529157416db56f5254debc2a90274dfd2d8ab998872fe1e8927c23ed2a",
+          "exact": true,
+          "encode_seconds": 0.6822214999701828,
+          "decode_seconds": 0.71675740001956
+        },
+        {
+          "job": {
+            "dataset": "brats",
+            "case": "BraTS2021_00016",
+            "modality": "t1ce",
+            "sha256": "68a8313726c08c44eb712376dd3005bba00a85e40bca6d1a17e3384a7eeb96ad",
+            "voxels": 8928000,
+            "dtype": "<i2",
+            "shape": [
+              155,
+              240,
+              240
+            ],
+            "weight": 3,
+            "a6_bytes": 1638180,
+            "jpegxl_bytes": 1807309,
+            "a6_sha256": "517fa5972402c93ce2c3548eed3e0ae32a22101cea38fbcdd937f0e5b7061ebe",
+            "a6_encode_seconds": 24.36028099997202,
+            "a6_decode_seconds": 24.137356200022623
+          },
+          "bytes": 1734948,
+          "stream_sha256": "564765efe5e3b6813c045f24bd9f52aefaaa90e3c58aa67bd4a66cb15599bb47",
+          "decoded_sha256": "68a8313726c08c44eb712376dd3005bba00a85e40bca6d1a17e3384a7eeb96ad",
+          "exact": true,
+          "encode_seconds": 0.6454872000031173,
+          "decode_seconds": 0.7521788000012748
+        },
+        {
+          "job": {
+            "dataset": "brats",
+            "case": "BraTS2021_00016",
+            "modality": "t2",
+            "sha256": "82aa36dfb6e59a32f33a808d3b4f32e0dd79315376617af98eeea55beb4641cc",
+            "voxels": 8928000,
+            "dtype": "<i2",
+            "shape": [
+              155,
+              240,
+              240
+            ],
+            "weight": 3,
+            "a6_bytes": 1164537,
+            "jpegxl_bytes": 1348786,
+            "a6_sha256": "25825b299c9e3d87968270cb274e55740a5bc75c5ab5fb932aaaad3b1db9a3a4",
+            "a6_encode_seconds": 30.27100619999692,
+            "a6_decode_seconds": 20.47679769998649
+          },
+          "bytes": 1317305,
+          "stream_sha256": "9435cd99f15b96f9a7ffb571d45053c271198848aadf96888b8c643315051595",
+          "decoded_sha256": "82aa36dfb6e59a32f33a808d3b4f32e0dd79315376617af98eeea55beb4641cc",
+          "exact": true,
+          "encode_seconds": 0.46528860001126304,
+          "decode_seconds": 0.5738595000002533
+        },
+        {
+          "job": {
+            "dataset": "brats",
+            "case": "BraTS2021_00016",
+            "modality": "flair",
+            "sha256": "814d0af04e35f016146b1b9154d14bae8be06c1807235cf494e3d8363c062025",
+            "voxels": 8928000,
+            "dtype": "<i2",
+            "shape": [
+              155,
+              240,
+              240
+            ],
+            "weight": 3,
+            "a6_bytes": 1307446,
+            "jpegxl_bytes": 1453116,
+            "a6_sha256": "3abc496758e2b1d2f3deb0d7235216c6fb53e3ae43ad6d449a33db763e6eb6f7",
+            "a6_encode_seconds": 29.947195199958514,
+            "a6_decode_seconds": 30.26880889997119
+          },
+          "bytes": 1419810,
+          "stream_sha256": "86853c5e6b6b658b3e9ab77a80fad23c17459473d53ec93c7a024cbedeef9679",
+          "decoded_sha256": "814d0af04e35f016146b1b9154d14bae8be06c1807235cf494e3d8363c062025",
+          "exact": true,
+          "encode_seconds": 0.4335257000057027,
+          "decode_seconds": 0.6318684999714606
+        }
+      ]
+    },
+    "ixi": {
+      "case": "IXI064-Guys-0743",
+      "volumes": 2,
+      "voxels": 17039360,
+      "native_bytes": 8500842,
+      "a6_bytes": 7622003,
+      "native_bpv": 3.991155536358173,
+      "a6_bpv": 3.5785395695612983,
+      "stream_change_pct": 11.530289347826294,
+      "native_archive_bytes": 8617578,
+      "a6_archive_bytes": 8190884,
+      "archive_difference_bytes": 426694,
+      "archive_change_pct": 5.209376668012888,
+      "native_cpu_seconds_per_volume": [
+        1.6072317000071052,
+        1.8650845999945886
+      ],
+      "a6_gpu_seconds_per_volume": [
+        96.8793466000352,
+        54.59409489997779
+      ],
+      "rows": [
+        {
+          "job": {
+            "dataset": "ixi",
+            "case": "IXI064-Guys-0743",
+            "modality": "T2",
+            "sha256": "e4eb4b47c743f54b4c156aef83a9ff8f6019c1d6d9f38739aa4be52857f19600",
+            "voxels": 8519680,
+            "dtype": "<i2",
+            "shape": [
+              130,
+              256,
+              256
+            ],
+            "weight": 3,
+            "a6_bytes": 3771796,
+            "jpegxl_bytes": 3863868,
+            "a6_sha256": "10906731d4b14d7cbd50277c3ffe23a7af37ab6836034db7966ac8ef59720c98",
+            "a6_encode_seconds": 95.43488330004038,
+            "a6_decode_seconds": 55.30717809998896
+          },
+          "bytes": 4171648,
+          "stream_sha256": "62e09b761a73700f589883b188747b0a6a7c378671f0f1f9ab30092b7dfc293b",
+          "decoded_sha256": "e4eb4b47c743f54b4c156aef83a9ff8f6019c1d6d9f38739aa4be52857f19600",
+          "exact": true,
+          "encode_seconds": 1.643536799994763,
+          "decode_seconds": 1.8535933999810368
+        },
+        {
+          "job": {
+            "dataset": "ixi",
+            "case": "IXI064-Guys-0743",
+            "modality": "PD",
+            "sha256": "058fdc4a004d228dcb7bbf95e8979ddbea87e31e1edb7c249456571bb4e7511b",
+            "voxels": 8519680,
+            "dtype": "<i2",
+            "shape": [
+              130,
+              256,
+              256
+            ],
+            "weight": 3,
+            "a6_bytes": 3850207,
+            "jpegxl_bytes": 4030434,
+            "a6_sha256": "2ad733cf5440496b1a942fc147b0dda70e260038285399d9a8a62a08a2654af6",
+            "a6_encode_seconds": 98.32380990003003,
+            "a6_decode_seconds": 53.88101169996662
+          },
+          "bytes": 4329194,
+          "stream_sha256": "67581d6e14ee1332c94ae3abc6cb2479d3dd67202d6763c3ecd91328f127ef0a",
+          "decoded_sha256": "058fdc4a004d228dcb7bbf95e8979ddbea87e31e1edb7c249456571bb4e7511b",
+          "exact": true,
+          "encode_seconds": 1.5709266000194475,
+          "decode_seconds": 1.8765758000081405
+        }
+      ]
+    }
+  }
+}

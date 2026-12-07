@@ -1,0 +1,322 @@
+{
+  "cases": [
+    192500,
+    308293,
+    334309,
+    436960,
+    543149,
+    607235,
+    809737,
+    818904,
+    997388,
+    998530
+  ],
+  "candidates": [
+    {
+      "block": 176,
+      "mode": "pack-zstd-19",
+      "bytes": 132660,
+      "seconds": 1.4363441000168677
+    },
+    {
+      "block": 64,
+      "mode": "pack-zstd-19",
+      "bytes": 136540,
+      "seconds": 1.68753730005119
+    },
+    {
+      "block": 32,
+      "mode": "pack-zstd-19",
+      "bytes": 140800,
+      "seconds": 2.174878800055012
+    },
+    {
+      "block": 16,
+      "mode": "pack-zstd-19",
+      "bytes": 151550,
+      "seconds": 2.113538199890172
+    },
+    {
+      "block": 32,
+      "mode": "pack-zstd-15",
+      "bytes": 152320,
+      "seconds": 0.5287431999458931
+    },
+    {
+      "block": 176,
+      "mode": "pack-zstd-15",
+      "bytes": 158790,
+      "seconds": 0.27286140000796877
+    },
+    {
+      "block": 64,
+      "mode": "pack-zstd-15",
+      "bytes": 160340,
+      "seconds": 0.29336450004484504
+    },
+    {
+      "block": 16,
+      "mode": "pack-zstd-15",
+      "bytes": 161510,
+      "seconds": 0.5123415999987628
+    },
+    {
+      "block": 32,
+      "mode": "pack-zstd-9",
+      "bytes": 171160,
+      "seconds": 0.10014690001844428
+    },
+    {
+      "block": 176,
+      "mode": "pack-zstd-9",
+      "bytes": 171940,
+      "seconds": 0.11621489998651668
+    },
+    {
+      "block": 64,
+      "mode": "pack-zstd-9",
+      "bytes": 172280,
+      "seconds": 0.11310690001118928
+    },
+    {
+      "block": 8,
+      "mode": "pack-zstd-19",
+      "bytes": 172860,
+      "seconds": 2.060200300067663
+    },
+    {
+      "block": 16,
+      "mode": "pack-zstd-9",
+      "bytes": 178950,
+      "seconds": 0.07401529999333434
+    },
+    {
+      "block": 8,
+      "mode": "pack-zstd-15",
+      "bytes": 184050,
+      "seconds": 0.5040599000640213
+    },
+    {
+      "block": 176,
+      "mode": "zdelta-zstd-19",
+      "bytes": 187380,
+      "seconds": 1.4759242999134585
+    },
+    {
+      "block": 64,
+      "mode": "zdelta-zstd-19",
+      "bytes": 192740,
+      "seconds": 1.7151433000690304
+    },
+    {
+      "block": 32,
+      "mode": "zdelta-zstd-19",
+      "bytes": 195750,
+      "seconds": 2.209101699932944
+    },
+    {
+      "block": 8,
+      "mode": "pack-zstd-9",
+      "bytes": 198220,
+      "seconds": 0.06681850002496503
+    },
+    {
+      "block": 32,
+      "mode": "zdelta-zstd-15",
+      "bytes": 206400,
+      "seconds": 0.5156883999588899
+    },
+    {
+      "block": 16,
+      "mode": "zdelta-zstd-19",
+      "bytes": 207380,
+      "seconds": 2.143267200066475
+    },
+    {
+      "block": 176,
+      "mode": "zdelta-zstd-15",
+      "bytes": 210030,
+      "seconds": 0.3335136999958195
+    },
+    {
+      "block": 64,
+      "mode": "zdelta-zstd-15",
+      "bytes": 213310,
+      "seconds": 0.34882730004028417
+    },
+    {
+      "block": 4,
+      "mode": "pack-zstd-19",
+      "bytes": 213860,
+      "seconds": 1.8202119000197854
+    },
+    {
+      "block": 16,
+      "mode": "zdelta-zstd-15",
+      "bytes": 216770,
+      "seconds": 0.5813344999914989
+    },
+    {
+      "block": 4,
+      "mode": "pack-zstd-15",
+      "bytes": 227110,
+      "seconds": 0.46728630003053695
+    },
+    {
+      "block": 32,
+      "mode": "zdelta-zstd-9",
+      "bytes": 230220,
+      "seconds": 0.16252560005523264
+    },
+    {
+      "block": 176,
+      "mode": "zdelta-zstd-9",
+      "bytes": 230990,
+      "seconds": 0.20622110003023408
+    },
+    {
+      "block": 4,
+      "mode": "pack-zstd-9",
+      "bytes": 232640,
+      "seconds": 0.07463859999552369
+    },
+    {
+      "block": 8,
+      "mode": "zdelta-zstd-19",
+      "bytes": 232970,
+      "seconds": 2.0123239000386093
+    },
+    {
+      "block": 64,
+      "mode": "zdelta-zstd-9",
+      "bytes": 233650,
+      "seconds": 0.18238889999338426
+    },
+    {
+      "block": 16,
+      "mode": "zdelta-zstd-9",
+      "bytes": 238120,
+      "seconds": 0.12199939996935427
+    },
+    {
+      "block": 8,
+      "mode": "zdelta-zstd-15",
+      "bytes": 244820,
+      "seconds": 0.5508108000212815
+    },
+    {
+      "block": 8,
+      "mode": "zdelta-zstd-9",
+      "bytes": 259550,
+      "seconds": 0.12937810004223138
+    },
+    {
+      "block": 4,
+      "mode": "zdelta-zstd-19",
+      "bytes": 275660,
+      "seconds": 1.793519099970581
+    },
+    {
+      "block": 2,
+      "mode": "pack-zstd-19",
+      "bytes": 288030,
+      "seconds": 1.713688500050921
+    },
+    {
+      "block": 4,
+      "mode": "zdelta-zstd-15",
+      "bytes": 288720,
+      "seconds": 0.5284595999983139
+    },
+    {
+      "block": 2,
+      "mode": "pack-zstd-15",
+      "bytes": 294860,
+      "seconds": 0.8835051000351086
+    },
+    {
+      "block": 4,
+      "mode": "zdelta-zstd-9",
+      "bytes": 296270,
+      "seconds": 0.17206059998716228
+    },
+    {
+      "block": 2,
+      "mode": "pack-zstd-9",
+      "bytes": 305870,
+      "seconds": 0.14446709997719154
+    },
+    {
+      "block": 2,
+      "mode": "zdelta-zstd-19",
+      "bytes": 341920,
+      "seconds": 1.6546956999809481
+    },
+    {
+      "block": 2,
+      "mode": "zdelta-zstd-15",
+      "bytes": 347210,
+      "seconds": 0.9507699000532739
+    },
+    {
+      "block": 2,
+      "mode": "zdelta-zstd-9",
+      "bytes": 361610,
+      "seconds": 0.32367629994405434
+    },
+    {
+      "block": 1,
+      "mode": "pack-zstd-19",
+      "bytes": 401650,
+      "seconds": 1.3391260000353213
+    },
+    {
+      "block": 1,
+      "mode": "pack-zstd-15",
+      "bytes": 406940,
+      "seconds": 0.7315884999989066
+    },
+    {
+      "block": 1,
+      "mode": "pack-zstd-9",
+      "bytes": 421200,
+      "seconds": 0.1809567000309471
+    },
+    {
+      "block": 1,
+      "mode": "pack-zstd-3",
+      "bytes": 423870,
+      "seconds": 0.05972819999442436
+    },
+    {
+      "block": 1,
+      "mode": "delta-zstd-15",
+      "bytes": 439960,
+      "seconds": 1.030474899947876
+    },
+    {
+      "block": 1,
+      "mode": "delta-zstd-9",
+      "bytes": 464810,
+      "seconds": 0.21182180001051165
+    },
+    {
+      "block": 1,
+      "mode": "pack-zstd-1",
+      "bytes": 503920,
+      "seconds": 0.05985190000501461
+    },
+    {
+      "block": 1,
+      "mode": "delta-zstd-3",
+      "bytes": 531740,
+      "seconds": 0.09565250005107373
+    },
+    {
+      "block": 1,
+      "mode": "rle",
+      "bytes": 807150,
+      "seconds": 0.159432900021784
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "order": [
+    "prior-1.5",
+    "prior-1",
+    "anchor-robust",
+    "anchor-regularized",
+    "scale-high",
+    "anchor-dense",
+    "baseline",
+    "cdf-8",
+    "cdf-96",
+    "scale-low",
+    "prior-5"
+  ],
+  "bytes": {
+    "baseline": 3550885,
+    "prior-1": 3548991,
+    "prior-1.5": 3547118,
+    "prior-5": 3558811,
+    "cdf-8": 3550968,
+    "cdf-96": 3551023,
+    "scale-low": 3551039,
+    "scale-high": 3550680,
+    "anchor-dense": 3550784,
+    "anchor-robust": 3549122,
+    "anchor-regularized": 3550435
+  },
+  "rows": [
+    {
+      "case": "0685",
+      "tag": "baseline",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668644,
+      "sha256": "c5ffd4b3c5463cbe68953f9580b3a2df5d3fae72f3b69cb835cd6e2ce52ac20c",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "prior-1",
+      "params": {
+        "sigma": 1.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 669110,
+      "sha256": "ab9b16ce1160001e4787e564ed5e8c735c0c784040018d2af2658fdc3183a590",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "prior-1.5",
+      "params": {
+        "sigma": 1.5,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668666,
+      "sha256": "cd7fa2b8521ee73252082c23d363007fdcd0c3c0ba915931392e0f39992bd012",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "prior-5",
+      "params": {
+        "sigma": 5.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 669445,
+      "sha256": "0c10b4a4fd428375484e7370c8a89a6cdcd7798e6b64d62ca99e3ae575565856",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "cdf-8",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 8,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668667,
+      "sha256": "1802cb57c543033012bd3020a00c4a416aa1eb9add5472b948590edbdf095cc0",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "cdf-96",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 96,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668683,
+      "sha256": "8c30e1a8d3db5c6d55ac118b030f1706e5b64c9abc489c2390edaf338cc473b1",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "scale-low",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 8,
+        "tile_count": 4,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668682,
+      "sha256": "4bd8ef40bc6bcb4b61859e8552ddb08acf85e45ebeb9f96542b7c9901ca3d18c",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "scale-high",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 72,
+        "tile_count": 48,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668628,
+      "sha256": "2cde31589be2b50f3e35eb2e3462a89986a58762909bd94a7750c0e9a9052048",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "anchor-dense",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 12.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668507,
+      "sha256": "29395294894626ccb0efcd26345aca4d2e6096f4aaefcd36e2a8645d31d684ae",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "anchor-robust",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 32.0,
+        "anchor_floor": 12.0
+      },
+      "voxels": 1245184,
+      "bytes": 668560,
+      "sha256": "5e65be5834f4a03858a6a18488572670e989bae962780d4770fdc74607dcf709",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0685",
+      "tag": "anchor-regularized",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 96.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1245184,
+      "bytes": 668552,
+      "sha256": "99921b69591ed66d2d51e6dc57445059ceedfb0e9277a4c4a60d3ea0e4a6245e",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0017",
+      "tag": "baseline",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843603,
+      "sha256": "905d40212e04b04cd1b837016246023946ee19a4d57832d96de8e2fd7380149b",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "prior-1",
+      "params": {
+        "sigma": 1.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843246,
+      "sha256": "6f6d2cb88df618329078aafb16fb5946b7bb93082f8bbeb6c0a6e1e408a249e9",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "prior-1.5",
+      "params": {
+        "sigma": 1.5,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 842982,
+      "sha256": "7dedf89b06980503a476c3a5403b21a6ba7bbefa7ef99af887e28fc516dc262e",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "prior-5",
+      "params": {
+        "sigma": 5.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 845012,
+      "sha256": "a1261faecd7a75812860fc2cc29eaacd68965284019e7f7c67c7b2840164da32",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "cdf-8",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 8,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843617,
+      "sha256": "7a33e19c313f0e9689888070641e6cb79cba69b37cba8636085d29da109a4dc1",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "cdf-96",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 96,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843653,
+      "sha256": "eb7d77070f62f6c936051f3b8ba0f128e6d30653935cbd4355294cf2da061a3a",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "scale-low",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 8,
+        "tile_count": 4,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843656,
+      "sha256": "a5a7351c35db4d9af2d94a77cf3d457de1227cb678a0d6323d0d164dae740d15",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "scale-high",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 72,
+        "tile_count": 48,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843537,
+      "sha256": "ec38753907164f74e88177808d0d856ee6099b8d9a75a9f91c22cafa3b2ba00a",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "anchor-dense",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 12.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843359,
+      "sha256": "d9fa359424f8b3197a9acbafc99ae621e90776d2aede7dc1cf346ab864ccbb8a",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "anchor-robust",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 32.0,
+        "anchor_floor": 12.0
+      },
+      "voxels": 1638400,
+      "bytes": 843256,
+      "sha256": "e98528c55f9924917ed9ac27092339f8586f9801c972227a764a19768bb49f43",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0017",
+      "tag": "anchor-regularized",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 96.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1638400,
+      "bytes": 843548,
+      "sha256": "49df51819e75339a6751939a6cdace158078c165612766fdf3621832d2fa1fde",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "1083",
+      "tag": "baseline",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591397,
+      "sha256": "7d8e4a94c4c29a0807e5725fe6843df4b78cd7e49ce5538a528c89afe363dd37",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "prior-1",
+      "params": {
+        "sigma": 1.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 590283,
+      "sha256": "893334a748237e68877fe134786df82cf3c7d3744e046543b895c742a2506f44",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "prior-1.5",
+      "params": {
+        "sigma": 1.5,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 590024,
+      "sha256": "c9c8198c0078d67f7ed64e2d1e82a4fd1de6eea6870b411c0ea6807a1b96f233",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "prior-5",
+      "params": {
+        "sigma": 5.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 593127,
+      "sha256": "678dbc8169641ab1712ffce02cf86ac7cda05e771481956907ad8f94ec99343b",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "cdf-8",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 8,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591432,
+      "sha256": "3451a6f24fcb05b88552ffd1e7d27273f9c2071242fba691561fd7ec6783a80a",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "cdf-96",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 96,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591432,
+      "sha256": "8073594846f66e013b87964c97441b5990f98d0f49646b78ddf88d1241dcb41b",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "scale-low",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 8,
+        "tile_count": 4,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591424,
+      "sha256": "78a9c8cb1e55ccee5dea0f1a3c26388bedf2dc8852ace2bfb39cc7c60a4eab86",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "scale-high",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 72,
+        "tile_count": 48,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591380,
+      "sha256": "09123d8a740715c11ba29a79826e7c5dcd4a0570811451170abf5311a205ed3b",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "anchor-dense",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 12.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591426,
+      "sha256": "9ccb903432171df8764c9ce5bced3a32de3d9fc1856e82024d230f251082a1a2",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "anchor-robust",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 32.0,
+        "anchor_floor": 12.0
+      },
+      "voxels": 1310720,
+      "bytes": 590716,
+      "sha256": "7c71c6aa99a0ea8b59688d9d6aa453d42d7795bb77a454199df0cce5e815c869",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "1083",
+      "tag": "anchor-regularized",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 96.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 1310720,
+      "bytes": 591052,
+      "sha256": "bd30066b16384a0ad8d0a62d498faf5e5fc197d51760e098db72d33457794c95",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e"
+    },
+    {
+      "case": "0279",
+      "tag": "baseline",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447241,
+      "sha256": "7fb91f4080813b1500103bf107f760f99e69c56c4373fff45ec65537694db060",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "prior-1",
+      "params": {
+        "sigma": 1.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1446352,
+      "sha256": "202c8bd1d645efdc1af59598ec6e9d6b052fafc41ab5f17affb4a7497fa47841",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "prior-1.5",
+      "params": {
+        "sigma": 1.5,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1445446,
+      "sha256": "d7fe112387b00689eb52e4923e995f5c0725ed15198ee47308c4a059e0babe9d",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "prior-5",
+      "params": {
+        "sigma": 5.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1451227,
+      "sha256": "17d4fe10215fdb9c2a4574c5bf166fa180b27e675b33b8d58b3192e0b417c773",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "cdf-8",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 8,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447252,
+      "sha256": "3d93644dcf7ce5bd19916d32ea7e1777309a7c6b2a254aaa95e9c077ef546611",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "cdf-96",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 96,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447255,
+      "sha256": "f7ee09f5649cd0d6f354a9a9feb99e974c96d119c460caf21a1f36a979ee0fba",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "scale-low",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 8,
+        "tile_count": 4,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447277,
+      "sha256": "1e48f3b5b1c985da881429dcdc8a51f0adaf912d5271bfbb59a2ec9a74be5cc8",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "scale-high",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 72,
+        "tile_count": 48,
+        "anchor_stride": 2,
+        "anchor_ridge": 24.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447135,
+      "sha256": "faa887609901fd336b83bc313b1c12670731dd4de80190afc2fb141204b75860",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "anchor-dense",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 12.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447492,
+      "sha256": "0d133c61d24f845d63d312ddc9e12f1a8a8f595332167d30c46a4b24591fd431",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "anchor-robust",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 1,
+        "anchor_ridge": 32.0,
+        "anchor_floor": 12.0
+      },
+      "voxels": 3014656,
+      "bytes": 1446590,
+      "sha256": "1f89348df97397c08caa3c2200c7561ad2b82dffeb799d80c9f38d502dfc5596",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    },
+    {
+      "case": "0279",
+      "tag": "anchor-regularized",
+      "params": {
+        "sigma": 3.0,
+        "cdf_count": 36,
+        "gray_count": 24,
+        "tile_count": 16,
+        "anchor_stride": 2,
+        "anchor_ridge": 96.0,
+        "anchor_floor": 32.0
+      },
+      "voxels": 3014656,
+      "bytes": 1447283,
+      "sha256": "a3fcd07b4d031bca4c6bafb3c82d513cf4125a99d0929a59eb16672b1e4c9ef1",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3"
+    }
+  ]
+}

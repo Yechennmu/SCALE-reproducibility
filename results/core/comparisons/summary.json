@@ -1,0 +1,190 @@
+{
+  "metric": "Physical bitstream bits per stored voxel",
+  "float32": "Integer proxy plus transmitted bit-exact XOR side data",
+  "cohorts": {
+    "trabit": {
+      "volumes": 30,
+      "subjects": 30,
+      "voxels": 193290240,
+      "rates": {
+        "A6": {
+          "bytes": 44170991,
+          "bpv": 1.8281726382045984,
+          "provenance": {
+            "frozen": 30
+          }
+        },
+        "JPEGXL": {
+          "bytes": 50922915,
+          "bpv": 2.1076248857676414,
+          "provenance": {
+            "frozen": 30
+          }
+        },
+        "JPEG-LS": {
+          "bytes": 54735059,
+          "bpv": 2.2654039438307905,
+          "provenance": {
+            "reproduced_historical_charls": 30
+          }
+        },
+        "JPEG2000": {
+          "bytes": 61963156,
+          "bpv": 2.564564294606908,
+          "provenance": {
+            "reused_e7_stream": 30
+          }
+        },
+        "BCM-Net": {
+          "bytes": 46138886,
+          "bpv": 1.9096209306791694,
+          "provenance": {
+            "reused_bcm_net": 30
+          }
+        }
+      }
+    },
+    "brats": {
+      "volumes": 500,
+      "subjects": 125,
+      "voxels": 4464000000,
+      "rates": {
+        "A6": {
+          "bytes": 791599186,
+          "bpv": 1.4186365340501792,
+          "provenance": {
+            "frozen": 500
+          }
+        },
+        "JPEGXL": {
+          "bytes": 930765599,
+          "bpv": 1.6680387078853047,
+          "provenance": {
+            "frozen": 500
+          }
+        },
+        "JPEG-LS": {
+          "bytes": 988425955,
+          "bpv": 1.7713726792114695,
+          "provenance": {
+            "reframed_e4_packets": 150,
+            "new_roundtrip": 350
+          }
+        },
+        "JPEG2000": {
+          "bytes": 1085755710,
+          "bpv": 1.9457987634408602,
+          "provenance": {
+            "reused_e7_stream": 150,
+            "new_roundtrip": 350
+          }
+        }
+      }
+    },
+    "ixi": {
+      "volumes": 234,
+      "subjects": 117,
+      "voxels": 1990787072,
+      "rates": {
+        "A6": {
+          "bytes": 910286389,
+          "bpv": 3.657995982806945,
+          "provenance": {
+            "frozen": 234
+          }
+        },
+        "JPEGXL": {
+          "bytes": 939041758,
+          "bpv": 3.773549753089817,
+          "provenance": {
+            "frozen": 234
+          }
+        },
+        "JPEG-LS": {
+          "bytes": 1047524823,
+          "bpv": 4.209490156865957,
+          "provenance": {
+            "reused_ixi_stream": 234
+          }
+        },
+        "JPEG2000": {
+          "bytes": 1015090500,
+          "bpv": 4.079152468998955,
+          "provenance": {
+            "reused_ixi_stream": 234
+          }
+        }
+      }
+    },
+    "ixi_paired": {
+      "volumes": 232,
+      "subjects": 116,
+      "voxels": 1987051520,
+      "rates": {
+        "A6": {
+          "bytes": 908031821,
+          "bpv": 3.6557957832920205,
+          "provenance": {
+            "frozen": 232
+          }
+        },
+        "JPEGXL": {
+          "bytes": 936867078,
+          "bpv": 3.7718884229030962,
+          "provenance": {
+            "frozen": 232
+          }
+        },
+        "JPEG-LS": {
+          "bytes": 1045091411,
+          "bpv": 4.20760669959881,
+          "provenance": {
+            "reused_ixi_stream": 232
+          }
+        },
+        "JPEG2000": {
+          "bytes": 1012746900,
+          "bpv": 4.0773855727706545,
+          "provenance": {
+            "reused_ixi_stream": 232
+          }
+        }
+      }
+    },
+    "ixi_standalone": {
+      "volumes": 2,
+      "subjects": 1,
+      "voxels": 3735552,
+      "rates": {
+        "A6": {
+          "bytes": 2254568,
+          "bpv": 4.828347724780702,
+          "provenance": {
+            "frozen": 2
+          }
+        },
+        "JPEGXL": {
+          "bytes": 2174680,
+          "bpv": 4.657260827850878,
+          "provenance": {
+            "frozen": 2
+          }
+        },
+        "JPEG-LS": {
+          "bytes": 2433412,
+          "bpv": 5.211357250548246,
+          "provenance": {
+            "reused_ixi_stream": 2
+          }
+        },
+        "JPEG2000": {
+          "bytes": 2343600,
+          "bpv": 5.0190172697368425,
+          "provenance": {
+            "reused_ixi_stream": 2
+          }
+        }
+      }
+    }
+  }
+}

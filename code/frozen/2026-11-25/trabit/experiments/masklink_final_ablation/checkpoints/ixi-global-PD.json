@@ -1,0 +1,52 @@
+{
+  "sha256": "fcf2e6864eae690e069a10491ce8472101d693f1092c72a5180f2c4ff29df003",
+  "subjects": [
+    "IXI460-Guys-0999",
+    "IXI106-Guys-0760",
+    "IXI219-Guys-0894",
+    "IXI589-Guys-1080",
+    "IXI201-HH-1588",
+    "IXI049-HH-1358",
+    "IXI328-HH-2295",
+    "IXI267-HH-1772",
+    "IXI547-IOP-1149",
+    "IXI372-IOP-0971",
+    "IXI427-IOP-1012",
+    "IXI553-IOP-1151"
+  ],
+  "groups": 88,
+  "samples": 532992,
+  "settings": {
+    "levels": 4,
+    "spacing": 1,
+    "quant_step": 8,
+    "entropy": {
+      "history": 1023,
+      "strength": 64,
+      "mag_step": 8,
+      "scale_weight": 0,
+      "activity_bins": 8,
+      "smooth": 2
+    },
+    "edges": [
+      650,
+      1050,
+      1350
+    ],
+    "fit_stride": 1,
+    "floor": 32,
+    "spread": 0.02,
+    "huber": 1,
+    "ridge": 24,
+    "iterations": 3,
+    "native": true,
+    "raster": true,
+    "radius": 1,
+    "local_scale": 0,
+    "scale_bins": 2.4,
+    "block_guard": true,
+    "calibrator": "ixi-joint-cal10800.pt",
+    "calibrator_sha256": "950217419128ec86375762ff00c3b89dd4c7a12e876da8ad5a17aa98fa754ca7"
+  },
+  "note": "Deterministic within-frame training-only thinning; no test volume contributes."
+}

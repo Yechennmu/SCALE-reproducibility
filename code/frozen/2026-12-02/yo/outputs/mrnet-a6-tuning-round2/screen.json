@@ -1,0 +1,130 @@
+{
+  "rows": [
+    {
+      "case": "0685",
+      "tag": "offset",
+      "voxels": 1245184,
+      "bytes": 668120,
+      "previous": 668524,
+      "sha256": "676c0cfb3836fb252d0db9b8170af2437d9d77519777ee5480b5f9429c68eaa1",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172",
+      "seconds": 9.96
+    },
+    {
+      "case": "0685",
+      "tag": "offset-iter",
+      "voxels": 1245184,
+      "bytes": 668075,
+      "previous": 668524,
+      "sha256": "b479db4a0e8064f6fe183b2d6be580d42789a572751b17a1e0fd079729672b4e",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172",
+      "seconds": 16.78
+    },
+    {
+      "case": "0685",
+      "tag": "dense-offset",
+      "voxels": 1245184,
+      "bytes": 667332,
+      "previous": 668524,
+      "sha256": "3a0de59a8867eb9f1dab24a01ab5c4d551befcaafdd1b6c240b494eddad3012c",
+      "source_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172",
+      "seconds": 20.88
+    },
+    {
+      "case": "0017",
+      "tag": "offset",
+      "voxels": 1638400,
+      "bytes": 841517,
+      "previous": 842369,
+      "sha256": "0363fafdf3618b508ec553329bbbb222a11525ed7328bad166dd80b5713a4822",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b",
+      "seconds": 12.82
+    },
+    {
+      "case": "0017",
+      "tag": "offset-iter",
+      "voxels": 1638400,
+      "bytes": 841378,
+      "previous": 842369,
+      "sha256": "d4acfb3f41cca472a69e24ca038dc4722488be2904ba1dfcfb4770f744775b74",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b",
+      "seconds": 23.35
+    },
+    {
+      "case": "0017",
+      "tag": "dense-offset",
+      "voxels": 1638400,
+      "bytes": 840541,
+      "previous": 842369,
+      "sha256": "23c4b8cf3e90b40defa3c7247c0763f5dc8c2a9d20f599606393d27420054f4a",
+      "source_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b",
+      "seconds": 29.04
+    },
+    {
+      "case": "1083",
+      "tag": "offset",
+      "voxels": 1310720,
+      "bytes": 588649,
+      "previous": 589224,
+      "sha256": "84f88c40548c64008b8d2fad53cd68a0f59d418f413829253723eca9ce9b8bb3",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e",
+      "seconds": 11.98
+    },
+    {
+      "case": "1083",
+      "tag": "offset-iter",
+      "voxels": 1310720,
+      "bytes": 588622,
+      "previous": 589224,
+      "sha256": "406839dca278d99d8d50ae4cf2286385ce0b634ed553e6d90d161e277d323fdd",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e",
+      "seconds": 18.71
+    },
+    {
+      "case": "1083",
+      "tag": "dense-offset",
+      "voxels": 1310720,
+      "bytes": 587742,
+      "previous": 589224,
+      "sha256": "0443f2212bc18827f1d971b1de5f232ff19226bb6f69bcf917effa0b7102ac03",
+      "source_sha256": "256b082a93df45971047eb8e295da7025a05a69f55e87327d95df242e986ad3e",
+      "seconds": 19.67
+    },
+    {
+      "case": "0279",
+      "tag": "offset",
+      "voxels": 3014656,
+      "bytes": 1443339,
+      "previous": 1444407,
+      "sha256": "30f8a01be10bcdc72db2bb5ddfd9bf3604a2e0dceeb5f3c4cf510bc2b5ed3572",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3",
+      "seconds": 25.99
+    },
+    {
+      "case": "0279",
+      "tag": "offset-iter",
+      "voxels": 3014656,
+      "bytes": 1443257,
+      "previous": 1444407,
+      "sha256": "102bcd0d96e58095c13f0c1bcb14c845852167998719f8b23867b7727f0d5e32",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3",
+      "seconds": 46.58
+    },
+    {
+      "case": "0279",
+      "tag": "dense-offset",
+      "voxels": 3014656,
+      "bytes": 1442666,
+      "previous": 1444407,
+      "sha256": "39382359222b88cc7f64fbaab4a1fb6479dda74d03b104f6271e94f49844c5b4",
+      "source_sha256": "abc86f7a4771642e9df065aaf99568d7bb13b35c5f5476e58f688a0f4a6a8dc3",
+      "seconds": 43.01
+    }
+  ],
+  "bytes": {
+    "offset": 3541625,
+    "offset-iter": 3541332,
+    "dense-offset": 3538281
+  },
+  "winner": "dense-offset"
+}

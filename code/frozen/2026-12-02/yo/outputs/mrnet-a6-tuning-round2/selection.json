@@ -1,0 +1,76 @@
+{
+  "tag": "dense-offset",
+  "config": [
+    true,
+    2,
+    0.5
+  ],
+  "verification": [
+    {
+      "case": "0951",
+      "tag": "dense-offset",
+      "voxels": 1703936,
+      "bytes": 713118,
+      "previous": 715746,
+      "sha256": "a4adad426de414afab831c989c119cc89e1d2ed1a898ee096178444a04ebb8ee",
+      "source_sha256": "c197fc5992863ffdef520edf808658697e4c9be707315a6f411a997926f7af9a",
+      "seconds": 37.55,
+      "exact": true
+    },
+    {
+      "case": "1015",
+      "tag": "dense-offset",
+      "voxels": 2752512,
+      "bytes": 1325392,
+      "previous": 1326916,
+      "sha256": "78eefcf9a33320796867df7c84e383c958d88d6766099ff6b5854902cad997b9",
+      "source_sha256": "018449e39ba27f3bed3a8f92402e1a2ec64c7b1fd618405d1842fe56c69e6313",
+      "seconds": 63.96,
+      "exact": true
+    },
+    {
+      "case": "1017",
+      "tag": "dense-offset",
+      "voxels": 1572864,
+      "bytes": 719449,
+      "previous": 721817,
+      "sha256": "3f6302de4db052639bcd6330dedb43598ca0b1ffc76ff230fa1cf0cba0393c6b",
+      "source_sha256": "408abd88b2c70b41920de95cfb24ee159192ded689aa323b307182e3c8ef8c37",
+      "seconds": 33.98,
+      "exact": true
+    },
+    {
+      "case": "1010",
+      "tag": "dense-offset",
+      "voxels": 1507328,
+      "bytes": 672929,
+      "previous": 675518,
+      "sha256": "74f01c78bba07d0b99ea37fe070ba4e8b9e39b3524a92f94c04202cb37cce8ea",
+      "source_sha256": "eb6cc5c7b01835e2ce85d0b49637c7866a78fc5e16037cdb394dd85b7d048de3",
+      "seconds": 41.13,
+      "exact": true
+    },
+    {
+      "case": "0282",
+      "tag": "dense-offset",
+      "voxels": 1441792,
+      "bytes": 570606,
+      "previous": 571980,
+      "sha256": "11a435d65fa3523526075783289801a30466c0e1c380caf60bed78ebf506bfc5",
+      "source_sha256": "bb5ed209c5100f1e6decdd97c73bc7f3e0f95d9a9b39ad1c7406785a410cfc01",
+      "seconds": 39.17,
+      "exact": true
+    },
+    {
+      "case": "0453",
+      "tag": "dense-offset",
+      "voxels": 1966080,
+      "bytes": 890493,
+      "previous": 892309,
+      "sha256": "88e212100bf2549236062e8433442a5e6f68351eb74badfaf78d4aebcf6f4383",
+      "source_sha256": "3fcce6cf0a19b7f3c62b10173f5ac60d8baf4c07839a5b9604abd4088e13ed30",
+      "seconds": 48.66,
+      "exact": true
+    }
+  ]
+}

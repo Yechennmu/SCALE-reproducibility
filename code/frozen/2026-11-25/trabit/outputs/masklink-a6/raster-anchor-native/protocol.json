@@ -1,0 +1,308 @@
+{
+  "grid": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "control": [
+    "dense",
+    "jpegxl"
+  ],
+  "jobs": [
+    {
+      "split": "selection",
+      "dataset": "trabit",
+      "case": 607235,
+      "mode": "T1",
+      "start": 84,
+      "volume_shape": [
+        176,
+        208,
+        176
+      ],
+      "shape": [
+        8,
+        208,
+        176
+      ],
+      "dtype": "<i2",
+      "voxels": 292864,
+      "source_sha256": "401d6ed6f27f4979773671f05036b087097608459348546ced83f3d942103d6c"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "t1",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "0b7a468f0fb922edb4d57c94779d29afa8b04b29668de47684bf7657e2b46225"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "t1ce",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "318e6b19209f403063cf847f9007c35a020bc5976bf008ee83faa246e4ed49e9"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "t2",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "82daa676058271c4e8105f4a7dce9541a2ee9ad978823b31324e5cfdd41043ba"
+    },
+    {
+      "split": "selection",
+      "dataset": "brats",
+      "case": "BraTS2021_00620",
+      "mode": "flair",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "fb89b8633f6a37d9eb21f8e9f62a0d0cd733c0b9d54e45640dbb4f3826a87ffc"
+    },
+    {
+      "split": "selection",
+      "dataset": "ixi",
+      "case": "IXI154-Guys-0821",
+      "mode": "T2",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "d8e6733bd77dc03212ec9d830e1adaca932f7da4e4f7a8957238a7d7c031225a"
+    },
+    {
+      "split": "selection",
+      "dataset": "ixi",
+      "case": "IXI154-Guys-0821",
+      "mode": "PD",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "e1e1064b2762b91004af55d24bf5bda3899293ca4d9358dfa7243c39aecf4d7e"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "trabit",
+      "case": 308293,
+      "mode": "T1",
+      "start": 84,
+      "volume_shape": [
+        176,
+        208,
+        176
+      ],
+      "shape": [
+        8,
+        208,
+        176
+      ],
+      "dtype": "<i2",
+      "voxels": 292864,
+      "source_sha256": "649dde54cb08af8eeff5e47179432cc25e8992c6b03a6b175c283d7f5a72458f"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "t1",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "f4747d919943fa3f41505695893fa35fa573a86d85b98d3d1abb4343402ec87c"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "t1ce",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "144edfaf1443636ae867d9e73cecacade040a15f972a9c27d19e1841af0b3db8"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "t2",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "9afd80df0b3943a501050a0958fe410b9f05efa6944f4806ba718e9c97c2cb54"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "brats",
+      "case": "BraTS2021_01308",
+      "mode": "flair",
+      "start": 73,
+      "volume_shape": [
+        155,
+        240,
+        240
+      ],
+      "shape": [
+        8,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 460800,
+      "source_sha256": "b9fb28647a55b6f3778e875a8e5975b2840b3ced908c552084342d583723cec4"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "ixi",
+      "case": "IXI061-Guys-0715",
+      "mode": "T2",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "b18a2ca38e8931416a9a71ad621c4b5a8bb8be433ff86d1d27353b4f07a13ea5"
+    },
+    {
+      "split": "confirmation",
+      "dataset": "ixi",
+      "case": "IXI061-Guys-0715",
+      "mode": "PD",
+      "start": 61,
+      "volume_shape": [
+        130,
+        256,
+        256
+      ],
+      "shape": [
+        8,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 524288,
+      "source_sha256": "4220804ca7dff9522942556b75ea4949afd8094e605a8463ce33e8494ea0b45d"
+    }
+  ],
+  "sources": {
+    "raster-anchor-native.py": "7bfbee62022700d4a5ea137164f79bbd6800f8a8b4c37ef3f316ca67b2ccb077",
+    "raster-anchor-native.c": "de07505cbcf1e238de162a71b0c3f37389a828a4c6416f331fef230944c5b663",
+    "raster-anchor-native.dll": "9919aadefd0273fd725732bbe90d0acd2623113dc00c137be28ea3d5c0763e2f",
+    "range.dll": "adbcdd92248f15c1b009814ea7bb23424103ac71ac39bb8a5b5b897fb1d65a8a"
+  },
+  "entropy": {
+    "history": 1023,
+    "strength": 64,
+    "mag_step": 8,
+    "scale_weight": 0,
+    "activity_bins": 8,
+    "smooth": 2
+  }
+}

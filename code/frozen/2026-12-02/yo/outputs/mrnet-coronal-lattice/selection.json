@@ -1,0 +1,21 @@
+{
+  "cases": [
+    "0017",
+    "0685"
+  ],
+  "selected": "rows-cdf",
+  "ranking": [
+    {
+      "mode": "rows",
+      "bytes": 1537329
+    },
+    {
+      "mode": "cols",
+      "bytes": 1546642
+    },
+    {
+      "mode": "rows-cdf",
+      "bytes": 1526743
+    }
+  ]
+}

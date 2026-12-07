@@ -1,0 +1,41 @@
+{
+  "source_archive": "SCALE_Final_Reproducibility_2026-12-05.zip",
+  "source_sha256": "1ff6abd9dfb5ac589d9efbfaead84380c97222f734e7beec02c37dfb30f8c08f",
+  "source_manifest_sha256": "75e444cf24171ef850d14d6fbda7154d6f70a2f59692389eb0c5bc7f5b6ed4b7",
+  "manuscript_title": "SCALE: Structure-aware Causal Adaptive Lossless Encoding for Volumetric Medical Images",
+  "manuscript_sha256": "1524c521b02fa1fd8596d53ba2498b7978f42244e0f97a87560afb766d839155",
+  "included_archive_files": 4371,
+  "omitted_archive_files": {
+    "README.md": "97a90fb9306c52d926dc2448ac355f341605833039977dadc255829b70ade1c7",
+    "code/dependencies/BCM-Net_VTM/bcm-net-historical-wrapper.zip": "7bd9eecd77a6c71ed1ea0d223afb4d9be3744151c54ca4c6889533fd9815e99f",
+    "code/dependencies/BCM-Net_VTM/bcm-net-upstream.zip": "e34f64cb4bee69484feef6090f597b7afba222b8aa3f17294b3f2d74fcbc88e8",
+    "code/dependencies/BCM-Net_VTM/vtm-15.0-msvc-overlay.zip": "39d98eb6bb5dc296e2d17eefb7b49d146d4c098f3332264c9fae9b4ca8c4731d",
+    "code/dependencies/BCM-Net_VTM/vtm-15.0-upstream.zip": "20400de5431ee43b89bfa39ad48ebaab6462f339d3b5acb42e22b5fadc8138f4",
+    "manuscripts/SCALE_Final_Single_Column_2026-12-05_EN.docx": "2e8522894615d7f03812a05e17eaff79da6b40a758638e7c2935b05184f26bfc",
+    "manuscripts/SCALE_Final_Single_Column_2026-12-05_EN.pdf": "e0194a78a842369eeb107bb0e174fb753ec4222953a1efd17cf6387d41e3704d",
+    "manuscripts/SCALE_Final_Single_Column_2026-12-05_ZH.docx": "c3bac4827ad5782319c920987611e4579cf3bdf83d56b2ea124aa96182069f10",
+    "manuscripts/SCALE_Final_Single_Column_2026-12-05_ZH.pdf": "08de1ac5414d2c23b1658f84f8720257546c4f0ae640095b8034904bf04bffff",
+    "support/figure_sources/Figure3_original_ab.png": "3f456676bff8188e143ff225625e4490fe4e78d7886dcfddf99077462d091fe1",
+    "support/figure_sources/Figure3_panel_c.svg": "3a6d50330c61239e36fbf04d717e256194d4b09c30ce6b23d8d27079e6c1a394",
+    "support/figure_sources/Figure3_updated.png": "d4978662426a5111d46d4184a94cbfab3bb3c3c7c0f14be69ea27834486a6fa5",
+    "support/figure_sources/Figure4_original_ab.png": "b0018ae48cd90b37afc98917349b623503472494429bd66ac4f3006faef6d2b2",
+    "support/figure_sources/Figure4_panel_c.png": "802aab0516b93a5c0d15a9351fd4d4a43e55aa275e8db87038f5fe2d6e9a98be",
+    "support/figure_sources/Figure4_panel_c.svg": "ab3cb9cb3d25a66a2af971a710ae0cb206788bd870837121581aa055aa246b60",
+    "support/figure_sources/Figure4_updated.png": "4162599d4ca4a5324f0d1b8692955de5273b51d6de90a138b264dd07462be3e1",
+    "support/figure_sources/Figure4_updated.svg": "ffb5d4a72d9c1a6ad4b725f170a689fd2528d842e14101d0df2b33f8dbcd155e",
+    "support/figures/Figure_1.png": "34490a65de382baa50346c9955ab7b7d7aff0f4d4df88819be244689af54cfac",
+    "support/figures/Figure_2.png": "466f7728f51064a5c3c9e6aa061a44f5cf10b3c7d6441c599cf3ef3a39732a62",
+    "support/figures/Figure_3.png": "d4978662426a5111d46d4184a94cbfab3bb3c3c7c0f14be69ea27834486a6fa5",
+    "support/figures/Figure_4.png": "4162599d4ca4a5324f0d1b8692955de5273b51d6de90a138b264dd07462be3e1",
+    "support/figures/Figure_5.png": "212e06a908b3a0de6eef48cf3700d17a20286a7a7c60a64bd232ab44f7454945",
+    "support/stream_examples/MRNet_0282.stream": "11a435d65fa3523526075783289801a30466c0e1c380caf60bed78ebf506bfc5",
+    "support/stream_examples/MosMedData_1064.stream": "8fd6363860828633cfc7d121b8da5a5687aea74cc62e3676d1970ae4fdcb0520",
+    "support/stream_examples/TRABIT_embedded_273.stream": "d82af5ae19d73500df4a8ee342063b8a8f7c68e83ba0c48c5df5878f500642a9",
+    "support/stream_examples/TRABIT_fixed_273.stream": "19545c90b325ceff847842f879d09ea4302bbb1e7beee423c92e46e6b2d97db1"
+  },
+  "extracted_local_wrapper": {
+    "path": "code/manuscript_and_checks/run_bcm_trabit.py",
+    "source_member": "code/dependencies/BCM-Net_VTM/bcm-net-historical-wrapper.zip!run_trabit.py",
+    "sha256": "f3f44b306f18cd5e687585af056b6f2388457c5907f2a9d64b534601998c2556"
+  }
+}

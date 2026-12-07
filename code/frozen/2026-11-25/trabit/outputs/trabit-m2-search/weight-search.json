@@ -1,0 +1,967 @@
+{
+  "seed": 42,
+  "split": {
+    "train": [
+      4519,
+      14004,
+      31532,
+      51473,
+      60925,
+      69265,
+      86578,
+      99096,
+      104899,
+      156141,
+      176703,
+      177796,
+      192841,
+      200058,
+      214032,
+      223836,
+      244559,
+      249592,
+      255860,
+      267322,
+      271028,
+      271234,
+      287774,
+      291918,
+      301002,
+      301927,
+      311534,
+      412494,
+      420210,
+      453910,
+      483155,
+      491550,
+      496219,
+      524259,
+      538739,
+      629033,
+      652893,
+      679456,
+      695368,
+      697188,
+      714482,
+      724728,
+      732240,
+      744717,
+      758451,
+      768258,
+      775099,
+      821896,
+      827843,
+      855385,
+      864372,
+      892379,
+      893391,
+      922826,
+      927711,
+      945813,
+      952270,
+      955450,
+      963940,
+      964741
+    ],
+    "validation": [
+      192500,
+      308293,
+      334309,
+      436960,
+      543149,
+      607235,
+      809737,
+      818904,
+      997388,
+      998530
+    ],
+    "test": [
+      273,
+      41615,
+      62974,
+      78322,
+      87269,
+      99700,
+      105756,
+      135829,
+      142010,
+      165362,
+      300760,
+      355280,
+      378216,
+      448143,
+      459453,
+      463457,
+      474960,
+      490864,
+      539274,
+      592344,
+      599436,
+      790224,
+      809576,
+      827216,
+      864608,
+      903585,
+      938957,
+      940715,
+      957886,
+      971022
+    ]
+  },
+  "baseline": {
+    "mixed_bytes": 921389,
+    "independent_bytes": 931926,
+    "objective": 3696093,
+    "sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791"
+  },
+  "validation_frames": 640,
+  "objective": "3 x mixed Rice bytes + independent Rice bytes",
+  "independent_training_share": 0.25,
+  "trials": [
+    {
+      "name": "warm32-3e-05-s0.5",
+      "settings": {
+        "width": 32,
+        "lr": 3e-05,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1120,
+        "updates": 1120,
+        "mixed_bytes": 920988,
+        "independent_bytes": 931569,
+        "objective": 3694533
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 921389,
+          "independent_bytes": 931926,
+          "objective": 3696093
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 921114,
+          "independent_bytes": 931682,
+          "objective": 3695024
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 921098,
+          "independent_bytes": 931683,
+          "objective": 3694977
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 921038,
+          "independent_bytes": 931608,
+          "objective": 3694722
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 920988,
+          "independent_bytes": 931569,
+          "objective": 3694533
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 921002,
+          "independent_bytes": 931588,
+          "objective": 3694594
+        }
+      ],
+      "checkpoint": "warm32-3e-05-s0.5.pt",
+      "sha256": "3b2013b2244abf45e239cc6b27726e5c71a40ccf53925a87056ef178d7799542",
+      "seconds": 34.12119609999354
+    },
+    {
+      "name": "warm32-0.0001-s0.5",
+      "settings": {
+        "width": 32,
+        "lr": 0.0001,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1120,
+        "updates": 1120,
+        "mixed_bytes": 920958,
+        "independent_bytes": 931534,
+        "objective": 3694408
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 921389,
+          "independent_bytes": 931926,
+          "objective": 3696093
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 921153,
+          "independent_bytes": 931701,
+          "objective": 3695160
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 921198,
+          "independent_bytes": 931783,
+          "objective": 3695377
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 921094,
+          "independent_bytes": 931641,
+          "objective": 3694923
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 920958,
+          "independent_bytes": 931534,
+          "objective": 3694408
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 920978,
+          "independent_bytes": 931577,
+          "objective": 3694511
+        }
+      ],
+      "checkpoint": "warm32-0.0001-s0.5.pt",
+      "sha256": "7b591e23b03c4fde5d131d9b9625b3c3876f830e819d4327888735aae78d28aa",
+      "seconds": 34.52106980001554
+    },
+    {
+      "name": "warm32-0.0003-s0.5",
+      "settings": {
+        "width": 32,
+        "lr": 0.0003,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 920916,
+        "independent_bytes": 931517,
+        "objective": 3694265
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 921389,
+          "independent_bytes": 931926,
+          "objective": 3696093
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 922230,
+          "independent_bytes": 932482,
+          "objective": 3699172
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 922599,
+          "independent_bytes": 932885,
+          "objective": 3700682
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 921418,
+          "independent_bytes": 931832,
+          "objective": 3696086
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 920940,
+          "independent_bytes": 931508,
+          "objective": 3694328
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 920916,
+          "independent_bytes": 931517,
+          "objective": 3694265
+        }
+      ],
+      "checkpoint": "warm32-0.0003-s0.5.pt",
+      "sha256": "25b6f9a806a69809b8d580e9300c8ded99a13252f491de24c1c54e207f2b225d",
+      "seconds": 34.18884709998383
+    },
+    {
+      "name": "warm32-0.0001-s0.15",
+      "settings": {
+        "width": 32,
+        "lr": 0.0001,
+        "steps": 1400,
+        "smoothness": 0.15,
+        "initial_sha256": "7e49155ff7f1805a4ed727f0b1fcc81cfc92f376b540d59d25666aeb89a96791",
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 920943,
+        "independent_bytes": 931548,
+        "objective": 3694377
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 921389,
+          "independent_bytes": 931926,
+          "objective": 3696093
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 921116,
+          "independent_bytes": 931676,
+          "objective": 3695024
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 921047,
+          "independent_bytes": 931649,
+          "objective": 3694790
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 920991,
+          "independent_bytes": 931574,
+          "objective": 3694547
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 920949,
+          "independent_bytes": 931535,
+          "objective": 3694382
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 920943,
+          "independent_bytes": 931548,
+          "objective": 3694377
+        }
+      ],
+      "checkpoint": "warm32-0.0001-s0.15.pt",
+      "sha256": "00062866569299626578ad9b751508a40e7a52ab92bd98c7e82c6d17969c6849",
+      "seconds": 33.07540709999739
+    },
+    {
+      "name": "scratch16",
+      "settings": {
+        "width": 16,
+        "lr": 0.001,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": null,
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 924975,
+        "independent_bytes": 934440,
+        "objective": 3709365
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 1042745,
+          "independent_bytes": 1024987,
+          "objective": 4153222
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 981690,
+          "independent_bytes": 979276,
+          "objective": 3924346
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 965225,
+          "independent_bytes": 966810,
+          "objective": 3862485
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 934437,
+          "independent_bytes": 941911,
+          "objective": 3745222
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 925960,
+          "independent_bytes": 935248,
+          "objective": 3713128
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 924975,
+          "independent_bytes": 934440,
+          "objective": 3709365
+        }
+      ],
+      "checkpoint": "scratch16.pt",
+      "sha256": "2d5230ee636312a8cbba497231c2fedc999ce459ef80bea82765cf28a4423973",
+      "seconds": 24.30924810000579
+    },
+    {
+      "name": "scratch24",
+      "settings": {
+        "width": 24,
+        "lr": 0.001,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": null,
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 922561,
+        "independent_bytes": 932648,
+        "objective": 3700331
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 1042745,
+          "independent_bytes": 1024987,
+          "objective": 4153222
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 971949,
+          "independent_bytes": 971480,
+          "objective": 3887327
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 943330,
+          "independent_bytes": 948054,
+          "objective": 3778044
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 930328,
+          "independent_bytes": 938433,
+          "objective": 3729417
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 923512,
+          "independent_bytes": 933438,
+          "objective": 3703974
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 922561,
+          "independent_bytes": 932648,
+          "objective": 3700331
+        }
+      ],
+      "checkpoint": "scratch24.pt",
+      "sha256": "df0ee4072ce1d39c4c1131b597bcc100c0a9aaa8b69027322d424b59faa16341",
+      "seconds": 28.94212880000123
+    },
+    {
+      "name": "scratch32",
+      "settings": {
+        "width": 32,
+        "lr": 0.001,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": null,
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 922293,
+        "independent_bytes": 932474,
+        "objective": 3699353
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 1042745,
+          "independent_bytes": 1024987,
+          "objective": 4153222
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 961999,
+          "independent_bytes": 963494,
+          "objective": 3849491
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 938118,
+          "independent_bytes": 944218,
+          "objective": 3758572
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 929861,
+          "independent_bytes": 938366,
+          "objective": 3727949
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 923318,
+          "independent_bytes": 933293,
+          "objective": 3703247
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 922293,
+          "independent_bytes": 932474,
+          "objective": 3699353
+        }
+      ],
+      "checkpoint": "scratch32.pt",
+      "sha256": "356f2ef798c95c00aaa6ada1a51258896b931450c7e805e5acb0258a9c7abbd1",
+      "seconds": 33.92566879998776
+    },
+    {
+      "name": "scratch48",
+      "settings": {
+        "width": 48,
+        "lr": 0.001,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": null,
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 921575,
+        "independent_bytes": 931988,
+        "objective": 3696713
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 1042745,
+          "independent_bytes": 1024987,
+          "objective": 4153222
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 943860,
+          "independent_bytes": 949067,
+          "objective": 3780647
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 927256,
+          "independent_bytes": 936135,
+          "objective": 3717903
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 923840,
+          "independent_bytes": 933611,
+          "objective": 3705131
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 921790,
+          "independent_bytes": 932055,
+          "objective": 3697425
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 921575,
+          "independent_bytes": 931988,
+          "objective": 3696713
+        }
+      ],
+      "checkpoint": "scratch48.pt",
+      "sha256": "9c5955566b4c187d0f46f1f300152c242dd2900433c08ff1af2a4a3a7abd7b5a",
+      "seconds": 32.67404579999857
+    },
+    {
+      "name": "scratch64",
+      "settings": {
+        "width": 64,
+        "lr": 0.001,
+        "steps": 1400,
+        "smoothness": 0.5,
+        "initial_sha256": null,
+        "schedule_sha256": "ccdff1b90122dd6d650d0edce19958c98e411df732b9f4048816db6058753ed8"
+      },
+      "best": {
+        "step": 1400,
+        "updates": 1400,
+        "mixed_bytes": 921248,
+        "independent_bytes": 931732,
+        "objective": 3695476
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 1042745,
+          "independent_bytes": 1024987,
+          "objective": 4153222
+        },
+        {
+          "step": 280,
+          "updates": 280,
+          "mixed_bytes": 932936,
+          "independent_bytes": 940473,
+          "objective": 3739281
+        },
+        {
+          "step": 560,
+          "updates": 560,
+          "mixed_bytes": 948074,
+          "independent_bytes": 951481,
+          "objective": 3795703
+        },
+        {
+          "step": 840,
+          "updates": 840,
+          "mixed_bytes": 924448,
+          "independent_bytes": 934160,
+          "objective": 3707504
+        },
+        {
+          "step": 1120,
+          "updates": 1120,
+          "mixed_bytes": 921558,
+          "independent_bytes": 931931,
+          "objective": 3696605
+        },
+        {
+          "step": 1400,
+          "updates": 1400,
+          "mixed_bytes": 921248,
+          "independent_bytes": 931732,
+          "objective": 3695476
+        }
+      ],
+      "checkpoint": "scratch64.pt",
+      "sha256": "7946263375bdd45738664b48d88e1e8c9c779d5e1c5af550dc51ef245c63ef59",
+      "seconds": 50.49125520000234
+    },
+    {
+      "name": "warm-final",
+      "settings": {
+        "width": 32,
+        "lr": 0.0003,
+        "steps": 8000,
+        "smoothness": 0.5,
+        "initial_sha256": "25b6f9a806a69809b8d580e9300c8ded99a13252f491de24c1c54e207f2b225d",
+        "schedule_sha256": "9528a7585862e79b7ec3990a7acc06f02a498b4ad0ad99dd564863a0507c6023"
+      },
+      "best": {
+        "step": 8000,
+        "updates": 8000,
+        "mixed_bytes": 920255,
+        "independent_bytes": 931138,
+        "objective": 3691903
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 920916,
+          "independent_bytes": 931517,
+          "objective": 3694265
+        },
+        {
+          "step": 1600,
+          "updates": 1600,
+          "mixed_bytes": 922413,
+          "independent_bytes": 932662,
+          "objective": 3699901
+        },
+        {
+          "step": 3200,
+          "updates": 3200,
+          "mixed_bytes": 921564,
+          "independent_bytes": 932034,
+          "objective": 3696726
+        },
+        {
+          "step": 4800,
+          "updates": 4800,
+          "mixed_bytes": 921490,
+          "independent_bytes": 931913,
+          "objective": 3696383
+        },
+        {
+          "step": 6400,
+          "updates": 6400,
+          "mixed_bytes": 920363,
+          "independent_bytes": 931232,
+          "objective": 3692321
+        },
+        {
+          "step": 8000,
+          "updates": 8000,
+          "mixed_bytes": 920255,
+          "independent_bytes": 931138,
+          "objective": 3691903
+        }
+      ],
+      "checkpoint": "warm-final.pt",
+      "sha256": "7ffd16d60a827749be40cbffe8e00fece38076d00948e8401898ea510c7d820d",
+      "seconds": 144.47071999998298
+    },
+    {
+      "name": "width-final-1",
+      "settings": {
+        "width": 64,
+        "lr": 0.0003,
+        "steps": 8000,
+        "smoothness": 0.5,
+        "initial_sha256": "7946263375bdd45738664b48d88e1e8c9c779d5e1c5af550dc51ef245c63ef59",
+        "schedule_sha256": "9528a7585862e79b7ec3990a7acc06f02a498b4ad0ad99dd564863a0507c6023"
+      },
+      "best": {
+        "step": 8000,
+        "updates": 8000,
+        "mixed_bytes": 919185,
+        "independent_bytes": 930438,
+        "objective": 3687993
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 921248,
+          "independent_bytes": 931732,
+          "objective": 3695476
+        },
+        {
+          "step": 1600,
+          "updates": 1600,
+          "mixed_bytes": 928097,
+          "independent_bytes": 936566,
+          "objective": 3720857
+        },
+        {
+          "step": 3200,
+          "updates": 3200,
+          "mixed_bytes": 921003,
+          "independent_bytes": 931708,
+          "objective": 3694717
+        },
+        {
+          "step": 4800,
+          "updates": 4800,
+          "mixed_bytes": 919971,
+          "independent_bytes": 930957,
+          "objective": 3690870
+        },
+        {
+          "step": 6400,
+          "updates": 6400,
+          "mixed_bytes": 919400,
+          "independent_bytes": 930577,
+          "objective": 3688777
+        },
+        {
+          "step": 8000,
+          "updates": 8000,
+          "mixed_bytes": 919185,
+          "independent_bytes": 930438,
+          "objective": 3687993
+        }
+      ],
+      "checkpoint": "width-final-1.pt",
+      "sha256": "a92a208721018400f7f8f94b9a7a5cf3c6e1241ee00b0b6f4088214497250b4f",
+      "seconds": 185.28857390000485
+    },
+    {
+      "name": "width-final-2",
+      "settings": {
+        "width": 48,
+        "lr": 0.0003,
+        "steps": 8000,
+        "smoothness": 0.5,
+        "initial_sha256": "9c5955566b4c187d0f46f1f300152c242dd2900433c08ff1af2a4a3a7abd7b5a",
+        "schedule_sha256": "9528a7585862e79b7ec3990a7acc06f02a498b4ad0ad99dd564863a0507c6023"
+      },
+      "best": {
+        "step": 8000,
+        "updates": 8000,
+        "mixed_bytes": 920101,
+        "independent_bytes": 931010,
+        "objective": 3691313
+      },
+      "measurements": [
+        {
+          "step": 0,
+          "updates": 0,
+          "mixed_bytes": 921575,
+          "independent_bytes": 931988,
+          "objective": 3696713
+        },
+        {
+          "step": 1600,
+          "updates": 1600,
+          "mixed_bytes": 923433,
+          "independent_bytes": 933302,
+          "objective": 3703601
+        },
+        {
+          "step": 3200,
+          "updates": 3200,
+          "mixed_bytes": 921599,
+          "independent_bytes": 932103,
+          "objective": 3696900
+        },
+        {
+          "step": 4800,
+          "updates": 4800,
+          "mixed_bytes": 921999,
+          "independent_bytes": 932300,
+          "objective": 3698297
+        },
+        {
+          "step": 6400,
+          "updates": 6400,
+          "mixed_bytes": 920436,
+          "independent_bytes": 931277,
+          "objective": 3692585
+        },
+        {
+          "step": 8000,
+          "updates": 8000,
+          "mixed_bytes": 920101,
+          "independent_bytes": 931010,
+          "objective": 3691313
+        }
+      ],
+      "checkpoint": "width-final-2.pt",
+      "sha256": "a19e3ad2257940d3c86cebdd77983f0b314b6a1b89b6295760c7bed92c7bcaa3",
+      "seconds": 133.07056170000578
+    }
+  ],
+  "selected": {
+    "name": "width-final-1",
+    "settings": {
+      "width": 64,
+      "lr": 0.0003,
+      "steps": 8000,
+      "smoothness": 0.5,
+      "initial_sha256": "7946263375bdd45738664b48d88e1e8c9c779d5e1c5af550dc51ef245c63ef59",
+      "schedule_sha256": "9528a7585862e79b7ec3990a7acc06f02a498b4ad0ad99dd564863a0507c6023"
+    },
+    "best": {
+      "step": 8000,
+      "updates": 8000,
+      "mixed_bytes": 919185,
+      "independent_bytes": 930438,
+      "objective": 3687993
+    },
+    "measurements": [
+      {
+        "step": 0,
+        "updates": 0,
+        "mixed_bytes": 921248,
+        "independent_bytes": 931732,
+        "objective": 3695476
+      },
+      {
+        "step": 1600,
+        "updates": 1600,
+        "mixed_bytes": 928097,
+        "independent_bytes": 936566,
+        "objective": 3720857
+      },
+      {
+        "step": 3200,
+        "updates": 3200,
+        "mixed_bytes": 921003,
+        "independent_bytes": 931708,
+        "objective": 3694717
+      },
+      {
+        "step": 4800,
+        "updates": 4800,
+        "mixed_bytes": 919971,
+        "independent_bytes": 930957,
+        "objective": 3690870
+      },
+      {
+        "step": 6400,
+        "updates": 6400,
+        "mixed_bytes": 919400,
+        "independent_bytes": 930577,
+        "objective": 3688777
+      },
+      {
+        "step": 8000,
+        "updates": 8000,
+        "mixed_bytes": 919185,
+        "independent_bytes": 930438,
+        "objective": 3687993
+      }
+    ],
+    "checkpoint": "width-final-1.pt",
+    "sha256": "a92a208721018400f7f8f94b9a7a5cf3c6e1241ee00b0b6f4088214497250b4f",
+    "seconds": 185.28857390000485
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "primary_source": "https://arxiv.org/html/2608.13897v1",
+  "table": "V",
+  "existing_manuscript_reference": 33,
+  "published_rows": [
+    [
+      "PNG",
+      "7.09",
+      "7.09",
+      "3.08",
+      "4.56"
+    ],
+    [
+      "JPEG-LS",
+      "5.08",
+      "5.02",
+      "2.22",
+      "4.06"
+    ],
+    [
+      "JPEG 2000",
+      "5.05",
+      "5.32",
+      "2.58",
+      "4.17"
+    ],
+    [
+      "FLIF",
+      "4.99",
+      "4.95",
+      "2.19",
+      "3.99"
+    ],
+    [
+      "JPEG XL",
+      "4.73",
+      "4.76",
+      "2.16",
+      "3.94"
+    ],
+    [
+      "JP3D",
+      "4.48",
+      "5.27",
+      "2.32",
+      "4.31"
+    ],
+    [
+      "HEVC-RExt",
+      "4.65",
+      "5.14",
+      "2.12",
+      "4.13"
+    ],
+    [
+      "VVC",
+      "4.60",
+      "5.28",
+      "2.39",
+      "4.09"
+    ],
+    [
+      "L3C",
+      "7.96",
+      "5.64",
+      "2.25",
+      "4.35"
+    ],
+    [
+      "DLPR",
+      "4.95",
+      "6.82",
+      "2.80",
+      "3.51"
+    ],
+    [
+      "ICEC",
+      "—",
+      "—",
+      "—",
+      "3.84"
+    ],
+    [
+      "aiWave",
+      "—",
+      "4.91",
+      "1.91",
+      "3.80"
+    ],
+    [
+      "BCM-Net",
+      "6.49†",
+      "4.71",
+      "1.91",
+      "3.63"
+    ],
+    [
+      "TCT Level-4",
+      "4.27",
+      "4.64",
+      "1.91",
+      "3.79"
+    ]
+  ],
+  "matched_local_rows": [
+    [
+      "JPEG XL, local matched",
+      "4.81308",
+      "4.81409",
+      "2.10762",
+      "3.87332"
+    ],
+    [
+      "SCALE, neural (Ours)",
+      "4.20688",
+      "4.74267",
+      "1.84940",
+      "3.79966"
+    ]
+  ],
+  "footnote": "BCM-Net CHAOS uses the MosMedData-trained released CT model.",
+  "rounding_correction": "The local neural MRNet result is 3.799660526298322 bpv, not a truncated 3.79.",
+  "ranking_limit": "Published protocol results and local same-array comparisons are separated."
+}

@@ -1,0 +1,220 @@
+{
+  "configuration": "rows-cdf",
+  "resource_bytes": 590083,
+  "panels": {
+    "开发卷": {
+      "n": 2,
+      "voxels": 2883584,
+      "bpv": {
+        "old": 4.326435435901988,
+        "new": 4.235681707208807,
+        "jxl": 4.279208096590909
+      },
+      "bytes": {
+        "old": 1559455,
+        "new": 1526743,
+        "jxl": 1542432
+      },
+      "gain_vs_previous_pct": 2.097655911841001,
+      "gain_vs_jxl_pct": 1.0171599136947318,
+      "wins_jxl": 2,
+      "wins_old": 2,
+      "target_hits": 0,
+      "needed_for_target_pct": 18.28942212278032,
+      "new_amortized_bpv": 5.8727638938210225
+    },
+    "原四卷复核": {
+      "n": 4,
+      "voxels": 7471104,
+      "bpv": {
+        "old": 3.646378366570724,
+        "new": 3.53277587890625,
+        "jxl": 3.52508759080318
+      },
+      "bytes": {
+        "old": 3405309,
+        "new": 3299217,
+        "jxl": 3292037
+      },
+      "gain_vs_previous_pct": 3.115488197987315,
+      "gain_vs_jxl_pct": -0.21810204441810033,
+      "wins_jxl": 2,
+      "wins_old": 4,
+      "target_hits": 1,
+      "needed_for_target_pct": 2.031713342893182,
+      "new_amortized_bpv": 4.164632161458333
+    },
+    "新增两卷复核": {
+      "n": 2,
+      "voxels": 4718592,
+      "bpv": {
+        "old": 3.9322306315104165,
+        "new": 3.85160149468316,
+        "jxl": 3.891901652018229
+      },
+      "bytes": {
+        "old": 2319324,
+        "new": 2271767,
+        "jxl": 2295537
+      },
+      "gain_vs_previous_pct": 2.0504681536516633,
+      "gain_vs_jxl_pct": 1.0354875569420163,
+      "wins_jxl": 2,
+      "wins_old": 2,
+      "target_hits": 0,
+      "needed_for_target_pct": 10.141274875460383,
+      "new_amortized_bpv": 4.852040608723958
+    },
+    "全部六卷复核": {
+      "n": 6,
+      "voxels": 12189696,
+      "bpv": {
+        "old": 3.7570308562247985,
+        "new": 3.6561922463037635,
+        "jxl": 3.66708013062836
+      },
+      "bytes": {
+        "old": 5724633,
+        "new": 5570984,
+        "jxl": 5587574
+      },
+      "gain_vs_previous_pct": 2.683997384635839,
+      "gain_vs_jxl_pct": 0.2969088194626157,
+      "wins_jxl": 4,
+      "wins_old": 6,
+      "target_hits": 1,
+      "needed_for_target_pct": 5.338675680992811,
+      "new_amortized_bpv": 4.043459000126008
+    }
+  },
+  "cases": [
+    {
+      "case": "0017",
+      "panel": "开发卷",
+      "voxels": 1638400,
+      "old": 873412,
+      "new": 853187,
+      "jxl": 859940,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 3500,
+        "a6_anchor": 252859,
+        "rows": 211945,
+        "columns": 384868
+      },
+      "voxel_sha256": "f3426b0fd7683027fb3a9e28e2c0589bdc232ba96f856d4130ffc7bed5f4fd7b"
+    },
+    {
+      "case": "0685",
+      "panel": "开发卷",
+      "voxels": 1245184,
+      "old": 686043,
+      "new": 673556,
+      "jxl": 682492,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 3134,
+        "a6_anchor": 197018,
+        "rows": 167036,
+        "columns": 306353
+      },
+      "voxel_sha256": "291ae20c98ae9bbb342a0e1e541036e28ce24248dc2e970e71d4ec791cf7f172"
+    },
+    {
+      "case": "0501",
+      "panel": "原四卷复核",
+      "voxels": 2293760,
+      "old": 1091543,
+      "new": 1062562,
+      "jxl": 1068065,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 4359,
+        "a6_anchor": 323747,
+        "rows": 252719,
+        "columns": 481722
+      },
+      "voxel_sha256": "8966f9e65f25cb378583c7dbd50a18e2dc8eac89c8e352cc846db13c77236117"
+    },
+    {
+      "case": "0282",
+      "panel": "原四卷复核",
+      "voxels": 1441792,
+      "old": 597673,
+      "new": 581322,
+      "jxl": 575533,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 2882,
+        "a6_anchor": 181331,
+        "rows": 137867,
+        "columns": 259227
+      },
+      "voxel_sha256": "bb5ed209c5100f1e6decdd97c73bc7f3e0f95d9a9b39ad1c7406785a410cfc01"
+    },
+    {
+      "case": "0086",
+      "panel": "原四卷复核",
+      "voxels": 2359296,
+      "old": 1070329,
+      "new": 1034214,
+      "jxl": 1021923,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 4355,
+        "a6_anchor": 319676,
+        "rows": 240661,
+        "columns": 469507
+      },
+      "voxel_sha256": "497f82775ce20f875aefac7cf6df5a8689ddfb64bbe8f72bd4ae2a1f08ab6915"
+    },
+    {
+      "case": "0578",
+      "panel": "原四卷复核",
+      "voxels": 1376256,
+      "old": 645764,
+      "new": 621119,
+      "jxl": 626516,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 2717,
+        "a6_anchor": 188714,
+        "rows": 151756,
+        "columns": 277917
+      },
+      "voxel_sha256": "4c85e72efbc58766cc16890047f0d0f8a2255bbc66f41fb8a88cef9b08444b08"
+    },
+    {
+      "case": "0481",
+      "panel": "新增两卷复核",
+      "voxels": 2490368,
+      "old": 1234599,
+      "new": 1208197,
+      "jxl": 1224254,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 4798,
+        "a6_anchor": 359339,
+        "rows": 283869,
+        "columns": 560176
+      },
+      "voxel_sha256": "3c6638a1383201263eb8c5f664f570e4ecb28604d79e9986078d4eddf7ce835c"
+    },
+    {
+      "case": "0116",
+      "panel": "新增两卷复核",
+      "voxels": 2228224,
+      "old": 1084725,
+      "new": 1063570,
+      "jxl": 1071283,
+      "full_stream_ledger": {
+        "header": 15,
+        "slice_prior": 4367,
+        "a6_anchor": 317309,
+        "rows": 254664,
+        "columns": 487215
+      },
+      "voxel_sha256": "06d7bb2de1c3444962b0a71af96c6436880b744c86bdc841183bf568b73d37b8"
+    }
+  ]
+}

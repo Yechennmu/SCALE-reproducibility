@@ -1,0 +1,80 @@
+{
+  "dataset": "ixi",
+  "case": "IXI549-Guys-1046",
+  "standalone": false,
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\ordered-residual\\ixi\\IXI549-Guys-1046.stream",
+  "bytes": 7267644,
+  "off_bytes": 7344765,
+  "sha256": "9783e6294d619b05f03bf43a4246f4c212c2f1896ba2806c7137bb0d9d75619d",
+  "source": [
+    {
+      "sha256": "c92dda3275b2e587b718070d2ec3b9edf83bc9f120bc023ca956aecf9be63e9b",
+      "shape": [
+        130,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 8519680,
+      "independent_bytes": 3705320,
+      "independent_sha256": "ac2df67eabf04e737d5bd5b59abfd25df7301a8286aa3bd09ec1c0351adf88b2",
+      "original_bytes": 3694470,
+      "jpegxl_bytes": 3768332
+    },
+    {
+      "sha256": "9257e2ed016266835409d9fa3bcdcbca401b8bed4285acf88c117d900d6e073b",
+      "shape": [
+        130,
+        256,
+        256
+      ],
+      "dtype": "<i2",
+      "voxels": 8519680,
+      "independent_bytes": 3777024,
+      "independent_sha256": "55a49edb360f70ad3ec5c6e04ea8d53410fb34d8a20fa6d492388868ae64a638",
+      "original_bytes": 3755993,
+      "jpegxl_bytes": 3909166
+    }
+  ],
+  "volumes": [
+    {
+      "mode": "T2",
+      "off_bytes": 3508549,
+      "on_bytes": null,
+      "bytes": 3508549,
+      "sha256": "e2c5f7c998290c6397b22934abe6bd692e9b3ce78b56a08d43f70e0870c6b9e5",
+      "active": false,
+      "decoded": {
+        "sha256": "c92dda3275b2e587b718070d2ec3b9edf83bc9f120bc023ca956aecf9be63e9b",
+        "dtype": "<i2",
+        "shape": [
+          130,
+          256,
+          256
+        ],
+        "voxels": 8519680
+      }
+    },
+    {
+      "mode": "PD",
+      "off_bytes": 3587565,
+      "on_bytes": 3510444,
+      "bytes": 3510444,
+      "sha256": "6f9dc36c976c56ea81b205fa4a2dcb48216c40d4c73b07a57cd09d28f69dffb8",
+      "active": true,
+      "decoded": {
+        "sha256": "9257e2ed016266835409d9fa3bcdcbca401b8bed4285acf88c117d900d6e073b",
+        "dtype": "<i2",
+        "shape": [
+          130,
+          256,
+          256
+        ],
+        "voxels": 8519680
+      }
+    }
+  ],
+  "encode_seconds": 132.1477663000005,
+  "protocol_sha256": "7c441156a74b5424797ba3d1c0912d0635531012128114a241fc5f7f5b3c0b99",
+  "decode_seconds": 57.8615434000003
+}

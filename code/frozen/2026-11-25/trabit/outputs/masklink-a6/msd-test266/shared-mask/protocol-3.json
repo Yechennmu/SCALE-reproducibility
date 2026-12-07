@@ -1,0 +1,30 @@
+{
+  "cases": [
+    "BRATS_557",
+    "BRATS_549",
+    "BRATS_683"
+  ],
+  "modalities": [
+    "flair",
+    "t1",
+    "t1ce",
+    "t2"
+  ],
+  "rule": "First 3 official test cases in manifest order",
+  "independent_protocol_sha256": "4a527ab28ef8e562fd7b04dd654ea0da0508a693f4581d51f8d789c106a22dd5",
+  "script_sha256": "42b95a626737cf60ba254bcc2bd027f2417babef18af08c3442cd22eecea1e02",
+  "config": {
+    "dataset": "msd-task01",
+    "m2": false,
+    "intensity": true,
+    "scale": true,
+    "adapt": "volume",
+    "entropy": "arithmetic",
+    "history": null,
+    "references": false,
+    "arm": "cal10800",
+    "support": "shared",
+    "probability": "full"
+  },
+  "shared_resource_bytes": 569151
+}

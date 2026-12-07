@@ -1,0 +1,116 @@
+{
+  "calibrator": {
+    "source": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-masklink-round3\\calibrator-final.pt",
+    "sha256": "69697253ad8050553b0b92a551a752d4c95bd736736ad3ec9d3360d7e61fdd3f",
+    "strict_state_loading": true,
+    "first_conv_shape": [
+      48,
+      13,
+      3,
+      3
+    ],
+    "inputs": [
+      "target intensities at z-2..z+2",
+      "five matching nonzero flags",
+      "local mean",
+      "pyramid level",
+      "spatial phase"
+    ],
+    "cross_modality_slots": 0,
+    "parameters": 213602
+  },
+  "backbones": {
+    "brats": {
+      "t1": {
+        "checkpoint": "D:\\chenye\\medlossless_mri_frozen\\output\\t1_flatfinal\\self-mask.pt",
+        "sha256": "19734e75da820d89cf43906f3f4baf9cab138d6ba113213b971e37d96c02d1c6",
+        "bytes": 218001,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          null,
+          null
+        ]
+      },
+      "t1ce": {
+        "checkpoint": "D:\\chenye\\medlossless_mri_frozen\\output\\t1_flatfinal\\self-mask.pt",
+        "sha256": "19734e75da820d89cf43906f3f4baf9cab138d6ba113213b971e37d96c02d1c6",
+        "bytes": 218001,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          null,
+          null
+        ]
+      },
+      "t2": {
+        "checkpoint": "D:\\chenye\\medlossless_mri_frozen\\output\\t2_flatfinal\\t1.pt",
+        "sha256": "756ebfb921779766eb9e17450c212add1ea89ca80e4e98cbba4389c730300d15",
+        "bytes": 215765,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          "t1",
+          null
+        ]
+      },
+      "flair": {
+        "checkpoint": "D:\\chenye\\medlossless_mri_frozen\\runs_flat\\frozen_m2_training_r2\\m2flat_best.pt",
+        "sha256": "efbf543150f6163ab6775611d321a9cbbe46ab8b14f987d6f12ad79bb5bdb3b2",
+        "bytes": 218073,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          "t1",
+          "t2"
+        ]
+      }
+    },
+    "ixi": {
+      "T2": {
+        "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\ni-s\\outputs\\tmi-final\\experiment_results\\ixi-full-cohort\\weights\\fixed\\T2\\4000.pt",
+        "sha256": "c77c5a155e965fd1a2782cb1cea1aa154e8684dc303d1d300341ae04d5ff4c57",
+        "bytes": 216029,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          null,
+          null
+        ]
+      },
+      "PD": {
+        "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\ni-s\\outputs\\tmi-final\\experiment_results\\ixi-full-cohort\\weights\\fixed\\PD\\4000.pt",
+        "sha256": "3196ca9b935ab80bc432f0f169a8817d3ae5557b7c2a894148f6791433218757",
+        "bytes": 216029,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          null,
+          "T2"
+        ]
+      },
+      "T2-single": {
+        "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\ni-s\\outputs\\tmi-final\\experiment_results\\ixi-full-cohort\\weights\\fixed\\T2-single\\4000.pt",
+        "sha256": "a977d3ff9772d59212c3b24e58f21caec1aa2b450df4437ad4a43424e0b031ee",
+        "bytes": 216029,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          null,
+          null
+        ]
+      },
+      "PD-single": {
+        "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\ni-s\\outputs\\tmi-final\\experiment_results\\ixi-full-cohort\\weights\\fixed\\PD-single\\4000.pt",
+        "sha256": "cdaac78c0b29dceb0bf8e5b8343b40b4b1c3de4f65e38874c13265cf6a883774",
+        "bytes": 216029,
+        "width": 32,
+        "parameters": 52066,
+        "reference_slots": [
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

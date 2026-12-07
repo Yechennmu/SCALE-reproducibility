@@ -1,0 +1,28 @@
+{
+  "dataset": "ixi",
+  "cases_verified": 1,
+  "cases_expected": 117,
+  "volumes_verified": 2,
+  "complete": false,
+  "paired_cases": 1,
+  "paired_totals": {
+    "separate_bytes": 7501137,
+    "shared_bytes": 7382661,
+    "separate_mask_bytes": 440991,
+    "shared_mask_bytes": 106482,
+    "voxels": 17039360,
+    "separate_bpv": 3.5217928372896634,
+    "shared_bpv": 3.466168212890625,
+    "delta_bytes": 118476
+  },
+  "per_case": [
+    {
+      "case": "IXI064-Guys-0743",
+      "separate_bytes": 7501137,
+      "shared_bytes": 7382661,
+      "separate_mask_bytes": 440991,
+      "shared_mask_bytes": 106482,
+      "voxels": 17039360
+    }
+  ]
+}

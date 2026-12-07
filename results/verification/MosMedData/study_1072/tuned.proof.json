@@ -1,0 +1,50 @@
+{
+  "job": {
+    "dataset": "ct",
+    "group": "CT-2",
+    "case": "study_1072",
+    "member": "CT-3/study_1072.nii",
+    "crc32": "9a0b43ad",
+    "file_bytes": 17301856,
+    "source_group": "CT-3",
+    "arm": "C2"
+  },
+  "source_sha256": "0b7fb77fd2cbf7dfc3679be6455d331007aa7c5cfd3fde91f189abbc5d63d8ce",
+  "shape": [
+    33,
+    512,
+    512
+  ],
+  "voxels": 8650752,
+  "bytes": 5271135,
+  "stream_sha256": "7408d67c19a728b41911e0ad1e1b891ec2680301d305f74d01ac241e78146a34",
+  "a6_bytes": 5490287,
+  "jpegxl_bytes": 5390680,
+  "fit": {
+    "edges": [
+      -1050,
+      -960,
+      -850,
+      -550,
+      -230,
+      -50,
+      125
+    ],
+    "fit_stride": 4,
+    "floor": 9,
+    "huber": 0.88,
+    "iterations": 4,
+    "ridge": 32,
+    "spread": 0.11
+  },
+  "entropy": {
+    "brotli": 11,
+    "kind": "arith",
+    "options": {
+      "history": 1023,
+      "mag_step": 8,
+      "strength": 64
+    }
+  },
+  "exact": true
+}

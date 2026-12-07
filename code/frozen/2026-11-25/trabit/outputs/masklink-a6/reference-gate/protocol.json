@@ -1,0 +1,52 @@
+{
+  "cases": {
+    "ixi": [
+      "IXI417-Guys-0939",
+      "IXI481-HH-2175",
+      "IXI596-IOP-1160"
+    ],
+    "brats": [
+      "BraTS2021_00094",
+      "BraTS2021_01499",
+      "BraTS2021_01587"
+    ],
+    "msd-task01": [
+      "BRATS_557",
+      "BRATS_549",
+      "BRATS_683"
+    ]
+  },
+  "modalities": {
+    "brats": [
+      "t1",
+      "t1ce",
+      "t2",
+      "flair"
+    ],
+    "ixi": [
+      "T2",
+      "PD"
+    ],
+    "msd-task01": [
+      "flair",
+      "t1",
+      "t1ce",
+      "t2"
+    ]
+  },
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "a6_pilot_sha256": "6c7230a738b1f2b5b91fdc53ad75ceebb96bf31a33c5e3536f5fd7acd357027d",
+  "msd_independent_sha256": "4a527ab28ef8e562fd7b04dd654ea0da0508a693f4581d51f8d789c106a22dd5",
+  "msd_shared_sha256": "fe83be527d0dd4e8b31a704c7f90372f2913384261fd53ce77d0537c35ac4344",
+  "checkpoints": {
+    "brats": "9d6b3d58851e9e008d473c5cb7f780d8cb8104f2e3fd57f5a782d4fd84bb5bd3",
+    "ixi": "c40690c5435afceb672eef35e7d6f0f977d5a7ba70402e97dd66e95abae860b9",
+    "msd-task01": "98f793e2ba65f9242e9f9ea3951a25ce9662e2a5ddeb6896a70ef022ac43cb74"
+  },
+  "files": {
+    "reference_gate.py": "a1dd7fc659e6fe2294f0dfcb69e3e221e5d2253a529a308dbdab54533d4cbcd8",
+    "train_reference_gate.py": "c179e4913b131e2b4eb77c950b6985232d0d63cab3d1b3e5fea7529a0b64cc99",
+    "evaluate_reference_gate.py": "b8caf764c04f7497441ffe0bdfaa774bcf10369178c82462c42a89dc83d2846f"
+  },
+  "design": "Existing three-case panels. Two joint streams with one union mask each. The first member has no reference. Subsequent members can read all earlier sequences. Each reference checkpoint is fitted on 16 original training subjects at seed 42. All evaluation bitstreams are measured in physical bytes over original scalar counts."
+}

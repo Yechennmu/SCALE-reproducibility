@@ -1,0 +1,1899 @@
+{
+  "cases": [
+    192500,
+    308293,
+    334309,
+    436960,
+    543149,
+    607235,
+    809737,
+    818904,
+    997388,
+    998530
+  ],
+  "trials": [
+    {
+      "name": "baseline",
+      "profile": {
+        "checkpoint": "trabit-m2-rate.pt",
+        "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.67,
+                0.8,
+                4,
+                7
+              ],
+              [
+                0.65,
+                0.525,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.65,
+                0.8250000000000001,
+                0,
+                8
+              ],
+              [
+                0.63,
+                0.6749999999999999,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.35,
+                0,
+                9
+              ],
+              [
+                0.7799999999999999,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.8,
+                1.7,
+                0,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "interval": 0,
+        "validation_bpv": 2.0936833230689764
+      },
+      "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-m2-search\\trabit-m2-rate.pt",
+      "bytes": 16862023,
+      "bpv": 2.0936833230689764
+    },
+    {
+      "name": "entropy-only",
+      "profile": {
+        "checkpoint": "trabit-m2-rate.pt",
+        "checkpoint_sha256": "e6cc164921266352bafa73e46f75c0bd2def6de8360e5808aaa8e9e13c4181e4",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.635,
+                0.72,
+                5,
+                7
+              ],
+              [
+                0.51,
+                0.34125,
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                0.79,
+                0.845625,
+                0,
+                8
+              ],
+              [
+                0.665,
+                0.658125,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.2825,
+                0,
+                10
+              ],
+              [
+                0.71,
+                0.804375,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.7425,
+                2,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              0.5
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "interval": 0,
+        "validation_bpv": 2.0936833230689764
+      },
+      "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\trabit-m2-search\\trabit-m2-rate.pt",
+      "bytes": 16826494,
+      "bpv": 2.0892718432136044
+    },
+    {
+      "name": "continue-2",
+      "profile": {
+        "checkpoint": "continue-2.pt",
+        "checkpoint_sha256": "1c264cb1c645d23b612726e87cf748fe54e1c01fd506608c14ea220ad3cfdb94",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.635,
+                0.72,
+                5,
+                7
+              ],
+              [
+                0.51,
+                0.34125,
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                0.79,
+                0.845625,
+                0,
+                8
+              ],
+              [
+                0.665,
+                0.658125,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.2825,
+                0,
+                10
+              ],
+              [
+                0.71,
+                0.804375,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.7425,
+                2,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              0.5
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "interval": 0,
+        "validation_bpv": 2.0936833230689764,
+        "training_trial": "continue-2"
+      },
+      "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\trabit-m2-tuning\\weights\\continue-2.pt",
+      "bytes": 16774219,
+      "bpv": 2.0827810861013987,
+      "cases": [
+        {
+          "scan_id": 192500,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1607685
+            }
+          },
+          "input_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 44.4278820999898
+        },
+        {
+          "scan_id": 308293,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1713600
+            }
+          },
+          "input_sha256": "62f53df53468606e283ae133b9ab0ab2cd570cb35e4bd0d176f412fe64df736b",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 44.7542104999884
+        },
+        {
+          "scan_id": 334309,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1712681
+            }
+          },
+          "input_sha256": "2b8306082dd2620833dc7d128d6578a5c5f89753105c68af488b4d847ede292c",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 44.705821700015804
+        },
+        {
+          "scan_id": 436960,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1714063
+            }
+          },
+          "input_sha256": "52eed67eb5174a1cd53c4b3fb7c7da906fd576a778bcb708c8755a7686eae604",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 45.05238959999406
+        },
+        {
+          "scan_id": 543149,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1645104
+            }
+          },
+          "input_sha256": "c6ded2687675fbbeda8745d4223ef41b768190d59a358e9bc40dfc2b4dcd5bf0",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 45.051901800005
+        },
+        {
+          "scan_id": 607235,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1646026
+            }
+          },
+          "input_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 40.461955400009174
+        },
+        {
+          "scan_id": 809737,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1705203
+            }
+          },
+          "input_sha256": "af17aa85a7f051bd1211ac4507e3c056cc066cd1e977f89de0d1d040047e8243",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 40.35960889997659
+        },
+        {
+          "scan_id": 818904,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1694694
+            }
+          },
+          "input_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 40.12919519998832
+        },
+        {
+          "scan_id": 997388,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1652864
+            }
+          },
+          "input_sha256": "cf67e6867c670f317b76c9d7c53c7b768ca50e3ad4ba3700c7f14ca885d4a50b",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 40.14275389999966
+        },
+        {
+          "scan_id": 998530,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1682299
+            }
+          },
+          "input_sha256": "42d3bb99d26843b2d0fa93733c94ad5648f738753f895ab4c1f19481e94434d1",
+          "config_sha256": "8de348bd09372e15738220d98cf3f61e46122c29935f17220d7eaa95d7c13975",
+          "shared_encoding_seconds": 40.14888449999853
+        }
+      ]
+    },
+    {
+      "name": "continue-1",
+      "profile": {
+        "checkpoint": "continue-1.pt",
+        "checkpoint_sha256": "30ecf05e5b88bafce85985c148eaf89bedc57dcb88884d94c04d74d9ec60b97c",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.635,
+                0.72,
+                5,
+                7
+              ],
+              [
+                0.51,
+                0.34125,
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                0.79,
+                0.845625,
+                0,
+                8
+              ],
+              [
+                0.665,
+                0.658125,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.2825,
+                0,
+                10
+              ],
+              [
+                0.71,
+                0.804375,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.7425,
+                2,
+                9
+              ],
+              [
+                0.8,
+                0.8925,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              0.5
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "interval": 0,
+        "validation_bpv": 2.0936833230689764,
+        "training_trial": "continue-1"
+      },
+      "checkpoint": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\trabit-m2-tuning\\weights\\continue-1.pt",
+      "bytes": 16777551,
+      "bpv": 2.083194805904323,
+      "cases": [
+        {
+          "scan_id": 192500,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1608424
+            }
+          },
+          "input_sha256": "422abe717ee8086cdb51dfc76ec2ae8890414a9e35047cbe2a4a2a2b38e7c017",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 66.22272720001638
+        },
+        {
+          "scan_id": 308293,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1714796
+            }
+          },
+          "input_sha256": "62f53df53468606e283ae133b9ab0ab2cd570cb35e4bd0d176f412fe64df736b",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 66.9580998000165
+        },
+        {
+          "scan_id": 334309,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1712315
+            }
+          },
+          "input_sha256": "2b8306082dd2620833dc7d128d6578a5c5f89753105c68af488b4d847ede292c",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 66.77049339999212
+        },
+        {
+          "scan_id": 436960,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1713525
+            }
+          },
+          "input_sha256": "52eed67eb5174a1cd53c4b3fb7c7da906fd576a778bcb708c8755a7686eae604",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 67.44050970001263
+        },
+        {
+          "scan_id": 543149,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1645579
+            }
+          },
+          "input_sha256": "c6ded2687675fbbeda8745d4223ef41b768190d59a358e9bc40dfc2b4dcd5bf0",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 66.92013020001468
+        },
+        {
+          "scan_id": 607235,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1646746
+            }
+          },
+          "input_sha256": "12d209e4c31aff6827129fed236fefd7cea811409a3032d3ed29b55073df9096",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 67.38336989999516
+        },
+        {
+          "scan_id": 809737,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1704786
+            }
+          },
+          "input_sha256": "af17aa85a7f051bd1211ac4507e3c056cc066cd1e977f89de0d1d040047e8243",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 67.39311949998955
+        },
+        {
+          "scan_id": 818904,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1695226
+            }
+          },
+          "input_sha256": "bbdaae3d1519fc62ec5d0d8d592c5a161e7cbf23e1c74f791d6e19ab56266509",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 32.387982700020075
+        },
+        {
+          "scan_id": 997388,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1653202
+            }
+          },
+          "input_sha256": "cf67e6867c670f317b76c9d7c53c7b768ca50e3ad4ba3700c7f14ca885d4a50b",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 31.880908699997235
+        },
+        {
+          "scan_id": 998530,
+          "voxels": 6443008,
+          "slices": 176,
+          "streams": {
+            "0": {
+              "bytes": 1682952
+            }
+          },
+          "input_sha256": "42d3bb99d26843b2d0fa93733c94ad5648f738753f895ab4c1f19481e94434d1",
+          "config_sha256": "8d01d9920586957b42d550cee907dae6872bca4c3f5817433e87b647062cbac1",
+          "shared_encoding_seconds": 31.869441499991808
+        }
+      ]
+    },
+    {
+      "name": "continue-2+local",
+      "profile": {
+        "checkpoint": "trabit-m2-tuned.pt",
+        "checkpoint_sha256": "1c264cb1c645d23b612726e87cf748fe54e1c01fd506608c14ea220ad3cfdb94",
+        "width": 64,
+        "mask_template": true,
+        "mask_template_bytes": 13214,
+        "mask_block": 176,
+        "mask_mode": "pack-zstd-19",
+        "hybrid_jpegls": true,
+        "levels": 4,
+        "coarse_mode": "minimum",
+        "rice_mixed": {
+          "phases": [
+            [
+              [
+                0.635,
+                0.702,
+                5,
+                7
+              ],
+              [
+                0.58,
+                0.3241875,
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                0.79,
+                0.845625,
+                0,
+                8
+              ],
+              [
+                0.665,
+                0.658125,
+                0,
+                7
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.2825,
+                0,
+                10
+              ],
+              [
+                0.745,
+                0.8445938,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.835,
+                1.7425,
+                4,
+                9
+              ],
+              [
+                0.87,
+                0.9148125,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "rice_reset": {
+          "phases": [
+            [
+              [
+                0.0,
+                0.527,
+                4,
+                7
+              ],
+              [
+                0.0,
+                0.43124999999999997,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.62,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.8,
+                4,
+                7
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.9562499999999999,
+                0,
+                8
+              ],
+              [
+                0.0,
+                0.825,
+                0,
+                8
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ],
+              [
+                0.0,
+                0.28,
+                0,
+                9
+              ]
+            ]
+          ]
+        },
+        "geometry_mixed": [
+          [
+            [
+              "pair",
+              4,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "mad",
+              4,
+              1
+            ],
+            [
+              "pair",
+              4,
+              1
+            ]
+          ]
+        ],
+        "geometry_reset": [
+          [
+            [
+              "pair",
+              8,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              "pair",
+              12,
+              1
+            ],
+            [
+              "pair",
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              "range",
+              20,
+              2
+            ],
+            [
+              "range",
+              12,
+              1
+            ]
+          ]
+        ],
+        "residual_mixed": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              0.5
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "residual_reset": [
+          [
+            [
+              "rice"
+            ],
+            [
+              1.0,
+              1.1
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ],
+          [
+            [
+              "rice"
+            ],
+            [
+              "rice"
+            ]
+          ]
+        ],
+        "interval": 0,
+        "validation_bpv": 2.0825322582247296,
+        "training_trial": "continue-2"
+      },
+      "bytes": 16772215,
+      "bpv": 2.0825322582247296,
+      "cases": [
+        {
+          "scan_id": 192500,
+          "voxels": 6443008,
+          "baseline_bytes": 1607685,
+          "tuned_bytes": 1607197
+        },
+        {
+          "scan_id": 308293,
+          "voxels": 6443008,
+          "baseline_bytes": 1713600,
+          "tuned_bytes": 1714042
+        },
+        {
+          "scan_id": 334309,
+          "voxels": 6443008,
+          "baseline_bytes": 1712681,
+          "tuned_bytes": 1712389
+        },
+        {
+          "scan_id": 436960,
+          "voxels": 6443008,
+          "baseline_bytes": 1714063,
+          "tuned_bytes": 1713705
+        },
+        {
+          "scan_id": 543149,
+          "voxels": 6443008,
+          "baseline_bytes": 1645104,
+          "tuned_bytes": 1644652
+        },
+        {
+          "scan_id": 607235,
+          "voxels": 6443008,
+          "baseline_bytes": 1646026,
+          "tuned_bytes": 1645906
+        },
+        {
+          "scan_id": 809737,
+          "voxels": 6443008,
+          "baseline_bytes": 1705203,
+          "tuned_bytes": 1704736
+        },
+        {
+          "scan_id": 818904,
+          "voxels": 6443008,
+          "baseline_bytes": 1694694,
+          "tuned_bytes": 1694890
+        },
+        {
+          "scan_id": 997388,
+          "voxels": 6443008,
+          "baseline_bytes": 1652864,
+          "tuned_bytes": 1652444
+        },
+        {
+          "scan_id": 998530,
+          "voxels": 6443008,
+          "baseline_bytes": 1682299,
+          "tuned_bytes": 1682254
+        }
+      ]
+    }
+  ],
+  "selected": "continue-2+local",
+  "selected_bytes": 16772215,
+  "selected_bpv": 2.0825322582247296,
+  "delta_bpv": -0.011151064844246772,
+  "criterion": "minimum complete validation stream bytes"
+}

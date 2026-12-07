@@ -1,0 +1,38 @@
+{
+  "check": [
+    "0501",
+    "0282",
+    "0086",
+    "0578",
+    "0481",
+    "0116"
+  ],
+  "dev": [
+    "0017",
+    "0685"
+  ],
+  "criterion": "minimum pooled development stream bytes after verification",
+  "candidates": [
+    {
+      "mode": "baseline",
+      "bytes": 1526743
+    },
+    {
+      "mode": "coarse",
+      "bytes": 1529742
+    },
+    {
+      "mode": "scale",
+      "bytes": 1518360
+    },
+    {
+      "mode": "both",
+      "bytes": 1521359
+    },
+    {
+      "mode": "scale-mask",
+      "bytes": 1512247
+    }
+  ],
+  "selection": "scale-mask"
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": "msd-task01",
+  "train_cases": [
+    "BRATS_457",
+    "BRATS_306",
+    "BRATS_206",
+    "BRATS_449",
+    "BRATS_318",
+    "BRATS_218"
+  ],
+  "modalities": [
+    "t1",
+    "t1ce",
+    "t2",
+    "flair"
+  ],
+  "seed": 42,
+  "slices_per_subject": 32,
+  "sample_voxels": 946977,
+  "sha256": "9f4cfc5c0235ea6ad79cf2c25121bd609b7a69240646b4a37cc343c8a4c6e39b",
+  "stored_parameters": 432,
+  "nonzero_parameters": 277,
+  "bytes": 473,
+  "source_sha256": "68deac11cf98c82443d7a8f98ce296d0523d37a7df7736cab0ef37028ab7df90"
+}

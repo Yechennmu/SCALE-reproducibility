@@ -1,0 +1,442 @@
+{
+  "dataset": "brats",
+  "case": "BraTS2021_00094",
+  "protocol_sha256": "cc271bc9d0ed6a64ea440c7ff112879cf002db0e321c654af0440025be6e32f4",
+  "independent": [
+    {
+      "sha256": "aac68db9dadc2680293197340470374b9d526b5bf6395821996f5211701fe72f",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "bytes": 1056279,
+      "old_model_bytes": 1060899,
+      "jpegxl_bytes": 1560134
+    },
+    {
+      "sha256": "61d19cda2d0ea92c03ac6699512ffc3dbe3e16b6430cf1d1cb0776940e01657c",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "bytes": 1642025,
+      "old_model_bytes": 1648931,
+      "jpegxl_bytes": 1882474
+    },
+    {
+      "sha256": "a186f38d172e16b1e3f701c0aa2cec7fe1ade883c62654624d3833e54cae09ea",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "bytes": 1522019,
+      "old_model_bytes": 1526312,
+      "jpegxl_bytes": 1712184
+    },
+    {
+      "sha256": "fe54ba79d4d63889be03cf2eaceea98ab0941ac0d845f1899dabf798245662bb",
+      "shape": [
+        155,
+        240,
+        240
+      ],
+      "dtype": "<i2",
+      "voxels": 8928000,
+      "bytes": 1300102,
+      "old_model_bytes": 1308417,
+      "jpegxl_bytes": 1640183
+    }
+  ],
+  "gated_checkpoint": "9d6b3d58851e9e008d473c5cb7f780d8cb8104f2e3fd57f5a782d4fd84bb5bd3",
+  "shared": {
+    "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\reference-gate\\brats\\BraTS2021_00094\\shared.stream",
+    "bytes": 5429069,
+    "sha256": "fa191f55265eed939dd7f1551d47fa1dc070e76b25c8691e5fea3cb125eaf6f7",
+    "volumes": [
+      {
+        "bytes": 1025886,
+        "sha256": "9541adfdc0ea5e498da66c162368ba6ac03beed61907b801c0e18a7d48a11c3f",
+        "gate_active": false,
+        "encode_seconds": 34.88326150000012,
+        "ledger": {
+          "header_bytes": 371,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 17621,
+          "entropy_bytes": 996412,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1098548,
+          "brotli_bytes": 1025870,
+          "physical_bytes": 1025886,
+          "coarse_seconds": 0.057024400000045716,
+          "fit_seconds": 8.474517600000127,
+          "entropy_seconds": 1.8500715000000127,
+          "brotli_seconds": 3.1837770999998156,
+          "codec_seconds": 34.83296450000012,
+          "timings": {
+            "m2": 0.9037159000056363,
+            "calibrator": 11.97694209999554,
+            "features": 4.796713399997316,
+            "scale": 2.2849971000032383
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "aac68db9dadc2680293197340470374b9d526b5bf6395821996f5211701fe72f",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 17.510895699999992
+        }
+      },
+      {
+        "bytes": 1611515,
+        "sha256": "200e954b5144e3e7ac6e237c6db9a73481d4b2ecdbf72d01e9b65ee5b58a1810",
+        "gate_active": false,
+        "encode_seconds": 31.166075299999875,
+        "ledger": {
+          "header_bytes": 373,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 18881,
+          "entropy_bytes": 1580129,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1683527,
+          "brotli_bytes": 1611499,
+          "physical_bytes": 1611515,
+          "coarse_seconds": 0.057768399999986286,
+          "fit_seconds": 6.5504975999999715,
+          "entropy_seconds": 2.3120476999999937,
+          "brotli_seconds": 5.8055032999998275,
+          "codec_seconds": 31.120599700000184,
+          "timings": {
+            "m2": 0.6666371999999683,
+            "calibrator": 9.445428200002652,
+            "features": 3.4991984000014327,
+            "scale": 1.6724831999938488
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "61d19cda2d0ea92c03ac6699512ffc3dbe3e16b6430cf1d1cb0776940e01657c",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 19.602942400000074
+        }
+      },
+      {
+        "bytes": 1491562,
+        "sha256": "bda218d9b98a3dc83916bca3e24dcea8ead9921ad81f1ae9933e4f8aec906b97",
+        "gate_active": false,
+        "encode_seconds": 32.174073200000066,
+        "ledger": {
+          "header_bytes": 371,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 18148,
+          "entropy_bytes": 1459832,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1562495,
+          "brotli_bytes": 1491546,
+          "physical_bytes": 1491562,
+          "coarse_seconds": 0.04502439999987473,
+          "fit_seconds": 6.885094199999912,
+          "entropy_seconds": 2.1601418000000194,
+          "brotli_seconds": 5.214595400000007,
+          "codec_seconds": 32.12587519999988,
+          "timings": {
+            "m2": 0.6781652000015583,
+            "calibrator": 10.093191599995407,
+            "features": 4.020591899996589,
+            "scale": 1.8499367999982042
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "a186f38d172e16b1e3f701c0aa2cec7fe1ade883c62654624d3833e54cae09ea",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 16.761608699999897
+        }
+      },
+      {
+        "bytes": 1269554,
+        "sha256": "bb855a5f41c20b62636f3abb330fa758dd58c290851ced39cdd6b15c2da61ba7",
+        "gate_active": false,
+        "encode_seconds": 32.24667330000011,
+        "ledger": {
+          "header_bytes": 374,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 18409,
+          "entropy_bytes": 1238704,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1341631,
+          "brotli_bytes": 1269538,
+          "physical_bytes": 1269554,
+          "coarse_seconds": 0.04081639999981235,
+          "fit_seconds": 6.579248199999938,
+          "entropy_seconds": 2.3163524000001416,
+          "brotli_seconds": 4.8795390999998745,
+          "codec_seconds": 32.19179290000011,
+          "timings": {
+            "m2": 0.6682068000018262,
+            "calibrator": 10.817089899999473,
+            "features": 3.929193600001554,
+            "scale": 1.7831996000024901
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "fe54ba79d4d63889be03cf2eaceea98ab0941ac0d845f1899dabf798245662bb",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 17.345178900000064
+        }
+      }
+    ],
+    "mask_bytes": 30505,
+    "encode_seconds": 130.47008330000017,
+    "encoding_reused": false,
+    "decode_seconds": 70.1023904000001
+  },
+  "reference": {
+    "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\work\\masklink-a6\\reference-gate\\brats\\BraTS2021_00094\\reference.stream",
+    "bytes": 5432362,
+    "sha256": "4b37a54fc1ad277f0c803baff4cd353156db341aef09c5d3f48fa214acd42fc0",
+    "volumes": [
+      {
+        "bytes": 1025886,
+        "sha256": "9541adfdc0ea5e498da66c162368ba6ac03beed61907b801c0e18a7d48a11c3f",
+        "gate_active": false,
+        "encode_seconds": 34.88326150000012,
+        "ledger": {
+          "header_bytes": 371,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 17621,
+          "entropy_bytes": 996412,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1098548,
+          "brotli_bytes": 1025870,
+          "physical_bytes": 1025886,
+          "coarse_seconds": 0.057024400000045716,
+          "fit_seconds": 8.474517600000127,
+          "entropy_seconds": 1.8500715000000127,
+          "brotli_seconds": 3.1837770999998156,
+          "codec_seconds": 34.83296450000012,
+          "timings": {
+            "m2": 0.9037159000056363,
+            "calibrator": 11.97694209999554,
+            "features": 4.796713399997316,
+            "scale": 2.2849971000032383
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "aac68db9dadc2680293197340470374b9d526b5bf6395821996f5211701fe72f",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 17.510895699999992
+        }
+      },
+      {
+        "bytes": 1611484,
+        "sha256": "a6c77ebfe6500a5408a408aeaf5a766fd9444abc2aba2af16bb0d69e25902e05",
+        "gate_active": true,
+        "encode_seconds": 35.4480410000001,
+        "ledger": {
+          "header_bytes": 536,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 18881,
+          "entropy_bytes": 1579966,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1683527,
+          "brotli_bytes": 1611468,
+          "physical_bytes": 1611484,
+          "coarse_seconds": 0.045680899999979374,
+          "fit_seconds": 6.513975999999957,
+          "entropy_seconds": 2.2655068000001393,
+          "brotli_seconds": 6.010433899999953,
+          "codec_seconds": 35.399720000000116,
+          "timings": {
+            "m2": 0.7558036999980686,
+            "calibrator": 12.417490300000736,
+            "features": 4.200651800000742,
+            "scale": 1.9411494000023595
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "61d19cda2d0ea92c03ac6699512ffc3dbe3e16b6430cf1d1cb0776940e01657c",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 20.48592839999992
+        }
+      },
+      {
+        "bytes": 1491475,
+        "sha256": "79228da997c5df70dfeaab78dc4528d8004796709d69b5f04bbfbfd49132de85",
+        "gate_active": true,
+        "encode_seconds": 40.71405619999996,
+        "ledger": {
+          "header_bytes": 601,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 18148,
+          "entropy_bytes": 1459806,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1562699,
+          "brotli_bytes": 1491459,
+          "physical_bytes": 1491475,
+          "coarse_seconds": 0.04487480000011601,
+          "fit_seconds": 7.884428999999955,
+          "entropy_seconds": 2.6029532000000017,
+          "brotli_seconds": 6.867532999999867,
+          "codec_seconds": 40.66543909999996,
+          "timings": {
+            "m2": 0.8186858999999913,
+            "calibrator": 14.492811099999926,
+            "features": 4.5192792999982885,
+            "scale": 2.1147427000016705
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "a186f38d172e16b1e3f701c0aa2cec7fe1ade883c62654624d3833e54cae09ea",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 23.670163600000024
+        }
+      },
+      {
+        "bytes": 1272965,
+        "sha256": "0f7aa3c415268c6d5460e5a8f78777f93b64c9a3653825c3a172eb0da5a2e661",
+        "gate_active": true,
+        "encode_seconds": 36.95973909999998,
+        "ledger": {
+          "header_bytes": 671,
+          "mask_bytes": 0,
+          "float_bytes": 0,
+          "coefficient_raw_bytes": 29088,
+          "coefficient_count": 14544,
+          "coefficient_bits": 16,
+          "coefficient_divisor": 128,
+          "coarse_bytes": 18409,
+          "entropy_bytes": 1241954,
+          "rounding_bytes": 45388,
+          "frames": 1130,
+          "inner_bytes": 1345178,
+          "brotli_bytes": 1272949,
+          "physical_bytes": 1272965,
+          "coarse_seconds": 0.05596519999994598,
+          "fit_seconds": 7.91813819999993,
+          "entropy_seconds": 2.326236599999902,
+          "brotli_seconds": 4.965111100000058,
+          "codec_seconds": 36.90551720000008,
+          "timings": {
+            "m2": 0.8022077999992234,
+            "calibrator": 13.057645499996852,
+            "features": 4.4424955000008595,
+            "scale": 2.0552256000000853
+          },
+          "probability_events": null
+        },
+        "decoded": {
+          "sha256": "fe54ba79d4d63889be03cf2eaceea98ab0941ac0d845f1899dabf798245662bb",
+          "dtype": "<i2",
+          "shape": [
+            155,
+            240,
+            240
+          ],
+          "voxels": 8928000,
+          "seconds": 20.5748023000001
+        }
+      }
+    ],
+    "mask_bytes": 30505,
+    "encode_seconds": 148.00509780000016,
+    "encoding_reused": false,
+    "decode_seconds": 82.27354689999993
+  }
+}

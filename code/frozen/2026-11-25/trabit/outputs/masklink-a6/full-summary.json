@@ -1,0 +1,44 @@
+{
+  "trabit": {
+    "cases": 30,
+    "volumes": 30,
+    "voxels": 193290240,
+    "bytes": 44170991,
+    "original_bytes": 44291356,
+    "jpegxl_bytes": 50922915,
+    "bpv": {
+      "bytes": 1.8281726382045984,
+      "original_bytes": 1.8331543693049375,
+      "jpegxl_bytes": 2.1076248857676414
+    },
+    "resources": 452149,
+    "libraries": 134144,
+    "inclusive_bpv": 1.852438446969697,
+    "parameters": 213602,
+    "encode_seconds_per_volume": 33.852807923330694,
+    "decode_seconds_per_volume": 24.913478286669125,
+    "wins_vs_old": 30,
+    "wins_vs_jpegxl": 30
+  },
+  "brats": {
+    "cases": 125,
+    "volumes": 500,
+    "voxels": 4464000000,
+    "bytes": 791599186,
+    "original_bytes": 792898638,
+    "jpegxl_bytes": 930765599,
+    "bpv": {
+      "bytes": 1.4186365340501792,
+      "original_bytes": 1.4209653010752687,
+      "jpegxl_bytes": 1.6680387078853047
+    },
+    "resources": 434797,
+    "libraries": 134144,
+    "inclusive_bpv": 1.419656141577061,
+    "parameters": 213602,
+    "encode_seconds_per_volume": 39.35294992899964,
+    "decode_seconds_per_volume": 29.816362196398668,
+    "wins_vs_old": 419,
+    "wins_vs_jpegxl": 500
+  }
+}

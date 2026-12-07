@@ -1,0 +1,11 @@
+{
+  "dataset": "msd-task01",
+  "cases": [
+    "BRATS_557",
+    "BRATS_549",
+    "BRATS_683"
+  ],
+  "dense_protocol_sha256": "2c46aafddc424ced6a846a944217e265040cedc3ddd498330c8569ca6d814e58",
+  "implementation_sha256": "c568420ef72d713a209a41bff6c048c56b483de9b4b2ab9299e2b9b5db330b1d",
+  "rule": "Full grid, no mask payload, no cross-sequence correction. Standard A6 prediction residuals."
+}

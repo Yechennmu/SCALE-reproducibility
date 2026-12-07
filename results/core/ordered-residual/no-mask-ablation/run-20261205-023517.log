@@ -1,0 +1,33 @@
+encoded no mask brats BraTS2021_00094 5976127
+verified no mask brats BraTS2021_00094 5976127
+encoded no mask ixi IXI417-Guys-0939 8407444
+verified no mask ixi IXI417-Guys-0939 8407444
+encoded no mask msd-task01 BRATS_557 5585553
+verified no mask msd-task01 BRATS_557 5585553
+encoded no mask brats BraTS2021_01499 4541906
+verified no mask brats BraTS2021_01499 4541906
+encoded no mask ixi IXI481-HH-2175 8759476
+verified no mask ixi IXI481-HH-2175 8759476
+encoded no mask msd-task01 BRATS_549 4172837
+verified no mask msd-task01 BRATS_549 4172837
+encoded no mask brats BraTS2021_01587 22253802
+verified no mask brats BraTS2021_01587 22253802
+encoded no mask ixi IXI596-IOP-1160 9361702
+verified no mask ixi IXI596-IOP-1160 9361702
+ablation complete ixi {'no_mask_bytes': 26528622, 'shared_bytes': 26062688, 'no_mask_bpv': 4.0888348203716856, 'shared_bpv': 4.017020793876263, 'delta_bytes': 465934}
+encoded no mask msd-task01 BRATS_683 4060572
+verified no mask msd-task01 BRATS_683 4060572
+ablation complete msd-task01 {'no_mask_bytes': 13818962, 'shared_bytes': 11955104, 'no_mask_bpv': 1.0318818697729988, 'shared_bpv': 0.892704898446834, 'delta_bytes': 1863858}
+encoded brats BraTS2021_01499 t1 delta 0
+encoded brats BraTS2021_01499 t1ce delta -2709
+encoded brats BraTS2021_01499 t2 delta -107
+encoded brats BraTS2021_01499 flair delta -78
+verified brats BraTS2021_01499 delta -2894
+encoded brats BraTS2021_01587 t1 delta 0
+encoded brats BraTS2021_01587 t1ce delta -724
+encoded brats BraTS2021_01587 t2 delta 0
+encoded brats BraTS2021_01587 flair delta -441
+verified brats BraTS2021_01587 delta -1165
+ablation complete msd-task01 {'no_mask_bytes': 13818962, 'shared_bytes': 11955104, 'no_mask_bpv': 1.0318818697729988, 'shared_bpv': 0.892704898446834, 'delta_bytes': 1863858}
+ablation complete brats {'no_mask_bytes': 32771835, 'shared_bytes': 30607989, 'no_mask_bpv': 2.447120295698925, 'shared_bpv': 2.2855427867383513, 'delta_bytes': 2163846}
+ablation complete ixi {'no_mask_bytes': 26528622, 'shared_bytes': 26062688, 'no_mask_bpv': 4.0888348203716856, 'shared_bpv': 4.017020793876263, 'delta_bytes': 465934}

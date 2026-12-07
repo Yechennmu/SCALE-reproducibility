@@ -1,0 +1,25 @@
+{
+  "path": "C:\\Users\\chenye\\Documents\\Codex\\2026-11-25\\trabit\\outputs\\masklink-a6\\ixi-refit\\selection\\step-3000\\IXI154-Guys-0821\\T2.stream",
+  "sha256": "d02f7e03e651ed4f889d1ab54c6aa26cef8758e01209eecf7eac49dc9d767e5f",
+  "shape": [
+    130,
+    256,
+    256
+  ],
+  "dtype": "<i2",
+  "voxels": 8519680,
+  "bytes": 3529742,
+  "stream_sha256": "39fca799da0cb41951fd831e843a9e1ddb1cc427f6547b1c1215a3649b63e578",
+  "case": "IXI154-Guys-0821",
+  "mode": "T2",
+  "decode": {
+    "sha256": "d02f7e03e651ed4f889d1ab54c6aa26cef8758e01209eecf7eac49dc9d767e5f",
+    "shape": [
+      130,
+      256,
+      256
+    ],
+    "dtype": "<i2",
+    "stream_sha256": "39fca799da0cb41951fd831e843a9e1ddb1cc427f6547b1c1215a3649b63e578"
+  }
+}

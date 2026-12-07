@@ -1,0 +1,10 @@
+{
+  "doi": "10.3390/e28111232",
+  "pmcid": "PMC13801774",
+  "published": "2026-11-09",
+  "locator": "Table 2 and its note",
+  "cases": 266,
+  "modalities_per_case": 4,
+  "representation": "canonical little-endian uint16",
+  "new_jpegxl_baseline": true
+}

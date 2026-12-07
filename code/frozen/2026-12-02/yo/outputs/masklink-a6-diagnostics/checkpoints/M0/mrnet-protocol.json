@@ -1,0 +1,27 @@
+{
+  "split_sha256": "20d2193caa0eaab82767ea7e6ae80455c0f5477fdbb3bc8bca4199e7c54cd93c",
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "initialization": "Calibrator() with fresh seeded parameters",
+  "pretrained_checkpoint": null,
+  "steps": 4200,
+  "seed": 42,
+  "batch_size": 24,
+  "expected_train_volumes": 3384,
+  "patches_per_level_per_volume": 2,
+  "sampling_level_probabilities": [
+    0.73,
+    0.2,
+    0.055,
+    0.015
+  ],
+  "optimizer": "AdamW, 1e-3 to 8e-5 cosine decay, weight decay 1e-4",
+  "loss": "Quantized Laplace proxy with auxiliary L1, inherited from MaskLink A6 IXI refit",
+  "checkpoint_selection": "Fixed final training step, chosen before evaluation.",
+  "diagnostic_profile": {
+    "arm": "M0",
+    "fit_cases": 1128,
+    "parameters": 213602,
+    "normalization": null,
+    "normalization_sha256": null
+  }
+}

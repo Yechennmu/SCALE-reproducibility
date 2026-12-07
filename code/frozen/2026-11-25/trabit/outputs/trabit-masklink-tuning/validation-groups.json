@@ -1,0 +1,2039 @@
+{
+  "cases": [
+    607235,
+    818904,
+    192500
+  ],
+  "ranked": [
+    {
+      "label": "zeros-guide",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9149511118616231
+    },
+    {
+      "label": "spatial-guide",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spatial",
+            [
+              40,
+              140,
+              350
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9150694830737445
+    },
+    {
+      "label": "zeros",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.915288014542276
+    },
+    {
+      "label": "spread-temporal",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "temporal",
+            [
+              45,
+              180
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9159638893303665
+    },
+    {
+      "label": "spread-guide",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9168765065426998
+    },
+    {
+      "label": "temporal",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "temporal",
+            [
+              25,
+              90,
+              240,
+              600
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9169423143144735
+    },
+    {
+      "label": "spread",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              200,
+              520,
+              850
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9170461995390973
+    },
+    {
+      "label": "spread-prior",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_intensity",
+            [
+              600,
+              960,
+              1200
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.917118629476584
+    },
+    {
+      "label": "spread-direction",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "direction",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.917388896614749
+    },
+    {
+      "label": "guide",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "guide",
+            [
+              25,
+              75,
+              200,
+              480
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.91756231457936
+    },
+    {
+      "label": "prior",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "prior_intensity",
+            [
+              400,
+              700,
+              950,
+              1200,
+              1400
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9181372013403264
+    },
+    {
+      "label": "spread-prior-edge",
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_edge",
+            [
+              15,
+              65,
+              160
+            ]
+          ]
+        ]
+      },
+      "bpv": 1.9191189374072897
+    }
+  ],
+  "records": [
+    {
+      "label": "spread",
+      "scan": 607235,
+      "bytes": 1551958,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              200,
+              520,
+              850
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread",
+      "scan": 818904,
+      "bytes": 1588932,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              200,
+              520,
+              850
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread",
+      "scan": 192500,
+      "bytes": 1490939,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              200,
+              520,
+              850
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "zeros",
+      "scan": 607235,
+      "bytes": 1550351,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "zeros",
+      "scan": 818904,
+      "bytes": 1588155,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "zeros",
+      "scan": 192500,
+      "bytes": 1489075,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "temporal",
+      "scan": 607235,
+      "bytes": 1551816,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "temporal",
+            [
+              25,
+              90,
+              240,
+              600
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "temporal",
+      "scan": 818904,
+      "bytes": 1588515,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "temporal",
+            [
+              25,
+              90,
+              240,
+              600
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "temporal",
+      "scan": 192500,
+      "bytes": 1491247,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "temporal",
+            [
+              25,
+              90,
+              240,
+              600
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "guide",
+      "scan": 607235,
+      "bytes": 1552424,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "guide",
+            [
+              25,
+              75,
+              200,
+              480
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "guide",
+      "scan": 818904,
+      "bytes": 1589511,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "guide",
+            [
+              25,
+              75,
+              200,
+              480
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "guide",
+      "scan": 192500,
+      "bytes": 1491141,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "guide",
+            [
+              25,
+              75,
+              200,
+              480
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "prior",
+      "scan": 607235,
+      "bytes": 1552565,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "prior_intensity",
+            [
+              400,
+              700,
+              950,
+              1200,
+              1400
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "prior",
+      "scan": 818904,
+      "bytes": 1589569,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "prior_intensity",
+            [
+              400,
+              700,
+              950,
+              1200,
+              1400
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "prior",
+      "scan": 192500,
+      "bytes": 1492331,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "prior_intensity",
+            [
+              400,
+              700,
+              950,
+              1200,
+              1400
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-temporal",
+      "scan": 607235,
+      "bytes": 1551325,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "temporal",
+            [
+              45,
+              180
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-temporal",
+      "scan": 818904,
+      "bytes": 1588238,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "temporal",
+            [
+              45,
+              180
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-temporal",
+      "scan": 192500,
+      "bytes": 1489651,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "temporal",
+            [
+              45,
+              180
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "zeros-guide",
+      "scan": 607235,
+      "bytes": 1550886,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "zeros-guide",
+      "scan": 818904,
+      "bytes": 1587582,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "zeros-guide",
+      "scan": 192500,
+      "bytes": 1488299,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "zeros",
+            [
+              2
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-guide",
+      "scan": 607235,
+      "bytes": 1552612,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-guide",
+      "scan": 818904,
+      "bytes": 1589023,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-guide",
+      "scan": 192500,
+      "bytes": 1489784,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-prior",
+      "scan": 607235,
+      "bytes": 1552408,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_intensity",
+            [
+              600,
+              960,
+              1200
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-prior",
+      "scan": 818904,
+      "bytes": 1588902,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_intensity",
+            [
+              600,
+              960,
+              1200
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-prior",
+      "scan": 192500,
+      "bytes": 1490694,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_intensity",
+            [
+              600,
+              960,
+              1200
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-direction",
+      "scan": 607235,
+      "bytes": 1552304,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "direction",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-direction",
+      "scan": 818904,
+      "bytes": 1589314,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "direction",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-direction",
+      "scan": 192500,
+      "bytes": 1491039,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "direction",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spatial-guide",
+      "scan": 607235,
+      "bytes": 1551422,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spatial",
+            [
+              40,
+              140,
+              350
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spatial-guide",
+      "scan": 818904,
+      "bytes": 1587205,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spatial",
+            [
+              40,
+              140,
+              350
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spatial-guide",
+      "scan": 192500,
+      "bytes": 1488426,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spatial",
+            [
+              40,
+              140,
+              350
+            ]
+          ],
+          [
+            "guide",
+            [
+              35,
+              130,
+              330
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-prior-edge",
+      "scan": 607235,
+      "bytes": 1553795,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_edge",
+            [
+              15,
+              65,
+              160
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-prior-edge",
+      "scan": 818904,
+      "bytes": 1590725,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_edge",
+            [
+              15,
+              65,
+              160
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "spread-prior-edge",
+      "scan": 192500,
+      "bytes": 1492317,
+      "voxels": 6443008,
+      "config": {
+        "edges": [
+          450,
+          750,
+          950,
+          1200,
+          1400
+        ],
+        "floor": 16,
+        "spread": 0.12,
+        "iterations": 3,
+        "huber": 2,
+        "ridge": 4,
+        "entropy": {
+          "history": 1023,
+          "strength": 64,
+          "mag_step": 8,
+          "scale_weight": 0,
+          "activity_bins": 8,
+          "smooth": 2
+        },
+        "condition": [
+          [
+            "spread",
+            [
+              64,
+              240,
+              750
+            ]
+          ],
+          [
+            "prior_edge",
+            [
+              15,
+              65,
+              160
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

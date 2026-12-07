@@ -1,0 +1,26 @@
+{
+  "cases": {
+    "msd-task01": [
+      "BRATS_557",
+      "BRATS_549",
+      "BRATS_683"
+    ],
+    "brats": [
+      "BraTS2021_00094",
+      "BraTS2021_01499",
+      "BraTS2021_01587"
+    ]
+  },
+  "baseline_sha256": "cc271bc9d0ed6a64ea440c7ff112879cf002db0e321c654af0440025be6e32f4",
+  "release_sha256": "c61d559b92c97800d502fa5aec9fbc81d6059e3e3da740215f7821fda8096eec",
+  "checkpoints": {
+    "msd-task01": "37f3b04f810506a0cf0474ffb6bf19d5ad779adac82453a0393c93046dbbc54f",
+    "brats": "0ce10173895e8679fd1b4acb9cee7f71ecfe683defe6fc6a827df485123f1ef3"
+  },
+  "code": {
+    "reference_detail.py": "dc4ab0eda91f9d81d227d963c1f5b6be2c6ae991d238236e5e13838782c4e54c",
+    "train_reference_detail.py": "787c9ede5ab2331b4f33b571b25c98120319a6c4ab0c8fc1d82a5f6e4af8ecf3",
+    "evaluate_reference_detail.py": "7bc9805cc2dd67260d93217a17acf6a2c3ca137c37016a2baca4482da01774f1"
+  },
+  "scope": "Paired pilot on the previously measured subjects. One architecture and training schedule, fixed without fitting or selecting on these subjects."
+}

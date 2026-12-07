@@ -1,0 +1,1200 @@
+{
+  "protocol_sha256": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+  "partition": "official",
+  "voxels": 193290240,
+  "shared_bytes": 928629,
+  "summary": {
+    "original_neighborhood": {
+      "bytes": 46724458,
+      "bpv": 1.9338568983100233,
+      "with_resources_bpv": 1.9722914928348168,
+      "below_190": 7,
+      "cases": 30,
+      "exact": 30,
+      "saved_bytes": 366940,
+      "smaller": 30
+    },
+    "extended": {
+      "bytes": 45783206,
+      "bpv": 1.894899856299004,
+      "with_resources_bpv": 1.9333344508237975,
+      "below_190": 20,
+      "cases": 30,
+      "exact": 30,
+      "saved_bytes": 1308192,
+      "smaller": 30
+    }
+  },
+  "cases": [
+    {
+      "scan_id": 273,
+      "source_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "stream_sha256": "2764c1c523b9cb220d13ecfe084cd3091d2ba76c73b441eb9dbd31c071ba380b",
+          "bytes": 1498629,
+          "decode_seconds": 52.1325191000069,
+          "exact": true,
+          "bpv": 1.8607817963286712,
+          "pack_and_fit_seconds": 4.263746700016782
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "97e98916df0a7fa4423fed46f4c7df17a04c2fdda4e101e59a0950a10a53bda0",
+          "stream_sha256": "53324d1b188d016d6a450ef1be480c16ae041582435427511b5579ce5a25013b",
+          "bytes": 1467150,
+          "decode_seconds": 65.50489399998332,
+          "exact": true,
+          "bpv": 1.8216957048633184,
+          "pack_and_fit_seconds": 6.0817971999931615
+        }
+      },
+      "shared_feature_seconds": 54.18395910001709
+    },
+    {
+      "scan_id": 41615,
+      "source_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+          "stream_sha256": "5a8da642b07d418e1e586fdb21ff975800f445477421ced804b087339911c1f3",
+          "bytes": 1554761,
+          "decode_seconds": 52.839056299999356,
+          "exact": true,
+          "bpv": 1.9304784349173554,
+          "pack_and_fit_seconds": 4.312974300002679
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "a03b5efff1fbe540ce26a26c325b8500105411e2949ddced904d3c535c69d7d0",
+          "stream_sha256": "77d45535d5ae8dd332e8b218234106b922a0f7daf06dc0af704fa1e87f4880f4",
+          "bytes": 1531223,
+          "decode_seconds": 64.89568650000729,
+          "exact": true,
+          "bpv": 1.9012523343134138,
+          "pack_and_fit_seconds": 6.228198600001633
+        }
+      },
+      "shared_feature_seconds": 54.30780260000029
+    },
+    {
+      "scan_id": 62974,
+      "source_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+          "stream_sha256": "3f2aaf33c035b753e9fbb58443fca0d7255e9dc86153940160a4c13fa69d7c5b",
+          "bytes": 1525929,
+          "decode_seconds": 53.3398778999981,
+          "exact": true,
+          "bpv": 1.894679007072473,
+          "pack_and_fit_seconds": 4.194746099994518
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "1953b88b3836db8e1b039df95b6186f1d79b718c91ee180881818449f94a2a36",
+          "stream_sha256": "777f7c1a76b5ce01386bcdf01a32efcd78fa93a90034a9e606909338d3d13a4e",
+          "bytes": 1492988,
+          "decode_seconds": 64.97430450000684,
+          "exact": true,
+          "bpv": 1.8537776144310236,
+          "pack_and_fit_seconds": 5.851268099999288
+        }
+      },
+      "shared_feature_seconds": 54.55872359999921
+    },
+    {
+      "scan_id": 78322,
+      "source_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+          "stream_sha256": "832f5d5a708772989b8cda6ddd1a2bfb3867602bebc729464f17e2afe2682ea6",
+          "bytes": 1606347,
+          "decode_seconds": 54.27493039998808,
+          "exact": true,
+          "bpv": 1.9945305050063573,
+          "pack_and_fit_seconds": 4.17360350000672
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "53b272d2e5e9e77c9b0d4658e712f822e3f19a7097c732f615e2028ccb4c563b",
+          "stream_sha256": "606b403464e715ae2fbbc62f9c9168e1eac8b076ce6c281ad5c86686a089b2e3",
+          "bytes": 1567475,
+          "decode_seconds": 63.287286800012225,
+          "exact": true,
+          "bpv": 1.9462648502066116,
+          "pack_and_fit_seconds": 6.511459000001196
+        }
+      },
+      "shared_feature_seconds": 54.67647139998735
+    },
+    {
+      "scan_id": 87269,
+      "source_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+          "stream_sha256": "9c102b83aa036a429e54f3f676e63678e06ddb45ee3f0cf089f9dfb621387737",
+          "bytes": 1532666,
+          "decode_seconds": 52.835622600017814,
+          "exact": true,
+          "bpv": 1.9030440440241576,
+          "pack_and_fit_seconds": 3.648711399990134
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "cdefe3536780a2c689ec014b18db49990f4d6fb92388a979e7bdaec64efc8249",
+          "stream_sha256": "0fbc3640184ff1d0ba82fd59746e91de6f51410900f1d152e56d8b603c4a5428",
+          "bytes": 1506199,
+          "decode_seconds": 65.13297080001212,
+          "exact": true,
+          "bpv": 1.870181132787667,
+          "pack_and_fit_seconds": 6.047806400019908
+        }
+      },
+      "shared_feature_seconds": 54.84437259999686
+    },
+    {
+      "scan_id": 99700,
+      "source_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+          "stream_sha256": "bc929a8aa4400ad7672889c33a8446df252c53c5f14de7548ce3497791386896",
+          "bytes": 1571358,
+          "decode_seconds": 53.41172109998297,
+          "exact": true,
+          "bpv": 1.9510862007310872,
+          "pack_and_fit_seconds": 4.02110700000776
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7ff65f0789aac256fa1a6bbcd13e3dd30df90a3956bf4b2705260e3dad1b9d29",
+          "stream_sha256": "d39cee993c5eb2c5aad8244b503080e3a8a31a771aef440f399474cc7b57f759",
+          "bytes": 1531864,
+          "decode_seconds": 64.25894589998643,
+          "exact": true,
+          "bpv": 1.9020482358550541,
+          "pack_and_fit_seconds": 6.368792399996892
+        }
+      },
+      "shared_feature_seconds": 54.61686700000428
+    },
+    {
+      "scan_id": 105756,
+      "source_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+          "stream_sha256": "0f65db06b48c7051e280618ccb8649b400a91721b323d886d1db005e49d7832a",
+          "bytes": 1531936,
+          "decode_seconds": 59.61353750000126,
+          "exact": true,
+          "bpv": 1.9021376350921806,
+          "pack_and_fit_seconds": 5.789929699996719
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7058137482fc1f003fbc788eeb462e2838b84fbb38d7230d9129c46cf29a3f0d",
+          "stream_sha256": "ec2f885b671c1f1fa516f2c868cea1b6b0b3f65a4c84b02f00e0907a2b174cfb",
+          "bytes": 1501723,
+          "decode_seconds": 56.31929990000208,
+          "exact": true,
+          "bpv": 1.8646234802129689,
+          "pack_and_fit_seconds": 8.943093199981377
+        }
+      },
+      "shared_feature_seconds": 61.150062600005185
+    },
+    {
+      "scan_id": 135829,
+      "source_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+          "stream_sha256": "ea0df6da6ac75debf5957d2c0caf6398d8b09acbfdc5e87ebe12baf4e912618d",
+          "bytes": 1559228,
+          "decode_seconds": 59.05132009999943,
+          "exact": true,
+          "bpv": 1.9360249125874125,
+          "pack_and_fit_seconds": 5.3168653000029735
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "5e7c388b441f6fa4666874e71766b2c2bfbb3bbe0f5533fd41bca97dcf1b19bb",
+          "stream_sha256": "188b9d543c593deaaf5d9419148104943c0c9f01d559235c0f4955a56f5bbfba",
+          "bytes": 1526485,
+          "decode_seconds": 56.71677890000865,
+          "exact": true,
+          "bpv": 1.895369367848061,
+          "pack_and_fit_seconds": 8.419606100011151
+        }
+      },
+      "shared_feature_seconds": 61.526503400004
+    },
+    {
+      "scan_id": 142010,
+      "source_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+          "stream_sha256": "f2ec2c2ff799dcaa465eb302e93509c1b706543de1d420d19ea95691b37cba7e",
+          "bytes": 1519440,
+          "decode_seconds": 59.10672740000882,
+          "exact": true,
+          "bpv": 1.8866219008264462,
+          "pack_and_fit_seconds": 5.215012500004377
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "5babc800dfd257091941b6e8e749b2c968007f4bdb20e37409003c7ceb473bab",
+          "stream_sha256": "1d361d2ec810e99aae89f2e4a4226e4aee325b9d62536b0ce941a0764077b14f",
+          "bytes": 1485607,
+          "decode_seconds": 56.827585099992575,
+          "exact": true,
+          "bpv": 1.844612950969485,
+          "pack_and_fit_seconds": 8.903847900015535
+        }
+      },
+      "shared_feature_seconds": 61.468631700001424
+    },
+    {
+      "scan_id": 165362,
+      "source_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+          "stream_sha256": "d7afa816b7f4e1da7082357286508f84f8258db97a3c551445ddcf5010a4ed1b",
+          "bytes": 1569419,
+          "decode_seconds": 58.93397119999281,
+          "exact": true,
+          "bpv": 1.9486786296090273,
+          "pack_and_fit_seconds": 4.861410399986198
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "da02009238563648a236f3e1154b3b116de83012d1345d09661c61db556522c2",
+          "stream_sha256": "9f78952f4b680c60efeb7c282791ba1b2bfee97fd0a3c2382c80b7833d6c5c12",
+          "bytes": 1539500,
+          "decode_seconds": 56.393530200002715,
+          "exact": true,
+          "bpv": 1.911529521614749,
+          "pack_and_fit_seconds": 9.246640400000615
+        }
+      },
+      "shared_feature_seconds": 61.93655220000073
+    },
+    {
+      "scan_id": 300760,
+      "source_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+          "stream_sha256": "c81d1ee7e8a0152579c01bda357a1797d1e9f025f55c0c52cf40ba6c6517096a",
+          "bytes": 1620175,
+          "decode_seconds": 59.34637179999845,
+          "exact": true,
+          "bpv": 2.011700125158932,
+          "pack_and_fit_seconds": 5.098172800004249
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "35d9ae9b0ee08db9d6d98f5325669394c3551f1ed60f2e07bcf49d41662ac452",
+          "stream_sha256": "56fab2cd5e5c421d1535bb1dfa13f3d8af87dae5060635f06406fb3816fc60bd",
+          "bytes": 1595304,
+          "decode_seconds": 56.82432699998026,
+          "exact": true,
+          "bpv": 1.9808188970120788,
+          "pack_and_fit_seconds": 8.746496700012358
+        }
+      },
+      "shared_feature_seconds": 61.91573710000375
+    },
+    {
+      "scan_id": 355280,
+      "source_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+          "stream_sha256": "34f895c6bc11f79bfe293c15006b2af3225484f2723f6e10bd8d35374d569a55",
+          "bytes": 1553813,
+          "decode_seconds": 59.61044670001138,
+          "exact": true,
+          "bpv": 1.9293013449618563,
+          "pack_and_fit_seconds": 4.534559199993964
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "39635f7ddda651fe98380fcfa0e6a3beed24d03bce9101574db87189f5169ac1",
+          "stream_sha256": "763dd1faee87631db118d185f5dd6442f32f662e46401cdabb03eda66787acfe",
+          "bytes": 1526644,
+          "decode_seconds": 56.33792019999237,
+          "exact": true,
+          "bpv": 1.895566791163382,
+          "pack_and_fit_seconds": 8.255701899994165
+        }
+      },
+      "shared_feature_seconds": 61.499280099989846
+    },
+    {
+      "scan_id": 378216,
+      "source_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+          "stream_sha256": "c94daefa79808bd7eb23ffb647fc930b9ba6489a03e5f6d5b5d6fe2a192911e0",
+          "bytes": 1523103,
+          "decode_seconds": 65.80575800000224,
+          "exact": true,
+          "bpv": 1.8911700870152575,
+          "pack_and_fit_seconds": 5.488943699980155
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "ca460d9f966f5036a46611456517113a5f1fae643556c156dabd972c1cf81911",
+          "stream_sha256": "21148c7549d5c3c740ae841f409112c9d587ff71cb1472e0b6dd31fba1e187f5",
+          "bytes": 1483867,
+          "decode_seconds": 68.04224849998718,
+          "exact": true,
+          "bpv": 1.8424524694055944,
+          "pack_and_fit_seconds": 7.001669199991738
+        }
+      },
+      "shared_feature_seconds": 62.74015609998605
+    },
+    {
+      "scan_id": 448143,
+      "source_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+          "stream_sha256": "cd6aa75d283495b157d64fe68bb15605507e171888226d381dd42e1f1139f4ca",
+          "bytes": 1614705,
+          "decode_seconds": 65.97638909998932,
+          "exact": true,
+          "bpv": 2.0049082664494597,
+          "pack_and_fit_seconds": 5.164581999997608
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f5c515bb357e106ec1e611d623b25b0b5d46a27ac955f6c60dd3d74f09a60bc6",
+          "stream_sha256": "6b6d0f219f5c4bab0dac052f5d5807e29e4dfe9c781ab6308373395a0acd8876",
+          "bytes": 1582819,
+          "decode_seconds": 67.22980270002154,
+          "exact": true,
+          "bpv": 1.9653168209631278,
+          "pack_and_fit_seconds": 7.609584100020584
+        }
+      },
+      "shared_feature_seconds": 63.242748999997275
+    },
+    {
+      "scan_id": 459453,
+      "source_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+          "stream_sha256": "b8f801d7d70f6d4bad65855422228946081f6354a73c0ca85b95e59fb8300d37",
+          "bytes": 1553051,
+          "decode_seconds": 65.94882630000939,
+          "exact": true,
+          "bpv": 1.9283552030356008,
+          "pack_and_fit_seconds": 5.436934299999848
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "77c8a167ecaae4b2aacfaca3faeafa5950cf04703d2bd21c3abba53162fb0306",
+          "stream_sha256": "d82716a5a3170238f9b319dafe405be85f4366d37363fd0565a99663ddb3411b",
+          "bytes": 1525231,
+          "decode_seconds": 67.60461770000984,
+          "exact": true,
+          "bpv": 1.8938123311347743,
+          "pack_and_fit_seconds": 7.115289600013057
+        }
+      },
+      "shared_feature_seconds": 62.77902929999982
+    },
+    {
+      "scan_id": 463457,
+      "source_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+          "stream_sha256": "39421836ba61789b7c529fde532dc48fccc2a7dd8330fc604a9d74ce62f172e9",
+          "bytes": 1535700,
+          "decode_seconds": 66.26949130001594,
+          "exact": true,
+          "bpv": 1.9068112285441832,
+          "pack_and_fit_seconds": 4.146064199972898
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "c3531732dfefc3709921d7d752cecc2fc4a92bd9b233792e3d670871942fa140",
+          "stream_sha256": "e304b1ab6bf05e5a1831af72cb9670cb8afe6e8853e398804bd59dab1269971f",
+          "bytes": 1501222,
+          "decode_seconds": 67.48021819998394,
+          "exact": true,
+          "bpv": 1.864001410521297,
+          "pack_and_fit_seconds": 7.361330799991265
+        }
+      },
+      "shared_feature_seconds": 63.61860869999509
+    },
+    {
+      "scan_id": 474960,
+      "source_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+          "stream_sha256": "9266fe1e980d5510afac0ba61665480350220cb70831ab43671cd3be26106fcf",
+          "bytes": 1551563,
+          "decode_seconds": 66.02222670000629,
+          "exact": true,
+          "bpv": 1.926507618801653,
+          "pack_and_fit_seconds": 4.329960100003518
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f4381ccf428ce026f821fd0eda9c2bf74bfe2991ab5f16063e545df4ec4bd24e",
+          "stream_sha256": "07af054148f98dc69efbfc66b61774e3d5c4459afa66968051a2a077b2055aec",
+          "bytes": 1521977,
+          "decode_seconds": 67.4837600000028,
+          "exact": true,
+          "bpv": 1.8897719822790846,
+          "pack_and_fit_seconds": 7.001665099989623
+        }
+      },
+      "shared_feature_seconds": 63.42647199999192
+    },
+    {
+      "scan_id": 490864,
+      "source_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+          "stream_sha256": "9e080b84028b27ca1bae453484925f033099293dfc07fa8fec223c5ec51e48e7",
+          "bytes": 1565564,
+          "decode_seconds": 65.92315710001276,
+          "exact": true,
+          "bpv": 1.9438920454545454,
+          "pack_and_fit_seconds": 4.50324299998465
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7d53878e4d0e0f2230f3bc9bc0c3b0118652f505ca2bcf61d3e1eb320bdde3fe",
+          "stream_sha256": "9cdc3168e0507515d07905e932ac9567fb760b846ec24937b97a457e340d46ac",
+          "bytes": 1528045,
+          "decode_seconds": 67.60453540002345,
+          "exact": true,
+          "bpv": 1.8973063513191355,
+          "pack_and_fit_seconds": 6.8005656999885105
+        }
+      },
+      "shared_feature_seconds": 63.211679000000004
+    },
+    {
+      "scan_id": 539274,
+      "source_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+          "stream_sha256": "23996988af781322679e4f5827cfd276d1d2aa07f782bea81c2502ab3654d5ed",
+          "bytes": 1533816,
+          "decode_seconds": 66.35248830000637,
+          "exact": true,
+          "bpv": 1.9044719485060395,
+          "pack_and_fit_seconds": 5.1147646000026725
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "01fe0f439868be1573327acde9d6843011e73c031075211bf7f0cfc358e88c89",
+          "stream_sha256": "ecf2e58b2b9d0a6fb091b78633bdfb6418346eb4c9b041f0246697dea124dc82",
+          "bytes": 1500364,
+          "decode_seconds": 69.56982340000104,
+          "exact": true,
+          "bpv": 1.862936069612206,
+          "pack_and_fit_seconds": 7.282330899994122
+        }
+      },
+      "shared_feature_seconds": 57.88260489999084
+    },
+    {
+      "scan_id": 592344,
+      "source_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+          "stream_sha256": "9bef5cb26b0a5deca0f599a8c123608f098f4d32505a50cd35701a03697fb26f",
+          "bytes": 1550958,
+          "decode_seconds": 66.86479520000285,
+          "exact": true,
+          "bpv": 1.925756416878576,
+          "pack_and_fit_seconds": 4.883768200001214
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "b700860bd36b2bbe9336a5a7c2eb026178e8788a00a6baf7128979ef9b55f737",
+          "stream_sha256": "32183611addba3fb3ef9dd053dc5aba4eba60aeabbd808b486d45e44243b336d",
+          "bytes": 1516033,
+          "decode_seconds": 70.32906729998649,
+          "exact": true,
+          "bpv": 1.8823915785918628,
+          "pack_and_fit_seconds": 6.93011220000335
+        }
+      },
+      "shared_feature_seconds": 58.07097560001421
+    },
+    {
+      "scan_id": 599436,
+      "source_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+          "stream_sha256": "cfe57d15d7e98f398c8d833a326e99fe894e04226a41e7fb9bab424cca54bfbe",
+          "bytes": 1557608,
+          "decode_seconds": 66.24911270002485,
+          "exact": true,
+          "bpv": 1.9340134297520661,
+          "pack_and_fit_seconds": 4.2409675999952015
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "b54770ae84ed399d5928fa17d6503d62c5acf3a7c87f8c3b40270933a71c76d2",
+          "stream_sha256": "1a73c2d8fdbb03aaeaa03a5555cfd9446d1d6e69e7aadf017814af3f5a7a71a0",
+          "bytes": 1533354,
+          "decode_seconds": 69.87481899998966,
+          "exact": true,
+          "bpv": 1.9038983034011443,
+          "pack_and_fit_seconds": 7.293036600021878
+        }
+      },
+      "shared_feature_seconds": 58.13586069998564
+    },
+    {
+      "scan_id": 790224,
+      "source_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+          "stream_sha256": "ebc2e2101be04f62cdbeff772a2deaec25f8a1c7e09c15defbdb9bb2390706be",
+          "bytes": 1646019,
+          "decode_seconds": 66.86501129998942,
+          "exact": true,
+          "bpv": 2.043789484663064,
+          "pack_and_fit_seconds": 4.562894199974835
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f10df10a11f26535fc1ccce82b945f043df88d6b8252ce5206c2006a3f7ce243",
+          "stream_sha256": "4b3225260d10a631a41ab1e1ac1d404520426a44b97bd133e3a243673c5c2a4a",
+          "bytes": 1616913,
+          "decode_seconds": 69.64510609998251,
+          "exact": true,
+          "bpv": 2.0076498430546725,
+          "pack_and_fit_seconds": 7.334761600010097
+        }
+      },
+      "shared_feature_seconds": 57.659869700000854
+    },
+    {
+      "scan_id": 809576,
+      "source_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+          "stream_sha256": "25fbaab0248bd57c5d80bd7c08fbb9ed6d8b6b1f919e742da4121be6967f3093",
+          "bytes": 1578264,
+          "decode_seconds": 66.85379669998656,
+          "exact": true,
+          "bpv": 1.9596610775588048,
+          "pack_and_fit_seconds": 4.528315700008534
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "ea46d7ad7972d03d985f92b7a747c32582009cafd4bec731a5f5dfa39c146dec",
+          "stream_sha256": "c9ddd3edf6a1f62bb34d2ef66e398527cbaf6e8745f11b0317a19c729a5e1d54",
+          "bytes": 1548176,
+          "decode_seconds": 70.40170359998592,
+          "exact": true,
+          "bpv": 1.9223021296884932,
+          "pack_and_fit_seconds": 7.102309600013541
+        }
+      },
+      "shared_feature_seconds": 57.50998979998985
+    },
+    {
+      "scan_id": 827216,
+      "source_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+          "stream_sha256": "0942c60cba1c0b03b0d5a8afb977ee044cd8495fb76b8b5945ebd92dd2b08173",
+          "bytes": 1651406,
+          "decode_seconds": 67.06575670000166,
+          "exact": true,
+          "bpv": 2.050478285918627,
+          "pack_and_fit_seconds": 4.640349900000729
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "f5e182cc5aabdb24a46a076eac32146b6675a9b7b515e0db3711a952c26849c6",
+          "stream_sha256": "0cf8317802d83ede9cf0f2e05efda361242c632ef16762f48331b0f0c167d51b",
+          "bytes": 1628094,
+          "decode_seconds": 69.75493809999898,
+          "exact": true,
+          "bpv": 2.021532799586777,
+          "pack_and_fit_seconds": 6.747705899993889
+        }
+      },
+      "shared_feature_seconds": 57.500933500006795
+    },
+    {
+      "scan_id": 864608,
+      "source_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+          "stream_sha256": "c953bcca779399e7192b8e6d1d37080a5d194a8d94207c557943540edb629317",
+          "bytes": 1560929,
+          "decode_seconds": 60.83617579998099,
+          "exact": true,
+          "bpv": 1.9381369695645263,
+          "pack_and_fit_seconds": 4.555762599979062
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "01528d4979a2283161d509cb02e21113fdfba04b3be3ed995ef3faedbd797915",
+          "stream_sha256": "f5f6d4b8384357000a21fcd5c87f5cdf243a4669e4004d8bbf8b107559cb7fdb",
+          "bytes": 1529187,
+          "decode_seconds": 63.92158530000597,
+          "exact": true,
+          "bpv": 1.8987243225524475,
+          "pack_and_fit_seconds": 6.953895799990278
+        }
+      },
+      "shared_feature_seconds": 67.98607340001035
+    },
+    {
+      "scan_id": 903585,
+      "source_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+          "stream_sha256": "86aace486c3ea9f7f22ab9060e5f4e96c51415fe6c77505b12a10e59e6cd0c60",
+          "bytes": 1536534,
+          "decode_seconds": 60.48740660000476,
+          "exact": true,
+          "bpv": 1.9078467697075652,
+          "pack_and_fit_seconds": 4.079321899975184
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "86f93fd395735abf08c18af8548645835518e01223fc283f5880f4289d88a5ad",
+          "stream_sha256": "ea6d1b5a6d894fbee3945eba029658d7e0fbbabce8d40d448f87f6f5ac11a295",
+          "bytes": 1502207,
+          "decode_seconds": 64.7071746000147,
+          "exact": true,
+          "bpv": 1.8652244417514303,
+          "pack_and_fit_seconds": 7.06097829999635
+        }
+      },
+      "shared_feature_seconds": 67.90589659998659
+    },
+    {
+      "scan_id": 938957,
+      "source_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+          "stream_sha256": "8cfcd246f764815e2377c5e530df609cb97e58a8c357cd5c0851ce7cf966f922",
+          "bytes": 1534620,
+          "decode_seconds": 59.784049100009724,
+          "exact": true,
+          "bpv": 1.9054702399872854,
+          "pack_and_fit_seconds": 4.407229400007054
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "bbabe48aeb2d03c7f033f83195e136c9471c2187f6e1c87e78dc1fd8416879fd",
+          "stream_sha256": "d1f247184738e784cf7c198fae81a56d40fe2af05d9e840068f5d8f0ae34987d",
+          "bytes": 1498581,
+          "decode_seconds": 65.02309349999996,
+          "exact": true,
+          "bpv": 1.8607221968372536,
+          "pack_and_fit_seconds": 6.555151000007754
+        }
+      },
+      "shared_feature_seconds": 67.16108370001893
+    },
+    {
+      "scan_id": 940715,
+      "source_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+          "stream_sha256": "2ccd6d63d9609c373a8183df0b4215a4339b3e33e64f7c0cfd15c5f1fd80d48a",
+          "bytes": 1530084,
+          "decode_seconds": 60.08824569999706,
+          "exact": true,
+          "bpv": 1.8998380880483152,
+          "pack_and_fit_seconds": 4.267959999997402
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "7a00b1ff0cef205ef6c0729e25e4ed28c838b3353ac46d445ce9b47c0d006542",
+          "stream_sha256": "2a7af1b4fb3bef306bdb52c6d79413c8b89ae2bfc1426ad63a3dc2580d092d24",
+          "bytes": 1501166,
+          "decode_seconds": 64.23343459999887,
+          "exact": true,
+          "bpv": 1.8639318777813096,
+          "pack_and_fit_seconds": 7.14247739998973
+        }
+      },
+      "shared_feature_seconds": 67.4007186999952
+    },
+    {
+      "scan_id": 957886,
+      "source_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+          "stream_sha256": "0d7e5882affb5fc1a66de0870e4a1ebf52dfa5228b395358b0afb6defd8099b9",
+          "bytes": 1529283,
+          "decode_seconds": 60.536383000027854,
+          "exact": true,
+          "bpv": 1.8988435215352828,
+          "pack_and_fit_seconds": 4.280019900004845
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "03f5f2f7bdbd5d49cd60543df57a5067f937dbdc3ef79b3903b79e2d9d3bed4a",
+          "stream_sha256": "ad6e47920d52ab9ddf3d371e4577081f86ad7f53cc4a815eeb040aa00f785e47",
+          "bytes": 1499051,
+          "decode_seconds": 64.26091169999563,
+          "exact": true,
+          "bpv": 1.8613057751907183,
+          "pack_and_fit_seconds": 6.666102699993644
+        }
+      },
+      "shared_feature_seconds": 67.34625449997839
+    },
+    {
+      "scan_id": 971022,
+      "source_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+      "voxels": 6443008,
+      "protocol": "1da127176d42a7b7d43c4f301c7b00702222f2b0e4e0306878931cc090816f40",
+      "methods": {
+        "original_neighborhood": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+          "stream_sha256": "86f62e4ee8d90440fe80d42ec5b4beef79e116e6853413d4080aa30cf7ca0a11",
+          "bytes": 1527550,
+          "decode_seconds": 60.60372169999755,
+          "exact": true,
+          "bpv": 1.8966917315638907,
+          "pack_and_fit_seconds": 3.8036654999887105
+        },
+        "extended": {
+          "shape": [
+            176,
+            208,
+            176
+          ],
+          "dtype": "<i2",
+          "voxels_sha256": "cec127032ffd932301a47c5c1be3655344c11f8831b11ded9aa8119a0d17f437",
+          "stream_sha256": "905501fc111a82782c41c048e346aefdbb69563d573b921e5c141120edd000e4",
+          "bytes": 1494757,
+          "decode_seconds": 64.77520530001493,
+          "exact": true,
+          "bpv": 1.855974104020979,
+          "pack_and_fit_seconds": 6.6327876999857835
+        }
+      },
+      "shared_feature_seconds": 67.21046210001805
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+method,bpv,source
+SCALE Collaborative,0.968973,local
+SCALE Independent,0.987135,local
+MM-CLICK (streams),1.0769,source
+HEVC-RExt,1.0778,source
+JPEG XL (matched),1.1579942766863396,matched
+BCM-Net (streams),1.3044,source
+JPEG-LS,1.3626,source
