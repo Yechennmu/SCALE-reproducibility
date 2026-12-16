@@ -1,0 +1,106 @@
+{
+  "seed": 20261215,
+  "sampling": "Without replacement from 125 frozen BraTS test subjects, one patient per shuffled proper nonempty subset",
+  "jobs": [
+    {
+      "case": "BraTS2021_00594",
+      "modes": [
+        "t2"
+      ]
+    },
+    {
+      "case": "BraTS2021_00170",
+      "modes": [
+        "t1",
+        "t1ce",
+        "t2"
+      ]
+    },
+    {
+      "case": "BraTS2021_00823",
+      "modes": [
+        "t1",
+        "t1ce"
+      ]
+    },
+    {
+      "case": "BraTS2021_00407",
+      "modes": [
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_01001",
+      "modes": [
+        "t1ce",
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_01024",
+      "modes": [
+        "t1ce",
+        "t2"
+      ]
+    },
+    {
+      "case": "BraTS2021_01156",
+      "modes": [
+        "t1",
+        "t1ce",
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_00545",
+      "modes": [
+        "t1"
+      ]
+    },
+    {
+      "case": "BraTS2021_01028",
+      "modes": [
+        "t2",
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_01556",
+      "modes": [
+        "t1",
+        "t2",
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_00183",
+      "modes": [
+        "t1ce",
+        "t2",
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_01366",
+      "modes": [
+        "t1",
+        "t2"
+      ]
+    },
+    {
+      "case": "BraTS2021_00312",
+      "modes": [
+        "t1",
+        "flair"
+      ]
+    },
+    {
+      "case": "BraTS2021_01478",
+      "modes": [
+        "t1ce"
+      ]
+    }
+  ],
+  "codec_sha256": "17c5ade1efda39c74c29b54f72ab83b42bc4ca657c1730ede159920de5e1af20",
+  "cohort_sha256": "1b0404170d10f4069e98db604c3dbf59762f8bc6e6a711094f70ec6d547276ea"
+}
