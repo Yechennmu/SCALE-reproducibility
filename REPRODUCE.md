@@ -30,6 +30,23 @@ python "$core/outputs/masklink-a6/codec_a6.py" encode --dataset brats --modality
 python "$core/outputs/masklink-a6/codec_a6.py" decode --input encoded.stream --output restored.npy --device cuda
 ```
 
+## Incomplete MRI sequences
+
+Run from the repository root. Check archived rates with Python 3.10+ and its standard library using `python scripts/brats_missing.py`.
+
+For encoding use the Windows CUDA environment above. Supply one NPZ per patient with registered ZYX arrays in little-endian int16, uint16 or float32. Omit unavailable sequences. Use keys `t1`, `t1ce`, `t2`, `flair` for brats or msd-task01, and `T2`, `PD` for ixi. Preserve image geometry and metadata separately. [中文说明](scripts/SCALE_missing_sequences.md)
+
+```powershell
+python scripts/check_scale_case.py synthetic checks.json
+python scripts/scale_case.py encode brats case.npz case.stream
+python scripts/scale_case.py decode brats case.stream restored.npz
+python scripts/brats_missing.py --data "D:/datasets/BraTS2021/prepared" --output rerun.json
+```
+
+Replace the example directory with the folder containing files such as `BraTS2021_00594_t2.nii.gz`. The runner checks raw array hashes, reruns both coding modes and compares decoded arrays byte for byte. Each run requires a fresh report path. Use `--independent` on encode for unregistered volumes. Optional `--checksum` writes a 40-byte SHA-256 envelope on encode and requires it on decode. Paper rates use the default format without this envelope.
+
+The [protocol](results/brats_missing/protocol.json) assigns all 14 nonempty proper subsets to distinct test patients. Its codec hash identifies the measured script at commit `f284449`. The [records](results/brats_missing/measurements.json) use the matched independent rerun. The baseline sums individual payloads without the outer case wrapper. Joint bytes include the complete case header. The two stream hashes refer to the full containers. Four singletons contribute to recovery counts only. Rates pool the 24 volumes in ten multi-sequence cases. The 14 patients are a subset of the original cohort.
+
 ## Full cohort experiments
 
 Run each script from its archived project root with the original project-relative layout. Historic cohort runners also reference absolute paths to prepared input data, external baselines, and prior run evidence. Map those paths to locally acquired datasets and the corresponding archived project folders before repeating the full runs. Record any path adaptations separately from the frozen source and its hashes.

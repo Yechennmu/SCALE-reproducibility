@@ -52,6 +52,7 @@ def verify_tables():
 
 
 def main():
+    from brats_missing import verify
     files = (ROOT / 'MANIFEST.sha256').read_text(encoding='utf-8').splitlines()
     for line in files:
         expected, relative = line.split('  ', 1)
@@ -59,6 +60,8 @@ def main():
         if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError(f'Archive checksum differs for {relative}')
     arrays = verify_tables()
+    matched = verify()
+    print(f"BraTS subset evidence: {matched['volumes']} volumes, {matched['multi_wins']}/10 wins.")
     print(f'Verified {len(files)} file checksums and the primary and collaborative table metrics for {arrays} arrays.')
 
 

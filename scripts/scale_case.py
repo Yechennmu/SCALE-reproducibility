@@ -1,5 +1,6 @@
 """SCALE case codec for named subsets of BraTS, MSD Task01 and IXI (CUDA)."""
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 import sys
@@ -14,6 +15,7 @@ from reference_residual import unpack_member, FLAG
 from run_study import BUNDLE
 
 PARTIAL = b'SCLSUB01'
+CHECKED = b'SCLSHA01'
 
 
 def _references(order, mode, residuals, zero):
@@ -21,10 +23,13 @@ def _references(order, mode, residuals, zero):
     # Missing residuals contribute exactly zero in all three clipped bands.
     if not residuals:
         return {}
-    return {m: residuals.get(m, zero) for m in order[:order.index(mode)]}
+    preceding = order[:order.index(mode)]
+    if zero is None or not set(residuals).issubset(preceding):
+        raise ValueError(f'Unexpected reference order for {mode}')
+    return {m: residuals.get(m, zero) for m in preceding}
 
 
-def encode_case(dataset, volumes, *, aligned=True):
+def encode_case(dataset, volumes, *, aligned=True, checksum=False):
     """Encode a mapping of present names to ZYX arrays. Caller declares registration."""
     order = ORDER[dataset]
     if not volumes or set(volumes).difference(order):
@@ -61,11 +66,22 @@ def encode_case(dataset, volumes, *, aligned=True):
             residuals[mode] = residual
         chosen = corrected if corrected is not None and len(corrected) < len(plain) else plain
         parts.append(impl.PACK(chosen))
-    return b''.join(parts)
+    payload = b''.join(parts)
+    if checksum:
+        return CHECKED + sha256(payload).digest() + payload
+    return payload
 
 
-def decode_case(dataset, data):
+def decode_case(dataset, data, *, require_checksum=False):
     """Decode a subset or a frozen full-case stream with the specified dataset profile."""
+    if data.startswith(CHECKED):
+        start = len(CHECKED)
+        expected = data[start:start+32]
+        data = data[start+32:]
+        if sha256(data).digest() != expected:
+            raise ValueError('Case checksum mismatch')
+    elif require_checksum:
+        raise ValueError('Expected a checksummed case')
     order = ORDER[dataset]
     present = (1 << len(order)) - 1
     unsigned = 0
@@ -124,17 +140,22 @@ def main():
     parser.add_argument('source', type=Path)
     parser.add_argument('target', type=Path)
     parser.add_argument('--independent', action='store_true', help='For unregistered volumes')
+    parser.add_argument('--checksum', action='store_true',
+                        help='Write or require a SHA-256 envelope (+40 bytes)')
     args = parser.parse_args()
+    if args.independent and args.action != 'encode':
+        parser.error('--independent applies only to encoding')
     initialize()
     if args.action == 'encode':
         with np.load(args.source, allow_pickle=False) as src:
             if len(set(src.files)) != len(src.files):
                 raise ValueError('Duplicate modality')
-            blob = encode_case(args.dataset, dict(src), aligned=not args.independent)
+            blob = encode_case(args.dataset, dict(src), aligned=not args.independent,
+                               checksum=args.checksum)
         with args.target.open('xb') as out:
             out.write(blob)
     else:
-        arrays = decode_case(args.dataset, args.source.read_bytes())
+        arrays = decode_case(args.dataset, args.source.read_bytes(), require_checksum=args.checksum)
         with args.target.open('xb') as out:
             np.savez(out, **arrays)
 
